@@ -1,0 +1,8 @@
+# Versions from the training period (April 2026), matched to the original run's config.
+# tinker: last PyPI release before the run (2026-04-22).
+# tinker-cookbook: commit 7c3899e5 (2026-04-06); its train.Config matches the fields in
+# results/iteration-4/config.json. Newer cookbook releases require a `recipe_name` field
+# that train.py does not set.
+# These pins were chosen from release dates and config fields; they were not re-run end to end.
+tinker==0.18.2
+tinker_cookbook[wandb] @ git+https://github.com/thinking-machines-lab/tinker-cookbook.git@7c3899e5d53444ccbbac230d8d24c7f822c13520
