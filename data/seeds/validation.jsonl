@@ -1,0 +1,2213 @@
+{
+  "input": "uh we need to deploy the application on tuesday",
+  "output": "We need to deploy the application on Tuesday.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um the client is asking for an update on the PR",
+  "output": "The client is asking for an update on the PR.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm i think we should use figma for the new design",
+  "output": "I think we should use Figma for the new design.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "er the backend is written in node",
+  "output": "The backend is written in Node.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "erm she left her laptop at the office",
+  "output": "She left her laptop at the office.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh i will check the YAML configuration file tomorrow",
+  "output": "I will check the YAML configuration file tomorrow.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um my browser crashed when opening safari",
+  "output": "My browser crashed when opening Safari.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm the delivery is scheduled for thursday",
+  "output": "The delivery is scheduled for Thursday.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh the meeting notes are attached below",
+  "output": "The meeting notes are attached below.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um the server needs a restart",
+  "output": "The server needs a restart.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh did you review the API documentation",
+  "output": "Did you review the API documentation?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um why is the dashboard returning an error",
+  "output": "Why is the dashboard returning an error?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm are we going to the restaurant tonight",
+  "output": "Are we going to the restaurant tonight?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "er can you send me the latest metrics",
+  "output": "Can you send me the latest metrics?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh what time is the flight on tuesday",
+  "output": "What time is the flight on Tuesday?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um do you know if the PR was merged",
+  "output": "Do you know if the PR was merged?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm will this affect the Q3 roadmap",
+  "output": "Will this affect the Q3 roadmap?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh is it possible to rollback the deployment",
+  "output": "Is it possible to rollback the deployment?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um did she say anything about the new layout",
+  "output": "Did she say anything about the new layout?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "er have you seen my keys anywhere",
+  "output": "Have you seen my keys anywhere?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the tests failed we need to fix the pipeline",
+  "output": "The tests failed. We need to fix the pipeline.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "i checked the logs there is a memory leak",
+  "output": "I checked the logs. There is a memory leak.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the food is getting cold we should eat now",
+  "output": "The food is getting cold. We should eat now.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the bug is critical please resolve it ASAP",
+  "output": "The bug is critical. Please resolve it ASAP.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "i cannot access the database the credentials expired",
+  "output": "I cannot access the database. The credentials expired.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the movie was great you would love it",
+  "output": "The movie was great. You would love it.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the migration is complete you can verify it now",
+  "output": "The migration is complete. You can verify it now.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the traffic is awful i will be late",
+  "output": "The traffic is awful. I will be late.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "we need more resources the current server is overloaded",
+  "output": "We need more resources. The current server is overloaded.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the design looks clean the client approved it",
+  "output": "The design looks clean. The client approved it.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "so we need to finish the integration by tomorrow",
+  "output": "So we need to finish the integration by tomorrow.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "like i was saying the feature is not ready",
+  "output": "Like I was saying, the feature is not ready.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "well it seems the issue is on their end",
+  "output": "Well, it seems the issue is on their end.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "you know we could just use the existing API",
+  "output": "You know, we could just use the existing API.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "honestly the previous version was much faster",
+  "output": "Honestly, the previous version was much faster.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "basically the system crashed during peak hours",
+  "output": "Basically, the system crashed during peak hours.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "actually i think thursday works better for me",
+  "output": "Actually, I think Thursday works better for me.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "it is sort of an edge case",
+  "output": "It is sort of an edge case.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "okay let us review the PR together",
+  "output": "Okay, let us review the PR together.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "just let me know when you are available",
+  "output": "Just let me know when you are available.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "we should of tested it locally first",
+  "output": "We should of tested it locally first.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "their going to cancel the subscription",
+  "output": "Their going to cancel the subscription.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "can you sea the error in the console",
+  "output": "Can you sea the error in the console?",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "he past the final round of interviews",
+  "output": "He past the final round of interviews.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "we excepted the new proposal without reading it",
+  "output": "We excepted the new proposal without reading it.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "write down the exact steps to reproduce it",
+  "output": "Write down the exact steps to reproduce it.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "its not a big deal for us",
+  "output": "Its not a big deal for us.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "youre missing the main point of the document",
+  "output": "Youre missing the main point of the document.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "there not replying to any of the emails",
+  "output": "There not replying to any of the emails.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "they should of updated the dependencies",
+  "output": "They should of updated the dependencies.",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the meeting is scheduled for three thirty pm today",
+  "output": "The meeting is scheduled for 3:30 PM today.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "let us reconvene at quarter past five",
+  "output": "Let us reconvene at 5:15.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the flight leaves at twelve oh five am",
+  "output": "The flight leaves at 12:05 AM.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "maintenance will start at midnight and end at two am",
+  "output": "Maintenance will start at midnight and end at 2 AM.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the deadline is march fifteenth",
+  "output": "The deadline is March 15th.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "he was born on november twenty second",
+  "output": "He was born on November 22nd.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "it happened on the first of january",
+  "output": "It happened on the 1st of January.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the event is on next tuesday afternoon",
+  "output": "The event is on next Tuesday afternoon.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the shift is from eight in the morning to four in the afternoon",
+  "output": "The shift is from 8 in the morning to 4 in the afternoon.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "i will be there by noon tomorrow",
+  "output": "I will be there by noon tomorrow.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the total cost is five hundred dollars",
+  "output": "The total cost is $500.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the price tag is forty five dollars and fifty cents",
+  "output": "The price tag is $45.50.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we spent two thousand on the new server",
+  "output": "We spent 2,000 on the new server.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the budget is around ten grand for the project",
+  "output": "The budget is around 10 grand for the project.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "he owes me fifty bucks",
+  "output": "He owes me 50 bucks.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the revenue increased by one point two million dollars",
+  "output": "The revenue increased by $1.2 million.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the fine was precisely two hundred and fifty rupees",
+  "output": "The fine was precisely ₹250.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "rent is fifteen hundred a month",
+  "output": "Rent is 1,500 a month.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the house sold for three crore",
+  "output": "The house sold for 3 crore.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the investment was five lakh rupees",
+  "output": "The investment was ₹5,00,000.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the battery is at fifteen percent",
+  "output": "The battery is at 15%.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we saw a thirty three percent increase in traffic",
+  "output": "We saw a 33% increase in traffic.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the company has over ten thousand employees",
+  "output": "The company has over 10,000 employees.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the database contains two point five million records",
+  "output": "The database contains 2.5 million records.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the payload size is forty seven point three megabytes",
+  "output": "The payload size is 47.3 megabytes.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the API response time is two hundred and thirty milliseconds",
+  "output": "The API response time is 230 milliseconds.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "he is six foot four inches tall",
+  "output": "He is 6'4\" tall.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "five times five equals twenty five",
+  "output": "5 * 5 = 25.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the temperature dropped to minus five degrees",
+  "output": "The temperature dropped to -5 degrees.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the ratio is roughly three to one",
+  "output": "The ratio is roughly 3:1.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the server runs on port eight zero eight zero",
+  "output": "The server runs on port 8080.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "update the package to version four point two point one",
+  "output": "Update the package to version 4.2.1.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "my ip address is one nine two point one six eight point one point one",
+  "output": "My IP address is 192.168.1.1.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the monitor resolution is nineteen twenty by ten eighty",
+  "output": "The monitor resolution is 1920 × 1080.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "call me at nine one seven five five five one two three four",
+  "output": "Call me at 917-555-1234.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "his number is nine eight seven six five zero zero zero zero one",
+  "output": "His number is 9876500001.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we need sixteen gigabytes of ram",
+  "output": "We need 16 gigabytes of RAM.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the new processor is the m three pro",
+  "output": "The new processor is the M3 Pro.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "contact support at help at example dot com",
+  "output": "Contact support at help@example.com.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "visit our site at w w w dot my website dot com",
+  "output": "Visit our site at www.mywebsite.com.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we need a couple of days to finish the report",
+  "output": "We need a couple of days to finish the report.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "a few hundred people attended the webinar",
+  "output": "A few hundred people attended the webinar.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "it is on the forty second floor",
+  "output": "It is on the 42nd floor.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "he ranked number one in the competition",
+  "output": "He ranked number 1 in the competition.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "row twenty three column d has an error",
+  "output": "Row 23, column D has an error.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we are currently in phase two of the project",
+  "output": "We are currently in phase 2 of the project.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the score was five dash three at half time",
+  "output": "The score was 5—3 at half time.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "page forty five paragraph two",
+  "output": "Page 45, paragraph 2.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "it is the third time this happened",
+  "output": "It is the 3rd time this happened.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "she was born in nineteen ninety five",
+  "output": "She was born in 1995.",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the the server is down again",
+  "output": "The server is down again.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we need need more time to finish this",
+  "output": "We need more time to finish this.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "he he is going to the office",
+  "output": "He is going to the office.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "it was was a great presentation",
+  "output": "It was a great presentation.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "can you send send me the report",
+  "output": "Can you send me the report?",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "they they already approved the budget",
+  "output": "They already approved the budget.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "I have have no idea what happened",
+  "output": "I have no idea what happened.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "she wants to to join the call",
+  "output": "She wants to join the call.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "that is is completely unacceptable",
+  "output": "That is completely unacceptable.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "let me me check the logs",
+  "output": "Let me check the logs.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "can we can we push the release to tomorrow",
+  "output": "Can we push the release to tomorrow?",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "I think I think this is the best approach",
+  "output": "I think this is the best approach.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "do you know do you know when he will arrive",
+  "output": "Do you know when he will arrive?",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we should we should test it first",
+  "output": "We should test it first.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "let me know let me know if you need help",
+  "output": "Let me know if you need help.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the problem is the problem is with the database",
+  "output": "The problem is with the database.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "are you sure are you sure about the numbers",
+  "output": "Are you sure about the numbers?",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "I want to I want to discuss the new feature",
+  "output": "I want to discuss the new feature.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "it seems like it seems like a network issue",
+  "output": "It seems like a network issue.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we are going to we are going to fail the audit",
+  "output": "We are going to fail the audit.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "book the flight for monday no wait tuesday",
+  "output": "Book the flight for Tuesday.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "assign the ticket to sarah wait no mike",
+  "output": "Assign the ticket to Mike.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the meeting is at two no wait three pm",
+  "output": "The meeting is at 3 PM.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "let us meet at the cafe wait no the office it's better",
+  "output": "Let us meet at the office, it's better.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "deploy to staging no wait production",
+  "output": "Deploy to production.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "send an email to the client wait no call the client instead",
+  "output": "Call the client instead.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the color should be blue no wait make it green",
+  "output": "Make it green.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we need five copies wait no ten copies",
+  "output": "We need 10 copies.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "turn off the server no wait keep it running",
+  "output": "Keep it running.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the budget is five thousand dollars wait no ten thousand dollars",
+  "output": "The budget is $10,000.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we will launch in Q3 no actually Q4",
+  "output": "We will launch in Q4.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "cancel the order no actually put the order on hold",
+  "output": "Put the order on hold.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the deadline is friday actually no monday",
+  "output": "The deadline is Monday.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "use the old API no actually use the new api it's faster",
+  "output": "Use the new API, it's faster.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "he is the manager no actually the director",
+  "output": "He is the director.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "approve the request actually no reject the request",
+  "output": "Reject the request.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "it takes two hours no actually three hours",
+  "output": "It takes 3 hours.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "let us order pizza no actually burgers sound better",
+  "output": "Burgers sound better.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the file is in the shared drive actually no is on my desktop",
+  "output": "The file is on my desktop.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "I will be there at six no wait seven",
+  "output": "I will be there at 7.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the code is written in python no sorry java",
+  "output": "The code is written in Java.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the project is delayed by a week no sorry two weeks",
+  "output": "The project is delayed by 2 weeks.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the status is in progress no sorry blocked",
+  "output": "The status is blocked.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "my email is admin at example dot com no sorry support at example dot com",
+  "output": "My email is support@example.com.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we have fifty users wait sorry five hundred users",
+  "output": "We have 500 users.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the error is on line ten sorry line twenty",
+  "output": "The error is on line 20.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "schedule the interview for tomorrow no sorry next week",
+  "output": "Schedule the interview for next week.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the temperature is thirty degrees no sorry forty degrees",
+  "output": "The temperature is 40 degrees.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "he lives in new york no sorry boston",
+  "output": "He lives in Boston.",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "it works period new line let's ship it",
+  "output": "It works.\nLet's ship it.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the server is down period new paragraph please check the logs and restart it",
+  "output": "The server is down.\n\nPlease check the logs and restart it.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the meeting is at three pm period please be on time exclamation mark",
+  "output": "The meeting is at 3 PM. Please be on time!",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "what time does the flight leave question mark",
+  "output": "What time does the flight leave?",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "we need milk comma eggs comma and bread",
+  "output": "We need milk, eggs, and bread.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the deadline is friday period no exceptions exclamation mark",
+  "output": "The deadline is Friday. No exceptions!",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "can you send me the report question mark I need it by noon period",
+  "output": "Can you send me the report? I need it by noon.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "this is wrong period period period",
+  "output": "This is wrong...",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "yes exclamation mark the build passed exclamation mark",
+  "output": "Yes! The build passed!",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "we need to discuss the budget comma the timeline comma and the resources",
+  "output": "We need to discuss the budget, the timeline, and the resources.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "are you available tomorrow question mark we need to sync",
+  "output": "Are you available tomorrow? We need to sync.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "update the version to four point two point one period rebuild and redeploy",
+  "output": "Update the version to 4.2.1. Rebuild and redeploy.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "note colon this is a work in progress open parenthesis do not share close parenthesis",
+  "output": "Note: This is a work in progress (do not share).",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the function returns open square bracket one comma two comma three close square bracket",
+  "output": "The function returns [1, 2, 3].",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "she said open quote I will be there at five close quote and left",
+  "output": "She said \"I will be there at five\" and left.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the config key is open curly bracket enabled colon true close curly bracket",
+  "output": "The config key is {enabled: true}.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "and then he said open quote are you kidding me question mark close quote",
+  "output": "And then he said \"Are you kidding me?\"",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "call the helper function open parenthesis user id comma token close parenthesis",
+  "output": "Call the helper function (user id, token).",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "check the array at open square bracket zero close square bracket for null values",
+  "output": "Check the array at [0] for null values.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "he replied open quote I need more time period close quote",
+  "output": "He replied \"I need more time.\"",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "add the label open square bracket urgent close square bracket to the ticket",
+  "output": "Add the label [urgent] to the ticket.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "it is defined as open curly bracket name colon string comma age colon number close curly bracket",
+  "output": "It is defined as {name: string, age: number}.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "please send the files to john at sign gmail dot com",
+  "output": "Please send the files to john@gmail.com.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the discount is thirty percent off",
+  "output": "The discount is 30% off.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the contract value is fifty thousand",
+  "output": "The contract value is 50,000.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "follow us on hashtag stayfree and hashtag productivity",
+  "output": "Follow us on #stayfree and #productivity.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "merge finance ampersand accounting into one team",
+  "output": "Merge Finance & Accounting into one team.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "visit us at w w w dot myapp dot com slash pricing",
+  "output": "Visit us at www.myapp.com/pricing.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the regex pattern is open bracket a dash z close bracket asterisk",
+  "output": "The regex pattern is [a-z]*.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "email support at support at sign helpdesk dot io",
+  "output": "Email support at support@helpdesk.io.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the server uptime is ninety nine point nine percent",
+  "output": "The server uptime is 99.9%.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the API endpoint is slash api slash v two slash users",
+  "output": "The API endpoint is /api/v2/users.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "uh sorry period I didn't mean to interrupt",
+  "output": "Sorry. I didn't mean to interrupt.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "remember dash the deadline is friday exclamation mark",
+  "output": "Remember — the deadline is Friday!",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "topic colon performance ampersand reliability",
+  "output": "Topic: Performance & Reliability.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "it apostrophe s going to take longer than expected",
+  "output": "It's going to take longer than expected.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "tldr colon the project is delayed and we need more resources",
+  "output": "TLDR: The project is delayed and we need more resources.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "please cc sarah at sign company dot com on the email",
+  "output": "Please cc sarah@company.com on the email.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "what question mark when did this happen question mark",
+  "output": "What? When did this happen?",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the equation is y equals m asterisk x plus b",
+  "output": "The equation is y = m * x + b.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "tag this as hashtag bug and hashtag high priority",
+  "output": "Tag this as #bug and #high-priority.",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "hello",
+  "output": "Hello.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "okay",
+  "output": "Okay.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "perfect",
+  "output": "Perfect.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "thanks",
+  "output": "Thanks.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "noted",
+  "output": "Noted.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "uh",
+  "output": "",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "hmm",
+  "output": "",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "um",
+  "output": "",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "ugh",
+  "output": "",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "yeah",
+  "output": "Yeah.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "so basically what I was thinking was",
+  "output": "So basically what I was thinking was",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "I was going to say",
+  "output": "I was going to say",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the thing is",
+  "output": "The thing is",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "if we could just",
+  "output": "If we could just",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "I just wanted to",
+  "output": "I just wanted to",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "actually now that I think about it",
+  "output": "Actually now that I think about it",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "I mean the main concern is",
+  "output": "I mean the main concern is",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "well it depends on whether",
+  "output": "Well it depends on whether",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "so if we just look at the",
+  "output": "So if we just look at the",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "but then again",
+  "output": "But then again",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "isn't it weird that the tests pass locally but fail on ci",
+  "output": "Isn't it weird that the tests pass locally but fail on CI?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "why would anyone deploy on a friday",
+  "output": "Why would anyone deploy on a Friday?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "how many times do I have to say this",
+  "output": "How many times do I have to say this?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "can you believe they shipped that without testing",
+  "output": "Can you believe they shipped that without testing?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "who writes code like this honestly",
+  "output": "Who writes code like this, honestly?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "does anyone even read the documentation",
+  "output": "Does anyone even read the documentation?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "what were they thinking when they designed this",
+  "output": "What were they thinking when they designed this?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "is it just me or is this API really confusing",
+  "output": "Is it just me or is this API really confusing?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "why does this always happen on monday mornings",
+  "output": "Why does this always happen on Monday mornings?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "are we really going to skip the code review again",
+  "output": "Are we really going to skip the code review again?",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "she said i will be there at five and left",
+  "output": "She said, 'I will be there at five,' and left.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the console shows error reading from undefined",
+  "output": "The console shows 'Error reading from undefined'.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the terminal showed npm error code E four zero four package not found",
+  "output": "The terminal showed 'npm error code E404, package not found'.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "he texted just do it and send me the link",
+  "output": "He texted, 'Just do it and send me the link.'",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the error message reads cannot read property of undefined",
+  "output": "The error message reads 'Cannot read property of undefined'.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the alert said session expired please log in again",
+  "output": "The alert said, 'Session expired, please log in again.'",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "he was like yeah that should work and moved on",
+  "output": "He was like, 'Yeah, that should work,' and moved on.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "she replied I need this by end of day no exceptions",
+  "output": "She replied, 'I need this by end of day, no exceptions.'",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the popup said your free trial has ended please upgrade",
+  "output": "The popup said, 'Your free trial has ended, please upgrade.'",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "it took a long long long time to compile",
+  "output": "It took a long, long, long time to compile.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "never never ever push to production without a review",
+  "output": "Never, never ever push to production without a review.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "haha that bug has been there for three years",
+  "output": "Haha, that bug has been there for 3 years.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "wow the new dashboard looks incredible",
+  "output": "Wow, the new dashboard looks incredible.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "I don't not want to go it's just that I have too much work",
+  "output": "I don't not want to go, it's just that I have too much work.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "boy oh boy that was a close call",
+  "output": "Boy oh boy, that was a close call.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "whoa that refactor went way better than expected",
+  "output": "Whoa, that refactor went way better than expected.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "she was like yeah I'm on it don't worry",
+  "output": "She was like, 'Yeah, I'm on it, don't worry.'",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "it's not that I can not do it it's that I do not want to",
+  "output": "It's not that I can not do it, it's that I do not want to.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "I'm so so tired of this on call rotation",
+  "output": "I'm so, so tired of this on call rotation.",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "their working on a new feature this sprint",
+  "output": "Their working on a new feature this sprint.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "there going to deploy on friday night",
+  "output": "There going to deploy on Friday night.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "is that there laptop on the desk",
+  "output": "Is that there laptop on the desk?",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "they're entire backend is built on node",
+  "output": "They're entire backend is built on Node.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "look over they're by the coffee machine",
+  "output": "Look over they're by the coffee machine.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "there to many open PRs at the moment",
+  "output": "There to many open PRs at the moment.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "their pipeline takes to long on big commits",
+  "output": "Their pipeline takes to long on big commits.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need there sign off before we proceed",
+  "output": "We need there sign off before we proceed.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "there server went down after the patch",
+  "output": "There server went down after the patch.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "is this you're account or a shared one",
+  "output": "Is this you're account or a shared one?",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the build is to slow for daily development",
+  "output": "The build is to slow for daily development.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we have to many unresolved tickets right now",
+  "output": "We have to many unresolved tickets right now.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "it took to long to get approval for this release",
+  "output": "It took to long to get approval for this release.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need too review the spec before coding starts",
+  "output": "We need too review the spec before coding starts.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the rollback took to long and users were affected",
+  "output": "The rollback took to long and users were affected.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the deadline is to tight for quality testing",
+  "output": "The deadline is to tight for quality testing.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "please send the docs too me by noon",
+  "output": "Please send the docs too me by noon.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "this is to critical to ship without a review",
+  "output": "This is to critical to ship without a review.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we've been to dependent on manual QA for to long",
+  "output": "We've been to dependent on manual QA for to long.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the API response is to slow to be acceptable",
+  "output": "The API response is to slow to be acceptable.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "this change will effect all downstream services",
+  "output": "This change will effect all downstream services.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we excepted the risk before launching the feature",
+  "output": "We excepted the risk before launching the feature.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "her advise on the architecture was very useful",
+  "output": "Her advise on the architecture was very useful.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "please bare in mind the deadline is tomorrow",
+  "output": "Please bare in mind the deadline is tomorrow.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the new update will altar the user experience",
+  "output": "The new update will altar the user experience.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the outage had a major affect on our SLA",
+  "output": "The outage had a major affect on our SLA.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need to role out the hotfix immediately",
+  "output": "We need to role out the hotfix immediately.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the server failure took us buy surprise",
+  "output": "The server failure took us buy surprise.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "did you peak at the new design mockups yet",
+  "output": "Did you peak at the new design mockups yet?",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "i think we should altar the deployment schedule",
+  "output": "I think we should altar the deployment schedule.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the serv went down during the peak hour",
+  "output": "The serv went down during the peak hour.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "can you che the PR before we merge it",
+  "output": "Can you che the PR before we merge it?",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "I will upda the docs after the meeting",
+  "output": "I will upda the docs after the meeting.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the dep failed because of a config issue",
+  "output": "The dep failed because of a config issue.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "please rev the ticket before closing it",
+  "output": "Please rev the ticket before closing it.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the authenti module needs a refactor",
+  "output": "The authenti module needs a refactor.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need to allo more memory for this service",
+  "output": "We need to allo more memory for this service.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the migr script ran successfully last night",
+  "output": "The migr script ran successfully last night.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "please revi the latest build before releasing",
+  "output": "Please revi the latest build before releasing.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the notifi are broken on android devices",
+  "output": "The notifi are broken on Android devices.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪",
+  "output": "",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "[BLANK_AUDIO]",
+  "output": "",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ ♪ ♪",
+  "output": "",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "[BLANK_AUDIO] [BLANK_AUDIO]",
+  "output": "",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ the meeting is at three pm tomorrow",
+  "output": "The meeting is at 3 PM tomorrow.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the deployment is complete [BLANK_AUDIO]",
+  "output": "The deployment is complete.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ please review the PR when you get a chance ♪",
+  "output": "Please review the PR when you get a chance.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "[BLANK_AUDIO] can you check the logs for errors",
+  "output": "Can you check the logs for errors?",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ the server is back online",
+  "output": "The server is back online.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need to reschedule the sync [BLANK_AUDIO]",
+  "output": "We need to reschedule the sync.",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "yani ki basically ab naya sprint hai toh priorities set karo sab",
+  "output": "Yani ki basically ab naya sprint hai toh priorities set karo sab.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "the PR needs to be reviewed before it effects the main branch",
+  "output": "The PR needs to be reviewed before it effects the main branch.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar toh kya hua meeting mein kuch important decide hua kya",
+  "output": "Yaar toh kya hua meeting mein? Kuch important decide hua kya?",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar sach mein bohot thak gaya hun aaj ghar jaldi ja raha hoon",
+  "output": "Toh yaar sach mein bohot thak gaya hun aaj ghar jaldi ja raha hoon",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar kya plan hai weekend ka kuch sochaa hai kya tune",
+  "output": "Toh yaar kya plan hai weekend ka? Kuch sochaa hai kya tune?",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh uhh basically naya API version release ho gaya hai sab ko update karna hoga",
+  "output": "Toh basically naya API version release ho gaya hai, sab ko update karna hoga.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yani ki client ne approve kar diya final design ko",
+  "output": "Toh yani ki client ne approve kar diya final design ko.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yani ki performance metrics improve ho gayi hain uhhh last sprint ke baad",
+  "output": "Toh yani ki performance metrics improve ho gayi hain last sprint ke baad.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh yaar kal ka standup eleven baje pe shift ho gaya hai",
+  "output": "Matlab toh yaar kal ka standup eleven baje pe shift ho gaya hai.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh basically design review kal hai sab ready kar lo pehle",
+  "output": "Matlab toh basically design review kal hai, sab ready kar lo pehle",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar toh yeh project mein itna scope creep ho raha hai banda pagal ho jaayega teen din mein",
+  "output": "Yaar toh yeh project mein itna scope creep ho raha hai, banda pagal ho jaayega 3 din mein.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani uhhh ki ab vo dono teams ek saath kaam karenge is project pe",
+  "output": "Yani ki ab vo dono teams ek saath kaam karenge is project pe.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically on call alert aa gaya hai koi dekho jaldi",
+  "output": "Toh basically on call alert aa gaya hai koi dekho jaldi.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh yeh jo naya feature hai usse pehle staging pe test karo",
+  "output": "Matlab toh yeh jo naya feature hai usse pehle staging pe test karo",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "let's take the highway yaar no wait the bypass is faster right now",
+  "output": "Let's take the bypass yaar, it's faster right now",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically ab sab documentation complete ho gayi hai",
+  "output": "Toh basically ab sab documentation complete ho gayi hai.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar toh matlab tune sahi kaha tha main pehle se hi sochna chahiye tha",
+  "output": "Yaar toh matlab tune sahi kaha tha main pehle se hi sochna chahiye tha",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh yaar kya bata tujhe koi aur option dikh raha hai",
+  "output": "Matlab toh yaar kya bata tujhe koi aur option dikh raha hai?",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically yaar presentation gayi bahut achhi client khush hai",
+  "output": "Toh basically yaar presentation gayi bahut achhi client khush hai",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh basically yaar main thoda busy hoon baad mein baat karte hain shayad Chhe baje",
+  "output": "Matlab toh basically yaar main thoda busy hoon baad mein baat karte hain shayad 6 baje.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yani ki bandwidth issue resolve ho gayi hai ab normal speed hai",
+  "output": "Toh yani ki bandwidth issue resolve ho gayi hai ab normal speed hai.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar toh bohot zyada kaam ho gaya hai aaj thak gaya main",
+  "output": "Yaar toh bohot zyada kaam ho gaya hai aaj thak gaya main.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki yaar hamara release next friday ko hai sab ready hai na",
+  "output": "Yani ki yaar hamara release next Friday ko hai sab ready hai na?",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh toh yaar mujhe lagta hai hum yeh deadline miss karenge",
+  "output": "Matlab toh toh yaar mujhe lagta hai hum yeh deadline miss karenge.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "merge to main directly no I mean create a PR we have branch protection",
+  "output": "Create a PR, we have branch protection",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yani ki basically ab koi bhi change production mein bina review ke nahi jayegi",
+  "output": "Toh yani ki basically ab koi bhi change production mein bina review ke nahi jayegi.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki code review complete ho gayi hai merge karo jaldi",
+  "output": "Yani ki code review complete ho gayi hai merge karo jaldi.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh shukriya yaar tune kafi help ki hai is problem mein",
+  "output": "Toh shukriya yaar tune kafi help ki hai is problem mein.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar kya scene hai aaj ka kuch plan hai kya",
+  "output": "Yaar kya scene hai aaj ka kuch plan hai kya?",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bhai kal meeting mein kya decide hua kuch important tha",
+  "output": "Bhai kal meeting mein kya decide hua kuch important tha?",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "arre yeh toh bahut bada bug hai production mein jaldi koi dekho",
+  "output": "Arre yeh toh bahut bada bug hai production mein jaldi koi dekho.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "suno na aaj ke liye naya plan hai staging pe deploy karo pehle",
+  "output": "Suno na aaj ke liye naya plan hai staging pe deploy karo pehle.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "haan haan samajh gaya main yeh task kal tak complete kar dunga",
+  "output": "Haan haan samajh gaya main yeh task kal tak complete kar dunga.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "na na woh pr merge mat karo abhi review baaki hai",
+  "output": "Na na woh PR merge mat karo abhi review baaki hai.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bilkul bilkul sahi keh raha hai tu yahi approach leni chahiye thi",
+  "output": "Bilkul bilkul sahi keh raha hai tu yahi approach leni chahiye thi.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar yeh deployment Sunday raat ko karenge na",
+  "output": "Yaar yeh deployment Sunday raat ko karenge na.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically hum kal wahi milenge na",
+  "output": "Toh basically hum kal wahi milenge na.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "abhi hi push karo warna release window miss ho jaayegi",
+  "output": "Abhi hi push karo warna release window miss ho jaayegi.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yahi toh problem hai ki testing pehle nahi ki thi",
+  "output": "Yahi toh problem hai ki testing pehle nahi ki thi.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "meeting saadhe teen baje hai conference room B mein",
+  "output": "Meeting 3:30 baje hai conference room B mein.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "paune gyarah baje doctor ka appointment hai mat bhoolna",
+  "output": "10:45 baje doctor ka appointment hai mat bhoolna.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "sawa paanch baje nikal jaana office se aaj",
+  "output": "5:15 baje nikal jaana office se aaj.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "aadha ghanta aur wait karo server restart ho raha hai",
+  "output": "Aadha ghanta aur wait karo server restart ho raha hai.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "rent badhke ek lakh ho gayi hai is area mein",
+  "output": "Rent badhke 1 lakh ho gayi hai is area mein.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "gift ke liye do hazaar rupaye ka budget hai",
+  "output": "Gift ke liye ₹2,000 ka budget hai.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "mera naya number hai nine eight seven six five zero zero zero zero nine",
+  "output": "Mera naya number hai 9876500009.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "pehle round mein vo fail ho gaye doosre mein select ho gaye",
+  "output": "Pehle round mein vo fail ho gaye doosre mein select ho gaye.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "teesri baar try kar raha hoon yeh feature kaam nahi kar raha",
+  "output": "Teesri baar try kar raha hoon yeh feature kaam nahi kar raha.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "ek do minute ruko main aata hoon",
+  "output": "Ek do minute ruko main aata hoon.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar toh basically code review karo phir merge karo phir staging pe check karo",
+  "output": "Yaar toh basically code review karo phir merge karo phir staging pe check karo.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bhai kaam ho gaya toh nikal jaate hain kuch khaate hain bahar",
+  "output": "Bhai kaam ho gaya toh nikal jaate hain kuch khaate hain bahar.",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "hi priya just wanted to let you know the shipment has been delayed by two days regards ankit",
+  "output": "Hi Priya,\n\nJust wanted to let you know the shipment has been delayed by 2 days.\n\nRegards,\nAnkit",
+  "bucket": "email"
+}
+
+{
+  "input": "dear all please note that the office will remain closed on friday thanks",
+  "output": "Dear all,\n\nPlease note that the office will remain closed on Friday.\n\nThanks.",
+  "bucket": "email"
+}
+
+{
+  "input": "on it will get back to you by end of day",
+  "output": "On it, will get back to you by end of day.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi finance team just a reminder that the invoices are due tomorrow regards",
+  "output": "Hi finance team,\n\nJust a reminder that the invoices are due tomorrow.\n\nRegards.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi team please share the updated roadmap by thursday best regards product team",
+  "output": "Hi team,\n\nPlease share the updated roadmap by Thursday.\n\nBest regards,\nproduct team",
+  "bucket": "email"
+}
+
+{
+  "input": "hi doctor mehta i wanted to confirm our appointment for next week thanks",
+  "output": "Hi Dr. Mehta,\n\nI wanted to confirm our appointment for next week.\n\nThanks.",
+  "bucket": "email"
+}
+
+{
+  "input": "dear dr sharma please find attached the test results for your review",
+  "output": "Dear Dr. Sharma,\n\nPlease find attached the test results for your review.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi team for tomorrow's standup please cover one your current blockers two any pull requests needing review three your plan for the day thanks",
+  "output": "Hi team,\n\nFor tomorrow's standup please cover:\n\n1. Your current blockers.\n2. Any pull requests needing review.\n3. Your plan for the day.\n\nThanks.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi sarah please reach me at nine one four five five five zero one two three if you have any questions",
+  "output": "Hi Sarah,\n\nPlease reach me at 9145550123 if you have any questions.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi all we have a follow dash up meeting on wednesday at three pm",
+  "output": "Hi all,\n\nWe have a follow-up meeting on Wednesday at 3 PM.",
+  "bucket": "email"
+}
+
+{
+  "input": "dear hiring manager i am applying for the research ampersand development position",
+  "output": "Dear hiring manager,\n\nI am applying for the research & development position.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi james please send the report and the presentation slides by noon thanks",
+  "output": "Hi James,\n\nPlease send the report and the presentation slides by noon.\n\nThanks.",
+  "bucket": "email"
+}
+
+{
+  "input": "to whom it may concern i am writing to inquire about the internship openings at your company sincerely alex",
+  "output": "To Whom It May Concern,\n\nI am writing to inquire about the internship openings at your company.\n\nSincerely,\nAlex",
+  "bucket": "email"
+}
+
+{
+  "input": "hi ravi please confirm your availability for the call on thursday best",
+  "output": "Hi Ravi,\n\nPlease confirm your availability for the call on Thursday.\n\nBest regards.",
+  "bucket": "email"
+}
+
+{
+  "input": "dear professor singh i have submitted my assignment and would appreciate your feedback",
+  "output": "Dear Professor Singh,\n\nI have submitted my assignment and would appreciate your feedback.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi uh maya um i just wanted to uh check if you received the contract",
+  "output": "Hi Maya,\n\nI just wanted to check if you received the contract.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi tom the meeting is rescheduled to four pm thanks",
+  "output": "Hi Tom,\n\nThe meeting is rescheduled to 4 PM.\n\nThanks.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi team we finally closed the deal em dash and it's a big win for us regards",
+  "output": "Hi team,\n\nWe finally closed the deal — and it's a big win for us.\n\nRegards.",
+  "bucket": "email"
+}
+
+{
+  "input": "subject quarterly review update hi all please join us for the quarterly review on friday best regards",
+  "output": "Subject: Quarterly Review Update\n\nHi all,\n\nPlease join us for the quarterly review on Friday.\n\nBest regards.",
+  "bucket": "email"
+}
+
+{
+  "input": "dear team the agenda for this week's meeting is as follows one budget review two project timelines three open questions regards management",
+  "output": "Dear team,\n\nThe agenda for this week's meeting is as follows:\n\n1. Budget review.\n2. Project timelines.\n3. Open questions.\n\nRegards,\nmanagement",
+  "bucket": "email"
+}
+
+{
+  "input": "hi vikas we need fifty thousand rupees to complete the procurement please process the payment",
+  "output": "Hi Vikas,\n\nWe need ₹50,000 to complete the procurement. Please process the payment.",
+  "bucket": "email"
+}
+
+{
+  "input": "dear sir or madam i am reaching out regarding your job posting for a software engineer position",
+  "output": "Dear Sir or Madam,\n\nI am reaching out regarding your job posting for a software engineer position.",
+  "bucket": "email"
+}
+
+{
+  "input": "dear mr kapoor thank you for your interest in our services",
+  "output": "Dear Mr. Kapoor,\n\nThank you for your interest in our services.",
+  "bucket": "email"
+}
+
+{
+  "input": "perfect see you at three",
+  "output": "Perfect, see you at 3.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi everyone this is a reminder to submit your timesheets by five pm today best regards hr team",
+  "output": "Hi everyone,\n\nThis is a reminder to submit your timesheets by 5 PM today.\n\nBest regards,\nHR team",
+  "bucket": "email"
+}
+
+{
+  "input": "hi please bring your laptop charger and notebook to the session thanks",
+  "output": "Hi,\n\nPlease bring your laptop, charger, and notebook to the session.\n\nThanks.",
+  "bucket": "email"
+}
+
+{
+  "input": "hi all we have a follow up discussion scheduled for tomorrow afternoon",
+  "output": "Hi all,\n\nWe have a follow up discussion scheduled for tomorrow afternoon.",
+  "bucket": "email"
+}
+
+{
+  "input": "heads up the server will be down for maintenance tonight please save your work",
+  "output": "Heads up, the server will be down for maintenance tonight. Please save your work.",
+  "bucket": "email"
+}
+
+{
+  "input": "dear professor i am writing to request an extension on my final assignment",
+  "output": "Dear professor,\n\nI am writing to request an extension on my final assignment.",
+  "bucket": "email"
+}

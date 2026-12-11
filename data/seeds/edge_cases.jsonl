@@ -1,0 +1,1068 @@
+{
+  "input": "so I was thinking about the whole situation and then",
+  "output": "So, I was thinking about the whole situation and then",
+  "app_category": "Personal"
+}
+
+{
+  "input": "if we could maybe",
+  "output": "If we could maybe",
+  "app_category": "Work"
+}
+
+{
+  "input": "i was going to say that we should probably",
+  "output": "I was going to say that we should probably",
+  "app_category": "Work"
+}
+
+{
+  "input": "the thing is um if the api rate limit is",
+  "output": "The thing is, if the API rate limit is",
+  "app_category": "Work"
+}
+
+{
+  "input": "well the problem with that approach is that",
+  "output": "Well, the problem with that approach is that",
+  "app_category": "Work"
+}
+
+{
+  "input": "hello",
+  "output": "Hello.",
+  "app_category": "Work"
+}
+
+{
+  "input": "okay",
+  "output": "Okay.",
+  "app_category": "Work"
+}
+
+{
+  "input": "no",
+  "output": "No.",
+  "app_category": "Work"
+}
+
+{
+  "input": "thanks",
+  "output": "Thanks.",
+  "app_category": "Work"
+}
+
+{
+  "input": "sure",
+  "output": "Sure.",
+  "app_category": "Work"
+}
+
+{
+  "input": "sounds good",
+  "output": "Sounds good.",
+  "app_category": "Work"
+}
+
+{
+  "input": "got it",
+  "output": "Got it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i need milk eggs bread and butter",
+  "output": "I need milk, eggs, bread, and butter.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the stack is react typescript tailwind and postgres",
+  "output": "The stack is React, TypeScript, Tailwind, and Postgres.",
+  "app_category": "Work"
+}
+
+{
+  "input": "invite rahul priya david and sarah to the meeting",
+  "output": "Invite Rahul, Priya, David, and Sarah to the meeting.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we need to fix the login page the dashboard the settings page and the profile page",
+  "output": "We need to fix the login page, the dashboard, the settings page, and the profile page.",
+  "app_category": "Work"
+}
+
+{
+  "input": "john said I'll be there at five",
+  "output": "John said, 'I'll be there at 5.'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "she was like yeah i'm coming don't worry",
+  "output": "She was like, 'Yeah, I'm coming, don't worry.'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the manager told us everyone needs to submit their reports by friday",
+  "output": "The manager told us, 'Everyone needs to submit their reports by Friday.'",
+  "app_category": "Work"
+}
+
+{
+  "input": "haha that's hilarious",
+  "output": "Haha, that's hilarious.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "hahaha oh man that was so funny",
+  "output": "Hahaha, oh man, that was so funny.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "oops i sent that to the wrong channel",
+  "output": "Oops, I sent that to the wrong channel.",
+  "app_category": "Work"
+}
+
+{
+  "input": "oh i didn't know we had a standup today",
+  "output": "Oh, I didn't know we had a standup today.",
+  "app_category": "Work"
+}
+
+{
+  "input": "whoa that's a lot of traffic on the dashboard",
+  "output": "Whoa, that's a lot of traffic on the dashboard.",
+  "app_category": "Work"
+}
+
+{
+  "input": "fyi the ceo wants an update on the eta for the mvp",
+  "output": "FYI, the CEO wants an update on the ETA for the MVP.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the vp of engineering wants to review the api documentation",
+  "output": "The VP of engineering wants to review the API documentation.",
+  "app_category": "Work"
+}
+
+{
+  "input": "are you coming to the party tonight or not",
+  "output": "Are you coming to the party tonight or not?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "who even does that seriously",
+  "output": "Who even does that, seriously?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "what's the point of having a code review process if nobody follows it",
+  "output": "What's the point of having a code review process if nobody follows it?",
+  "app_category": "Work"
+}
+
+{
+  "input": "you know what would be really cool if we could deploy with one click",
+  "output": "You know what would be really cool, if we could deploy with one click.",
+  "app_category": "Work"
+}
+
+{
+  "input": "isn't it weird that the tests pass locally but fail on ci",
+  "output": "Isn't it weird that the tests pass locally but fail on CI?",
+  "app_category": "Work"
+}
+
+{
+  "input": "do not change the production database without approval",
+  "output": "Do not change the production database without approval.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i can't believe they're already asking for more features we've barely shipped v one",
+  "output": "I can't believe they're already asking for more features, we've barely shipped v1.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i would've done it differently but it's fine",
+  "output": "I would've done it differently, but it's fine.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we met with the google team in new york last monday and they showed us the new api for google cloud",
+  "output": "We met with the Google team in New York last Monday and they showed us the new API for Google Cloud.",
+  "app_category": "Work"
+}
+
+{
+  "input": "sarah told me she's moving to london next month for the amazon job",
+  "output": "Sarah told me she's moving to London next month for the Amazon job.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "so um we had the initial meeting with the client and they were really excited about the product they want us to build a mobile app first and then a web version later the timeline is aggressive though they want the first version by end of next month and I told them we'd need at least two months to do it properly but they're pushing back on that saying their investors want to see something sooner",
+  "output": "So, we had the initial meeting with the client and they were really excited about the product. They want us to build a mobile app first and then a web version later.\n\nThe timeline is aggressive though. They want the first version by end of next month, and I told them we'd need at least 2 months to do it properly, but they're pushing back on that, saying their investors want to see something sooner.",
+  "app_category": "Work"
+}
+
+{
+  "input": "just wanted to give a quick update so the frontend is almost done we're at about ninety percent the backend apis are ready and tested the only thing left is the payment integration which mike is working on and we should be ready for staging deployment by end of this week fingers crossed",
+  "output": "Just wanted to give a quick update. So, the frontend is almost done, we're at about 90%. The backend APIs are ready and tested. The only thing left is the payment integration, which Mike is working on, and we should be ready for staging deployment by end of this week, fingers crossed.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i had a question mark on my face when he said that",
+  "output": "I had a question mark on my face when he said that.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the period of time we're looking at is about six months",
+  "output": "The period of time we're looking at is about 6 months.",
+  "app_category": "Work"
+}
+
+{
+  "input": "oh no the production database just went down",
+  "output": "Oh no, the production database just went down.",
+  "app_category": "Work"
+}
+
+{
+  "input": "hey so like is there any update on the hiring situation or are we still waiting",
+  "output": "Hey, so like, is there any update on the hiring situation, or are we still waiting?",
+  "app_category": "Work"
+}
+
+{
+  "input": "yeah so basically um the thing is uh we kind of need to uh rethink the entire architecture",
+  "output": "Yeah, so basically, the thing is, we kind of need to rethink the entire architecture.",
+  "app_category": "Work"
+}
+
+{
+  "input": "you know what i just realized we never tested the edge case where the user has no profile picture",
+  "output": "You know what, I just realized we never tested the edge case where the user has no profile picture.",
+  "app_category": "Work"
+}
+
+{
+  "input": "look i know this isn't ideal but we have to ship something by friday even if it's not perfect",
+  "output": "Look, I know this isn't ideal, but we have to ship something by Friday, even if it's not perfect.",
+  "app_category": "Work"
+}
+
+{
+  "input": "lol",
+  "output": "Lol.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "nah i'm good",
+  "output": "Nah, I'm good.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "on the one hand the new framework is faster but on the other hand the migration cost is significant and the team isn't familiar with it so it's kind of a trade off",
+  "output": "On the one hand, the new framework is faster, but on the other hand, the migration cost is significant, and the team isn't familiar with it. So it's kind of a trade off.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i don't not want to go it's just that i have a lot of work",
+  "output": "I don't not want to go, it's just that I have a lot of work.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the dashboard shows zero active users which can't be right",
+  "output": "The dashboard shows 0 active users, which can't be right.",
+  "app_category": "Work"
+}
+
+{
+  "input": "wait is this a question or a statement i'm confused",
+  "output": "Wait, is this a question or a statement? I'm confused.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "so to summarize action items are one update the docs two fix the login bug three deploy to staging and four notify the client",
+  "output": "So to summarize, action items are:\n1. Update the docs.\n2. Fix the login bug.\n3. Deploy to staging.\n4. Notify the client.",
+  "app_category": "Work"
+}
+
+{
+  "input": "so it's like a catch twenty two situation because if we fix the bug we break the feature and if we keep the feature the bug stays",
+  "output": "So it's like a catch-22 situation, because if we fix the bug, we break the feature, and if we keep the feature, the bug stays.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "yep",
+  "output": "Yep.",
+  "app_category": "Work"
+}
+
+{
+  "input": "whoa that was unexpected",
+  "output": "Whoa, that was unexpected.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "yep got it",
+  "output": "Yep, got it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "acknowledged",
+  "output": "Acknowledged.",
+  "app_category": "Work"
+}
+
+{
+  "input": "absolutely",
+  "output": "Absolutely.",
+  "app_category": "Work"
+}
+
+{
+  "input": "number one check the server logs number two restart the service number three verify the fix",
+  "output": "1. Check the server logs.\n2. Restart the service.\n3. Verify the fix.",
+  "app_category": "Work"
+}
+
+{
+  "input": "first we need to finalize the design second get approval from the client third start development",
+  "output": "1. We need to finalize the design.\n2. Get approval from the client.\n3. Start development.",
+  "app_category": "Work"
+}
+
+{
+  "input": "firstly the budget needs to be approved secondly we need to hire two more engineers thirdly the timeline should be revised and lastly we need a project manager",
+  "output": "1. The budget needs to be approved.\n2. We need to hire 2 more engineers.\n3. The timeline should be revised.\n4. We need a project manager.",
+  "app_category": "Work"
+}
+
+{
+  "input": "here are the priorities number one fix the payment gateway number two launch the marketing campaign number three onboard the new hires",
+  "output": "Here are the priorities:\n1. Fix the payment gateway.\n2. Launch the marketing campaign.\n3. Onboard the new hires.",
+  "app_category": "Work"
+}
+
+{
+  "input": "things to pack for the trip one passport two charger three headphones four snacks five water bottle",
+  "output": "Things to pack for the trip:\n1. Passport.\n2. Charger.\n3. Headphones.\n4. Snacks.\n5. Water bottle.",
+  "app_category": "Other"
+}
+
+{
+  "input": "point one the api is too slow point two the error messages aren't helpful point three the documentation is outdated",
+  "output": "1. The API is too slow.\n2. The error messages aren't helpful.\n3. The documentation is outdated.",
+  "app_category": "Work"
+}
+
+{
+  "input": "for the grocery list number one rice number two dal number three onions number four tomatoes number five oil",
+  "output": "For the grocery list:\n1. Rice.\n2. Dal.\n3. Onions.\n4. Tomatoes.\n5. Oil.",
+  "app_category": "Other"
+}
+
+{
+  "input": "three reasons why we should switch first the current tool is expensive second it doesn't scale well third the support is terrible",
+  "output": "3 reasons why we should switch:\n1. The current tool is expensive.\n2. It doesn't scale well.\n3. The support is terrible.",
+  "app_category": "Work"
+}
+
+{
+  "input": "this is the number one priority right now we can't delay it",
+  "output": "This is the number one priority right now, we can't delay it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he's the number one engineer on the team nobody even comes close",
+  "output": "He's the number one engineer on the team, nobody even comes close.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "first of all thank you for your patience we really appreciate it",
+  "output": "First of all, thank you for your patience. We really appreciate it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "okay so my feedback on the design is number one the colors are too bright number two the font size is too small and number three the navigation is confusing",
+  "output": "Okay, so my feedback on the design is:\n1. The colors are too bright.\n2. The font size is too small.\n3. The navigation is confusing.",
+  "app_category": "Work"
+}
+
+{
+  "input": "hi team here are the updates from today's meeting number one we're moving the launch date to april fifteenth number two the marketing team will prepare assets by next week number three engineering needs to fix the checkout bug before launch",
+  "output": "Hi team, here are the updates from today's meeting:\n1. We're moving the launch date to April 15th.\n2. The marketing team will prepare assets by next week.\n3. Engineering needs to fix the checkout bug before launch.",
+  "app_category": "Work"
+}
+
+{
+  "input": "um so like the steps are first clone the repo second install dependencies third run the dev server and fourth open dashboard",
+  "output": "So like, the steps are:\n1. Clone the repo.\n2. Install dependencies.\n3. Run the dev server.\n4. Open dashboard.",
+  "app_category": "Work"
+}
+
+{
+  "input": "one thing I noticed is the button is misaligned on mobile",
+  "output": "One thing I noticed is the button is misaligned on mobile.",
+  "app_category": "Work"
+}
+
+{
+  "input": "my goals for this quarter are number one ship the v two release number two improve test coverage to eighty percent and number three reduce page load time by thirty percent",
+  "output": "My goals for this quarter are:\n1. Ship the v2 release.\n2. Improve test coverage to 80%.\n3. Reduce page load time by 30%.",
+  "app_category": "Other"
+}
+
+{
+  "input": "bullet point buy groceries bullet point pick up laundry bullet point call the electrician bullet point pay the wifi bill",
+  "output": "\u2022 Buy groceries.\n\u2022 Pick up laundry.\n\u2022 Call the electrician.\n\u2022 Pay the wifi bill.",
+  "app_category": "Other"
+}
+
+{
+  "input": "so the agenda for tomorrow is number one standup at nine am number two design review at eleven number three lunch with the client at one pm and number four sprint retro at four",
+  "output": "So, the agenda for tomorrow is:\n1. Standup at 9 AM.\n2. Design review at 11.\n3. Lunch with the client at 1 PM.\n4. Sprint retro at 4.",
+  "app_category": "Work"
+}
+
+{
+  "input": "yes yes that's exactly what i was thinking",
+  "output": "Yes, yes, that's exactly what I was thinking.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "it's very very important that we don't miss this deadline",
+  "output": "It's very, very important that we don't miss this deadline.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the the server keeps crashing under load",
+  "output": "The server keeps crashing under load.",
+  "app_category": "Work"
+}
+
+{
+  "input": "go go go we need to ship this today",
+  "output": "Go, go, go! We need to ship this today.",
+  "app_category": "Work"
+}
+
+{
+  "input": "that was so so good like seriously amazing",
+  "output": "That was so, so good, like seriously amazing.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the error message says connection refused",
+  "output": "The error message says 'Connection refused'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "she asked me are we still on for lunch",
+  "output": "She asked me, 'Are we still on for lunch?'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "bring your laptop charger notebook and pen",
+  "output": "Bring your laptop, charger, notebook, and pen.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "my agenda is number one review prs number two attend sync number three write documentation",
+  "output": "My agenda is:\n1. Review PRs.\n2. Attend sync.\n3. Write documentation.",
+  "app_category": "Work"
+}
+
+{
+  "input": "perfect",
+  "output": "Perfect.",
+  "app_category": "Work"
+}
+
+{
+  "input": "no no no we can't do that",
+  "output": "No, no, no, we can't do that.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the requirements are fast reliable secure and cheap",
+  "output": "The requirements are fast, reliable, secure, and cheap.",
+  "app_category": "Work"
+}
+
+{
+  "input": "maybe we could just",
+  "output": "Maybe we could just",
+  "app_category": "Work"
+}
+
+{
+  "input": "is this a joke or are they serious",
+  "output": "Is this a joke or are they serious?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "yeah",
+  "output": "Yeah.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "yikes the server load is spiking",
+  "output": "Yikes, the server load is spiking.",
+  "app_category": "Work"
+}
+
+{
+  "input": "why would anyone do it that way seriously",
+  "output": "Why would anyone do it that way seriously?",
+  "app_category": "Work"
+}
+
+{
+  "input": "wait wait let me check something",
+  "output": "Wait, wait, let me check something.",
+  "app_category": "Work"
+}
+
+{
+  "input": "bullet point call the vendor bullet point approve the invoice bullet point send the receipt",
+  "output": "\u2022 Call the vendor.\n\u2022 Approve the invoice.\n\u2022 Send the receipt.",
+  "app_category": "Other"
+}
+
+{
+  "input": "it was a really really bad idea",
+  "output": "It was a really, really bad idea.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i was trying to debug the memory leak all afternoon and it turns out it was just an unclosed database connection in the background worker the whole time i could have saved three hours if i had just checked the connection pool logs first",
+  "output": "I was trying to debug the memory leak all afternoon, and it turns out it was just an unclosed database connection in the background worker the whole time. I could have saved 3 hours if I had just checked the connection pool logs first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "so i was looking at the metrics and",
+  "output": "So, I was looking at the metrics and",
+  "app_category": "Work"
+}
+
+{
+  "input": "first we review the code second we merge it third we deploy",
+  "output": "1. We review the code.\n2. We merge it.\n3. We deploy.",
+  "app_category": "Work"
+}
+
+{
+  "input": "alright",
+  "output": "Alright.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "number one create the database number two write the endpoints number three test the api",
+  "output": "1. Create the database.\n2. Write the endpoints.\n3. Test the API.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the console says error reading from undefined",
+  "output": "The console says 'Error reading from undefined'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "she texted me are we still good for the standup tomorrow",
+  "output": "She texted me, 'Are we still good for the standup tomorrow?'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "remember to grab your badge access card laptop and charger before the trip",
+  "output": "Remember to grab your badge, access card, laptop, and charger before the trip.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the sprint tasks are number one write unit tests number two fix the auth bug number three deploy to staging",
+  "output": "The sprint tasks are:\n1. Write unit tests.\n2. Fix the auth bug.\n3. Deploy to staging.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the log shows failed to connect to database",
+  "output": "The log shows 'Failed to connect to database'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "pack sunscreen water bottle snacks and a spare battery for the trek",
+  "output": "Pack sunscreen, water bottle, snacks, and a spare battery for the trek.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "my daily schedule is first check emails then standup then deep work then meetings",
+  "output": "My daily schedule is:\n1. Check emails.\n2. Standup.\n3. Deep work.\n4. Meetings.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the exception reads cannot read property length of null",
+  "output": "The exception reads 'Cannot read property length of null'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he told me we're going live next thursday not friday",
+  "output": "He told me, 'We're going live next Thursday, not Friday.'",
+  "app_category": "Work"
+}
+
+{
+  "input": "for the trip bring your passport visa ticket reservation and hotel confirmation",
+  "output": "For the trip, bring your passport, visa, ticket, reservation, and hotel confirmation.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "first I review my notifications second check tasks third join standups fourth focus sessions",
+  "output": "1. I review my notifications.\n2. Check tasks.\n3. Join standups.\n4. Focus sessions.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the terminal showed npm error code E four zero four package not found",
+  "output": "The terminal showed 'npm error code E404, package not found'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we need an immediate root cause analysis this is NOT acceptable to our clients",
+  "output": "We need an immediate root cause analysis, this is not acceptable to our clients.",
+  "app_category": "Work"
+}
+
+{
+  "input": "she asked me why didnt you ping me before sending the email out",
+  "output": "She asked me, 'Why didn't you ping me before sending the email out?'",
+  "app_category": "Work"
+}
+
+{
+  "input": "bring a laptop charger headphones notebook and a water bottle to the offsite",
+  "output": "Bring a laptop, charger, headphones, notebook, and a water bottle to the offsite.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the release checklist is one smoke test two staging validation three prod deploy four monitor",
+  "output": "The release checklist is:\n1. Smoke test.\n2. Staging validation.\n3. Prod deploy.\n4. Monitor.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the server log shows disk quota exceeded for user root",
+  "output": "The server log shows 'Disk quota exceeded for user root'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the grocery list is apples bananas yogurt eggs and whole wheat bread",
+  "output": "The grocery list is apples, bananas, yogurt, eggs, and whole wheat bread.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "things to do today number one gym number two groceries number three call doctor",
+  "output": "Things to do today:\n1. Gym.\n2. Groceries.\n3. Call doctor.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the app keeps showing request timed out when I try to open my profile",
+  "output": "The app keeps showing 'Request timed out' when I try to open my profile.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "dad asked me have you filed your taxes yet the deadline is tomorrow",
+  "output": "Dad asked me, 'Have you filed your taxes yet? The deadline is tomorrow.'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the camping list is tent sleeping bag torch matches first aid kit and snacks",
+  "output": "The camping list is tent, sleeping bag, torch, matches, first aid kit, and snacks.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "weekend tasks are first get haircut second pay electricity bill third plan trip",
+  "output": "Weekend tasks are:\n1. Get haircut.\n2. Pay electricity bill.\n3. Plan trip.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the alert error message reads session token has expired please log in again",
+  "output": "The alert error message reads 'Session token has expired, please log in again'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "manager told me the client wants this delivered by end of next week not month",
+  "output": "Manager told me, 'The client wants this delivered by end of next week, not month.'",
+  "app_category": "Work"
+}
+
+{
+  "input": "the launch checklist is first announce second share doc third monitor slack fourth send follow up",
+  "output": "The launch checklist is:\n1. Announce.\n2. Share doc.\n3. Monitor Slack.\n4. Send follow up.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he asked me why is the test environment different from production the configs should match",
+  "output": "He asked me, 'Why is the test environment different from production? The configs should match.'",
+  "app_category": "Work"
+}
+
+{
+  "input": "check in items are passport boarding pass phone charger and travel pillow",
+  "output": "Check in items are passport, boarding pass, phone, charger, and travel pillow.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the phone shows no SIM detected please restart your device",
+  "output": "The phone shows 'No SIM detected, please restart your device'.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "she said we should leave by seven sharp no later traffic on the bridge",
+  "output": "She said, 'We should leave by 7 sharp, no later, traffic on the bridge.'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "day trip requirements are snacks water sunscreen hat and comfortable shoes",
+  "output": "Day trip requirements are snacks, water, sunscreen, hat, and comfortable shoes.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "my reading list this month is one mindset two atomic habits three sapiens",
+  "output": "My reading list this month is:\n1. Mindset.\n2. Atomic Habits.\n3. Sapiens.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the warning reads unable to verify server certificate connection may not be secure",
+  "output": "The warning reads 'Unable to verify server certificate, connection may not be secure'.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "bro asked me where were you yesterday we were waiting for three hours",
+  "output": "Bro asked me, 'Where were you yesterday? We were waiting for 3 hours.'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the sprint items are one user profile page two notification settings three logout flow",
+  "output": "The sprint items are:\n1. User profile page.\n2. Notification settings.\n3. Logout flow.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the stack trace says module not found cannot resolve path to components",
+  "output": "The stack trace says 'Module not found: cannot resolve path to components'.",
+  "app_category": "Work"
+}
+
+{
+  "input": "friend said meet me at the gateway at six not five I was wrong",
+  "output": "Friend said, 'Meet me at the gateway at 6, not 5, I was wrong.'",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the task list is one finish designs two get approval three implement four test",
+  "output": "The task list is:\n1. Finish designs.\n2. Get approval.\n3. Implement.\n4. Test.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he put a comma between every word he spoke",
+  "output": "He put a comma between every word he spoke.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "is it a dash or a hyphen",
+  "output": "Is it a dash or a hyphen?",
+  "app_category": "Work"
+}
+
+{
+  "input": "there is an exclamation mark next to his name",
+  "output": "There is an exclamation mark next to his name.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we are looking at a period of three weeks",
+  "output": "We are looking at a period of 3 weeks.",
+  "app_category": "Work"
+}
+
+{
+  "input": "my new email has a dot between first and last name",
+  "output": "My new email has a dot between first and last name.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "she has a question mark over her head right now",
+  "output": "She has a question mark over her head right now.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the stock market showed a dash of green today",
+  "output": "The stock market showed a dash of green today.",
+  "app_category": "Work"
+}
+
+{
+  "input": "just read the text up to the colon",
+  "output": "Just read the text up to the colon.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i don't understand what this semicolon is doing in the code",
+  "output": "I don't understand what this semicolon is doing in the code.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he is going through a rough period",
+  "output": "He is going through a rough period.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "can you draw an asterisk next to the important parts",
+  "output": "Can you draw an asterisk next to the important parts?",
+  "app_category": "Work"
+}
+
+{
+  "input": "i saw a single quote mark on the wall",
+  "output": "I saw a single quote mark on the wall.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "she used an exclamation point to emphasize her anger",
+  "output": "She used an exclamation point to emphasize her anger.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "do not forget to close the parenthesis",
+  "output": "Do not forget to close the parenthesis.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the pound sign on my phone is broken",
+  "output": "The pound sign on my phone is broken.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we are currently in the grace period",
+  "output": "We are currently in the grace period.",
+  "app_category": "Work"
+}
+
+{
+  "input": "this raises a huge question mark for our budget",
+  "output": "This raises a huge question mark for our budget.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i added a forward slash to the url path",
+  "output": "I added a forward slash to the URL path.",
+  "app_category": "Work"
+}
+
+{
+  "input": "just follow the dot to find the location",
+  "output": "Just follow the dot to find the location.",
+  "app_category": "Personal"
+}
+{
+  "input": "no no no this is completely unacceptable",
+  "output": "No, no, no, this is completely unacceptable.",
+  "app_category": "Work"
+}
+
+{
+  "input": "wait wait wait i forgot my keys",
+  "output": "Wait, wait, wait, I forgot my keys.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "it was a very very very long meeting",
+  "output": "It was a very, very, very long meeting.",
+  "app_category": "Work"
+}
+
+{
+  "input": "go go go we are going to be late",
+  "output": "Go, go, go, we are going to be late.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "please please please let me know by today",
+  "output": "Please, please, please let me know by today.",
+  "app_category": "Work"
+}
+
+{
+  "input": "that is so so so cool",
+  "output": "That is so, so, so cool.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "i really really really need that report tomorrow",
+  "output": "I really, really, really need that report tomorrow.",
+  "app_category": "Work"
+}
+
+{
+  "input": "yes yes yes that is exactly what i meant",
+  "output": "Yes, yes, yes, that is exactly what I meant.",
+  "app_category": "Work"
+}
+
+{
+  "input": "stop stop stop the deployment is broken",
+  "output": "Stop, stop, stop, the deployment is broken.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we have to move fast fast fast to beat the deadline",
+  "output": "We have to move fast, fast, fast to beat the deadline.",
+  "app_category": "Work"
+}
+
+{
+  "input": "it took a long long long time to compile",
+  "output": "It took a long, long, long time to compile.",
+  "app_category": "Work"
+}
+
+{
+  "input": "okay okay okay i will do it right now",
+  "output": "Okay, okay, okay, I will do it right now.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he was very very very angry about the downtime",
+  "output": "He was very, very, very angry about the downtime.",
+  "app_category": "Work"
+}
+
+{
+  "input": "never never never push to production without a review",
+  "output": "Never, never, never push to production without a review.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i am just so so so tired of fixing the same bug",
+  "output": "I am just so, so, so tired of fixing the same bug.",
+  "app_category": "Work"
+}
+
+{
+  "input": "fine fine fine we can use the new api",
+  "output": "Fine, fine, fine, we can use the new API.",
+  "app_category": "Work"
+}
+
+{
+  "input": "boy oh boy that was a close close close call",
+  "output": "Boy oh boy, that was a close, close, close call.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "quick quick quick grab the charger before the laptop dies",
+  "output": "Quick, quick, quick, grab the charger before the laptop dies.",
+  "app_category": "Work"
+}
+
+{
+  "input": "that is a big big big mistake",
+  "output": "That is a big, big, big mistake.",
+  "app_category": "Work"
+}
+
+{
+  "input": "sure sure sure i can help you with the database migration",
+  "output": "Sure, sure, sure, I can help you with the database migration.",
+  "app_category": "Work"
+}
+

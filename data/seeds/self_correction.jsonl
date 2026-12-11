@@ -1,0 +1,1283 @@
+{
+  "input": "the meeting is at three no wait four pm",
+  "output": "The meeting is at 4 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "send it to john no wait sarah",
+  "output": "Send it to Sarah.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we need five no wait ten copies of the report",
+  "output": "We need 10 copies of the report.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i'll be there tuesday sorry wednesday",
+  "output": "I'll be there Wednesday.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the deadline is friday actually no monday",
+  "output": "The deadline is Monday.",
+  "app_category": "Work"
+}
+
+{
+  "input": "assign it to mike no sorry to david",
+  "output": "Assign it to David.",
+  "app_category": "Other"
+}
+
+{
+  "input": "lets meet at starbucks wait no the office",
+  "output": "Let's meet at the office.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "book the flight for saturday sorry sunday morning",
+  "output": "Book the flight for Sunday morning.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the call is at two thirty no wait three thirty pm with the client",
+  "output": "The call is at 3:30 PM with the client.",
+  "app_category": "Work"
+}
+
+{
+  "input": "add it to the sprint backlog wait actually the icebox",
+  "output": "Add it to the icebox.",
+  "app_category": "Other"
+}
+
+{
+  "input": "i i think we should reconsider the approach",
+  "output": "I think we should reconsider the approach.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we should we should probably start testing earlier next sprint",
+  "output": "We should probably start testing earlier next sprint.",
+  "app_category": "Work"
+}
+
+{
+  "input": "go to the store the grocery store and pick up milk",
+  "output": "Go to the grocery store and pick up milk.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "can you can you check if the build passed",
+  "output": "Can you check if the build passed?",
+  "app_category": "Work"
+}
+
+{
+  "input": "merge it into main actually no the develop branch",
+  "output": "Merge it into the develop branch.",
+  "app_category": "Work"
+}
+
+{
+  "input": "set priority to high no wait make it critical",
+  "output": "Set priority to critical.",
+  "app_category": "Other"
+}
+
+{
+  "input": "pick me up at seven sorry seven thirty",
+  "output": "Pick me up at 7:30.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the function returns a string no sorry an integer",
+  "output": "The function returns an integer.",
+  "app_category": "Other"
+}
+
+{
+  "input": "we have eight people sorry nine including the intern",
+  "output": "We have 9 people, including the intern.",
+  "app_category": "Work"
+}
+
+{
+  "input": "use postgres wait no use redis for the cache layer",
+  "output": "Use Redis for the cache layer.",
+  "app_category": "Work"
+}
+
+{
+  "input": "tag it as a bug no wait a feature request",
+  "output": "Tag it as a feature request.",
+  "app_category": "Other"
+}
+
+{
+  "input": "order from pizza hut actually no dominos",
+  "output": "Order from Dominos.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the issue is in the frontend no wait the backend api",
+  "output": "The issue is in the backend API.",
+  "app_category": "Work"
+}
+
+{
+  "input": "install express no actually install fastify it's faster",
+  "output": "Install Fastify, it's faster.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the api the the api endpoint is returning a five hundred error",
+  "output": "The API endpoint is returning a 500 error.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i want i want to book the conference room for tomorrow",
+  "output": "I want to book the conference room for tomorrow.",
+  "app_category": "Work"
+}
+
+{
+  "input": "schedule it for next week wait actually the week after",
+  "output": "Schedule it for the week after.",
+  "app_category": "Work"
+}
+
+{
+  "input": "rename the file to utils dot js sorry utils dot ts",
+  "output": "Rename the file to utils.ts.",
+  "app_category": "Other"
+}
+
+{
+  "input": "i'll take the large no wait the medium coffee please",
+  "output": "I'll take the medium coffee please.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "it costs twenty dollars no sorry twenty five dollars with tax",
+  "output": "It costs $25 with tax.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the bug is in the navigation bar no sorry the footer",
+  "output": "The bug is in the footer.",
+  "app_category": "Work"
+}
+
+{
+  "input": "cancel the subscription wait no actually just downgrade it",
+  "output": "Just downgrade it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i'll send you the report on tuesday no actually wednesday",
+  "output": "I'll send you the report on Wednesday.",
+  "app_category": "Work"
+}
+
+{
+  "input": "use postgres wait no use mongodb for this service",
+  "output": "Use MongoDB for this service.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i ordered two pizzas no sorry three pizzas",
+  "output": "I ordered 3 pizzas.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we have three no wait four tickets left",
+  "output": "We have 4 tickets left.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "assign the ticket to me sorry no to ankit",
+  "output": "Assign the ticket to Ankit.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we need to review the frontend sorry the backend code",
+  "output": "We need to review the backend code.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i'm bringing five friends no actually six friends to the party",
+  "output": "I'm bringing 6 friends to the party.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the presentation is tomorrow wait no on thursday",
+  "output": "The presentation is on Thursday.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the meeting starts at ten no wait eleven am",
+  "output": "The meeting starts at 11 AM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "change the color to blue no actually make it red",
+  "output": "Make it red.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the issue is in line forty no sorry line forty two",
+  "output": "The issue is in line 42.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the error code is five oh three sorry five oh four",
+  "output": "The error code is 504.",
+  "app_category": "Work"
+}
+
+{
+  "input": "it'll cost two hundred dollars no wait two hundred and fifty dollars",
+  "output": "It'll cost $250.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "let's meet at the cafe no sorry the office",
+  "output": "Let's meet at the office.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the flight is at six pm no sorry seven thirty pm",
+  "output": "The flight is at 7:30 PM.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "ping sarah actually no ping the whole team about this",
+  "output": "Ping the whole team about this.",
+  "app_category": "Work"
+}
+
+{
+  "input": "close the ticket no actually just move it back to in progress",
+  "output": "Just move it back to in progress.",
+  "app_category": "Work"
+}
+
+{
+  "input": "update the readme no wait update the changelog first",
+  "output": "Update the changelog first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let's meet at three pm sorry four pm",
+  "output": "Let's meet at 4 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "send it to raj no wait actually to the whole design team",
+  "output": "Send it to the whole design team.",
+  "app_category": "Work"
+}
+
+{
+  "input": "block monday no wait block tuesday for the planning session",
+  "output": "Block Tuesday for the planning session.",
+  "app_category": "Work"
+}
+
+{
+  "input": "deploy to staging no actually deploy to production directly",
+  "output": "Deploy to production directly.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the issue is in the header actually no in the footer",
+  "output": "The issue is in the footer.",
+  "app_category": "Work"
+}
+
+{
+  "input": "set the deadline for friday no let's give them until monday",
+  "output": "Let's give them until Monday.",
+  "app_category": "Work"
+}
+
+{
+  "input": "reach out to the client today actually wait for the report first",
+  "output": "Wait for the report first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the error is on line forty two no wait line forty five",
+  "output": "The error is on line 45.",
+  "app_category": "Work"
+}
+
+{
+  "input": "push the release by one week actually by two weeks for safety",
+  "output": "Push the release by 2 weeks for safety.",
+  "app_category": "Work"
+}
+
+{
+  "input": "invite nikhil to the call no actually just share the recording with him",
+  "output": "Just share the recording with him.",
+  "app_category": "Work"
+}
+
+{
+  "input": "flag it as critical no wait medium priority is fine",
+  "output": "Medium priority is fine.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i'll join the five pm standup no sorry the five thirty standup",
+  "output": "I'll join the 5:30 standup.",
+  "app_category": "Work"
+}
+
+{
+  "input": "assign it to the backend team no actually to the full stack team",
+  "output": "Assign it to the full stack team.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we launch on the twentieth no wait actually the twenty second",
+  "output": "We launch on the 22nd.",
+  "app_category": "Work"
+}
+
+{
+  "input": "send the weekly report to the cto no sorry the entire leadership team",
+  "output": "Send the weekly report to the entire leadership team.",
+  "app_category": "Work"
+}
+
+{
+  "input": "schedule it for two pm wait sorry let's do three pm instead",
+  "output": "Let's do 3 PM instead.",
+  "app_category": "Work"
+}
+
+{
+  "input": "bump the version to two dot one no wait two dot two",
+  "output": "Bump the version to 2.2.",
+  "app_category": "Work"
+}
+
+{
+  "input": "add a comment in the code no actually document it in the wiki",
+  "output": "Document it in the wiki.",
+  "app_category": "Work"
+}
+
+{
+  "input": "block two hours for review sorry wait let's just do one hour for review",
+  "output": "Let's just do 1 hour for review.",
+  "app_category": "Work"
+}
+
+{
+  "input": "merge the branch now no wait we need one more review first",
+  "output": "We need one more review first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "book the flight for thursday wait sorry friday morning",
+  "output": "Book the flight for Friday morning.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "call him at noon no wait text him first",
+  "output": "Text him first.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "get the blue one no actually red one it matches better",
+  "output": "Get the red one, it matches better.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "reserve a table for five no wait six people for saturday night",
+  "output": "Reserve a table for 6 people for Saturday night.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "let's meet at coffee bean no actually the usual spot",
+  "output": "Let's meet at the usual spot.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "take the highway no actually the side route it is faster today",
+  "output": "Take the side route, it is faster today.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "buy two tickets no wait three one more person is joining",
+  "output": "Buy 3 tickets, one more person is joining.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "add them to the group no sorry just tell them directly",
+  "output": "Just tell them directly.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "pay by cash no wait I'll use the card",
+  "output": "I'll use the card.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "meet at the station wait sorry at the mall entrance",
+  "output": "Meet at the mall entrance.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "watch that show no actually let's start the new series",
+  "output": "Let's start the new series.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "gift the blue scarf sorry wait the green scarf she said she liked green",
+  "output": "Gift the green scarf, she said she liked green.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we leave at seven no wait eight",
+  "output": "We leave at 8.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "tell mom I'll be home by six no wait eight it's going to be late",
+  "output": "Tell mom I'll be home by 8, it's going to be late.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "order the medium no sorry large pizza we are five people",
+  "output": "Order the large pizza, we are 5 people.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "let's skip dessert no actually get one to share",
+  "output": "Let's get one to share.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "split the bill evenly sorry wait let me just pay it's easier",
+  "output": "Let me just pay, it's easier.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "add sugar sorry actually skip it I'm cutting down",
+  "output": "Skip it, I'm cutting down.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "wake him up no wait let him sleep he was up late",
+  "output": "Let him sleep, he was up late.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "send flowers to the office no actually her home address",
+  "output": "Send flowers to her home address.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "go left no sorry right the map is saying right",
+  "output": "Go right, the map is saying right.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "follow up with the vendor tomorrow no actually call the vendor today it's urgent",
+  "output": "Call the vendor today, it's urgent.",
+  "app_category": "Work"
+}
+
+{
+  "input": "ship the feature in version three no wait two dot five",
+  "output": "Ship the feature in version 2.5.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the meeting is wednesday at two no wait thursday at two",
+  "output": "The meeting is Thursday at 2.",
+  "app_category": "Work"
+}
+
+{
+  "input": "fire up a new instance no actually scale the existing one",
+  "output": "Scale the existing one.",
+  "app_category": "Work"
+}
+
+{
+  "input": "send it for external no wait internal review first",
+  "output": "Send it for internal review first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "highlight it in red no sorry yellow for the presentation",
+  "output": "Highlight it in yellow for the presentation.",
+  "app_category": "Work"
+}
+
+{
+  "input": "write the test cases now no actually once the feature is stable",
+  "output": "Write the test cases once the feature is stable.",
+  "app_category": "Work"
+}
+
+{
+  "input": "drop it from scope no wait the client specifically needs this one",
+  "output": "The client specifically needs this one.",
+  "app_category": "Work"
+}
+
+{
+  "input": "lock the config no actually let the team review the config first",
+  "output": "Let the team review the config first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "remind the team at noon actually five pm they'll actually read it",
+  "output": "Remind the team at 5 PM, they'll actually read it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "update the SDK to version four no wait three dot eight it is stable",
+  "output": "Update the SDK to version 3.8, it is stable.",
+  "app_category": "Work"
+}
+
+{
+  "input": "book the conference room for an hour no actually two hours we'll run long",
+  "output": "Book the conference room for 2 hours, we'll run long.",
+  "app_category": "Work"
+}
+
+{
+  "input": "give debug access to vikas no actually to the entire backend team",
+  "output": "Give debug access to the entire backend team.",
+  "app_category": "Work"
+}
+
+{
+  "input": "kick off the war room now no wait let's try the hotfix first",
+  "output": "Let's try the hotfix first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i'll send you the proposal on friday sorry thursday to give you more time",
+  "output": "I'll send you the proposal on Thursday to give you more time.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the bug is in the login service wait sorry the auth middleware",
+  "output": "The bug is in the auth middleware.",
+  "app_category": "Work"
+}
+
+{
+  "input": "estimate it at two points no wait five it's bigger than we thought",
+  "output": "Estimate it at 5 points, it's bigger than we thought.",
+  "app_category": "Work"
+}
+
+{
+  "input": "cancel the subscription no wait actually just pause it for a month",
+  "output": "Just pause it for a month.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the deadline is the tenth no wait the twelfth my calendar had it wrong",
+  "output": "The deadline is the 12th, my calendar had it wrong.",
+  "app_category": "Work"
+}
+
+{
+  "input": "close the sprint no actually let's carry over the last two tickets",
+  "output": "Let's carry over the last 2 tickets.",
+  "app_category": "Work"
+}
+
+{
+  "input": "increase timeout to thirty seconds no wait sixty seconds it gives more headroom",
+  "output": "Increase timeout to 60 seconds, it gives more headroom.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i'll join the three pm no actually the four pm call",
+  "output": "I'll join the 4 PM call.",
+  "app_category": "Work"
+}
+
+{
+  "input": "post the update to the dev channel actually to the general channel",
+  "output": "Post the update to the general channel.",
+  "app_category": "Work"
+}
+
+{
+  "input": "roll back to version one dot four no wait one dot five it was stable",
+  "output": "Roll back to version 1.5, it was stable.",
+  "app_category": "Work"
+}
+
+{
+  "input": "mark the ticket as done no wait blocked it needs input from design",
+  "output": "Mark the ticket as blocked, it needs input from design.",
+  "app_category": "Work"
+}
+
+{
+  "input": "send the report today no wait tomorrow once the data is finalized",
+  "output": "Send the report tomorrow once the data is finalized.",
+  "app_category": "Work"
+}
+
+{
+  "input": "assign it to me no wait to priya she has more context on this",
+  "output": "Assign it to Priya, she has more context on this.",
+  "app_category": "Work"
+}
+
+{
+  "input": "turn off push notifications no wait just reduce the frequency",
+  "output": "Just reduce the frequency.",
+  "app_category": "Work"
+}
+
+{
+  "input": "close the support ticket no actually reopen the ticket the issue came back",
+  "output": "Reopen the ticket, the issue came back.",
+  "app_category": "Work"
+}
+
+{
+  "input": "skip the design review no wait we need to align before coding",
+  "output": "We need to align before coding.",
+  "app_category": "Work"
+}
+
+{
+  "input": "update the staging DB no wait production directly it's a config fix",
+  "output": "Update the production directly, it's a config fix.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the sprint ends on friday no wait thursday I had the date wrong",
+  "output": "The sprint ends on Thursday, I had the date wrong.",
+  "app_category": "Work"
+}
+
+{
+  "input": "add caching now actually let's profile first to see if catching is needed",
+  "output": "Let's profile first to see if caching is needed.",
+  "app_category": "Work"
+}
+
+{
+  "input": "turn off the feature for all users no wait just for new signups",
+  "output": "Turn off the feature for new signups.",
+  "app_category": "Work"
+}
+
+{
+  "input": "book a one hour slot I mean forty five minutes is enough",
+  "output": "45 minutes is enough.",
+  "app_category": "Work"
+}
+
+{
+  "input": "push it to the release branch no wait create a separate hotfix branch",
+  "output": "Create a separate hotfix branch.",
+  "app_category": "Work"
+}
+
+{
+  "input": "raise the alert threshold to five hundred no wait make it three hundred",
+  "output": "Raise the alert threshold to 300.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let's write it in python no wait typescript it's more consistent with the stack",
+  "output": "Let's write it in TypeScript, it's more consistent with the stack.",
+  "app_category": "Work"
+}
+
+{
+  "input": "scale down the pods to two no wait four we still have traffic",
+  "output": "Scale down the pods to 4, we still have traffic.",
+  "app_category": "Work"
+}
+
+{
+  "input": "schedule the post mortem for monday actually let's do it today while it's fresh",
+  "output": "Let's do it today while it's fresh.",
+  "app_category": "Work"
+}
+
+{
+  "input": "export it as CSV no wait JSON it is easier for the other team to process",
+  "output": "Export it as JSON, it is easier for the other team to process.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the daily sync is at nine am no wait nine thirty am",
+  "output": "The daily sync is at 9:30 AM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "mute the notifications no actually mute everything except prod",
+  "output": "Mute everything except prod.",
+  "app_category": "Work"
+}
+
+{
+  "input": "invite the QA lead no wait the test engineer she's handling this",
+  "output": "Invite the test engineer, she's handling this.",
+  "app_category": "Work"
+}
+
+{
+  "input": "split into two stories no wait three it's complex enough",
+  "output": "Split into 3 stories, it's complex enough.",
+  "app_category": "Work"
+}
+
+{
+  "input": "set up alerts for errors above five percent no wait two percent it's safer",
+  "output": "Set up alerts for errors above 2%, it's safer.",
+  "app_category": "Work"
+}
+
+{
+  "input": "give him view access no wait edit access he'll need to update things",
+  "output": "Give him edit access, he'll need to update things.",
+  "app_category": "Work"
+}
+
+{
+  "input": "make the button green no wait blue it matches the brand color",
+  "output": "Make the button blue, it matches the brand color.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let's do a soft launch on thursday no wait friday it gives us more buffer",
+  "output": "Let's do the soft launch on Friday, it gives us more buffer.",
+  "app_category": "Work"
+}
+
+{
+  "input": "skip the handoff doc no actually write a short handoff doc so qa isn't lost",
+  "output": "Write a short handoff doc so QA isn't lost.",
+  "app_category": "Work"
+}
+
+{
+  "input": "approve it now no wait let's have one more look tomorrow",
+  "output": "Let's have one more look tomorrow.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the call is at two pm no sorry i mean two thirty pm",
+  "output": "The call is at 2:30 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "add the test to the regression suite no wait the smoke suite it's simpler",
+  "output": "Add the test to the smoke suite, it's simpler.",
+  "app_category": "Work"
+}
+
+{
+  "input": "start with the mobile app no wait the web dashboard it has more users",
+  "output": "Start with the web dashboard, it has more users.",
+  "app_category": "Work"
+}
+
+{
+  "input": "reserve two desks sorry three for the visitors they're bringing an extra person",
+  "output": "Reserve 3 desks for the visitors, they're bringing an extra person.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the build failed due to a lint error no wait it's a type error",
+  "output": "The build failed due to a type error.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let's go to that new cafe no wait the usual place",
+  "output": "Let's go to the usual place.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "pick her up at seven no wait eight she finishes late today",
+  "output": "Pick her up at 8, she finishes late today.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "ask him to come at eight sorry no at nine it gives us more time to set up",
+  "output": "Ask him to come at 9, it gives us more time to set up.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "leave in ten minutes no wait twenty minutes traffic should clear by then",
+  "output": "Leave in 20 minutes, traffic should clear by then.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "stay at the marriott no wait the airbnb it is more central and cheaper",
+  "output": "Stay at the Airbnb, it is more central and cheaper.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "invite five no actually eight people the more the merrier",
+  "output": "Invite 8 people, the more the merrier.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "get the vanilla flavor sorry chocolate flavour",
+  "output": "Get the chocolate flavor.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "drive there no let's just take an uber it's easier",
+  "output": "Let's just take an Uber, it's easier.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "turn left no wait right the restaurant is on the right side",
+  "output": "Turn right, the restaurant is on the right side.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "tell dad we'll be home at eight no wait nine we're still stuck here",
+  "output": "Tell dad we'll be home at 9, we're still stuck here.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "grab the small bag no wait the big bag we might need extra space",
+  "output": "Grab the big bag, we might need extra space.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the show starts at eight thirty no wait nine I just checked",
+  "output": "The show starts at 9, I just checked.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "cancel the reservation no wait let's check once more if we want to go",
+  "output": "Let's check once more if we want to go.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "sleep early tonight no wait watch one more episode then sleep",
+  "output": "Watch one more episode, then sleep.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "get tickets for saturday no wait sunday it's less crowded",
+  "output": "Get tickets for Sunday, it's less crowded.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "pay the full amount no wait split it in two installments",
+  "output": "Split it into 2 installments.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "deploy the feature on wednesday no wait thursday we need more testing time",
+  "output": "Deploy the feature on Thursday, we need more testing time.",
+  "app_category": "Work"
+}
+
+{
+  "input": "use the old endpoint no actually the new endpoint it is ready now",
+  "output": "Use the new endpoint, it is ready now.",
+  "app_category": "Work"
+}
+
+{
+  "input": "notify the backend team no I mean the whole engineering team",
+  "output": "Notify the whole engineering team.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "the daily standup is at nine no wait ten this week due to client calls",
+  "output": "The daily standup is at 10 this week due to client calls.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "assign this to priya no wait to the platform team it's an infra issue",
+  "output": "Assign this to the platform team, it's an infra issue.",
+  "app_category": "Work"
+}
+
+{
+  "input": "push the version to three dot zero no wait two dot nine it keeps it backward compatible",
+  "output": "Push the version to 2.9, it keeps it backward compatible.",
+  "app_category": "Work"
+}
+
+{
+  "input": "respond on tuesday no wait monday it's more urgent",
+  "output": "Respond on Monday, it's more urgent.",
+  "app_category": "Work"
+}
+
+{
+  "input": "add the fix in master no wait in the hotfix branch",
+  "output": "Add the fix in the hotfix branch.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let's skip the review today no waitlet's do it it won't take long",
+  "output": "Let's do the review, it won't take long.",
+  "app_category": "Work"
+}
+
+{
+  "input": "transfer him to HR no wait to the engineering manager directly",
+  "output": "Transfer him to the engineering manager directly.",
+  "app_category": "Work"
+}
+
+{
+  "input": "stay for one more round no I mean let's just head home it's getting late",
+  "output": "Let's just head home, it's getting late.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "message the team now no wait in five minutes let me get the update first",
+  "output": "Message the team in 5 minutes, let me get the update first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "enable the feature for premium users no wait all users let's go all in",
+  "output": "Enable the feature for all users, let's go all in.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "set it as high priority no wait actually medium we have bigger fires to put out",
+  "output": "Set it as medium priority, we have bigger fires to put out.",
+  "app_category": "Work"
+}
+
+{
+  "input": "review all open tickets no wait just the P1 ones it's more efficient",
+  "output": "Review just the P1 tickets, it's more efficient.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "move it to the arch review queue no I mean the security review queue first",
+  "output": "Move it to the security review queue first.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the presentation is tomorrow I mean day after I always get confused",
+  "output": "The presentation is the day after tomorrow, I always get confused.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "share the deck with the design team no wait with the entire product org",
+  "output": "Share the deck with the entire product org.",
+  "app_category": "Work"
+}
+
+{
+  "input": "flag it as resolved no wait let's monitor for another hour before we close it",
+  "output": "Let's monitor for another hour before we close it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "scale down to two nodes no wait three minimum for fault tolerance",
+  "output": "Scale down to 3 nodes minimum for fault tolerance.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "we need need five copies of the report",
+  "output": "We need 5 copies of the report.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the the meeting is at three pm",
+  "output": "The meeting is at 3 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i i don't think that's a good idea",
+  "output": "I don't think that's a good idea.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let's let's go to the office now",
+  "output": "Let's go to the office now.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "can you can you send me the file",
+  "output": "Can you send me the file?",
+  "app_category": "Work"
+}
+
+{
+  "input": "they they already deployed to production",
+  "output": "They already deployed to production.",
+  "app_category": "Work"
+}
+
+{
+  "input": "it will cost about about fifty bucks",
+  "output": "It will cost about 50 bucks.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "please check the the server logs",
+  "output": "Please check the server logs.",
+  "app_category": "Work"
+}
+
+{
+  "input": "she said she she will be late",
+  "output": "She said she will be late.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we have to to fix this bug today",
+  "output": "We have to fix this bug today.",
+  "app_category": "Work"
+}
+
+{
+  "input": "his name is is jonathan",
+  "output": "His name is Jonathan.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "are we are we still meeting tomorrow",
+  "output": "Are we still meeting tomorrow?",
+  "app_category": "Work"
+}
+
+{
+  "input": "i want to to book a flight for monday",
+  "output": "I want to book a flight for Monday.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "just just give me five minutes",
+  "output": "Just give me 5 minutes.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the database database is down right now",
+  "output": "The database is down right now.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we should we should probably start testing earlier",
+  "output": "We should probably start testing earlier.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the new the new api endpoint is live",
+  "output": "The new API endpoint is live.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i was thinking i was thinking we could meet at five",
+  "output": "I was thinking we could meet at 5.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "it is going it is going to be a long day",
+  "output": "It is going to be a long day.",
+  "app_category": "Work"
+}
+
+{
+  "input": "can we can we just push the release to tomorrow",
+  "output": "Can we just push the release to tomorrow?",
+  "app_category": "Work"
+}
+
+{
+  "input": "the client the client wants an update by noon",
+  "output": "The client wants an update by noon.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let me know let me know if you need help",
+  "output": "Let me know if you need help.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we need to we need to focus on performance",
+  "output": "We need to focus on performance.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i'll check i'll check the calendar and let you know",
+  "output": "I'll check the calendar and let you know.",
+  "app_category": "Work"
+}
+
+{
+  "input": "there is a there is a bug in the payment gateway",
+  "output": "There is a bug in the payment gateway.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he said that he said that the server is down",
+  "output": "He said that the server is down.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i don't think i don't think this is the right approach",
+  "output": "I don't think this is the right approach.",
+  "app_category": "Work"
+}
+
+{
+  "input": "give me give me a second to pull up the doc",
+  "output": "Give me a second to pull up the doc.",
+  "app_category": "Work"
+}
+
+{
+  "input": "what time what time is the standup today",
+  "output": "What time is the standup today?",
+  "app_category": "Work"
+}
+
+{
+  "input": "we are going we are going to need more time",
+  "output": "We are going to need more time.",
+  "app_category": "Work"
+}

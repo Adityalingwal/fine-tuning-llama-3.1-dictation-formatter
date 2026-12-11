@@ -1,0 +1,900 @@
+{
+  "input": "hey john period how are you doing question mark",
+  "output": "Hey John. How are you doing?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the project is done period let's move on to the next one",
+  "output": "The project is done. Let's move on to the next one.",
+  "app_category": "Work"
+}
+
+{
+  "input": "please send the files to john at sign gmail dot com",
+  "output": "Please send the files to john@gmail.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "are we still on for tomorrow question mark",
+  "output": "Are we still on for tomorrow?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "wow exclamation mark that's incredible exclamation mark",
+  "output": "Wow! That's incredible!",
+  "app_category": "Personal"
+}
+
+{
+  "input": "I need the following items colon milk comma eggs comma bread comma and butter",
+  "output": "I need the following items: milk, eggs, bread, and butter.",
+  "app_category": "Other"
+}
+
+{
+  "input": "wait semicolon I have another idea",
+  "output": "Wait; I have another idea.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the options are dash option A dash option B and dash option C",
+  "output": "The options are — option A — option B and — option C.",
+  "app_category": "Other"
+}
+
+{
+  "input": "I'm not sure ellipsis maybe we should wait",
+  "output": "I'm not sure... maybe we should wait.",
+  "app_category": "Work"
+}
+
+{
+  "input": "I'm not sure dot dot dot maybe we should wait",
+  "output": "I'm not sure... maybe we should wait.",
+  "app_category": "Work"
+}
+
+{
+  "input": "I'm not sure three dots maybe we should wait",
+  "output": "I'm not sure... maybe we should wait.",
+  "app_category": "Work"
+}
+
+{
+  "input": "it apostrophe s going to be fine",
+  "output": "It's going to be fine.",
+  "app_category": "Work"
+}
+
+{
+  "input": "check the docs at w w w dot example dot com slash help",
+  "output": "Check the docs at www.example.com/help.",
+  "app_category": "Work"
+}
+
+{
+  "input": "new line item one fix the login bug new line item two update the docs new line item three deploy to staging",
+  "output": "1. Fix the login bug.\n2. Update the docs.\n3. Deploy to staging.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the function takes open bracket x comma y close bracket as parameters",
+  "output": "The function takes (x, y) as parameters.",
+  "app_category": "Work"
+}
+
+{
+  "input": "add it to the array open square bracket zero close square bracket",
+  "output": "Add it to the array [0].",
+  "app_category": "Work"
+}
+
+{
+  "input": "the config is open curly bracket key colon value close curly bracket",
+  "output": "The config is {key: value}.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he said open quote I'll be there by five close quote",
+  "output": "He said \"I'll be there by 5.\"",
+  "app_category": "Personal"
+}
+
+{
+  "input": "she said quote I don't agree end quote and walked away",
+  "output": "She said \"I don't agree\" and walked away.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "use hashtag urgent for priority tickets",
+  "output": "Use #urgent for priority tickets.",
+  "app_category": "Work"
+}
+
+{
+  "input": "revenue went up by twenty percent sign this quarter",
+  "output": "Revenue went up by 20% this quarter.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the total comes to dollar sign fifty",
+  "output": "The total comes to $50.",
+  "app_category": "Other"
+}
+
+{
+  "input": "file underscore name underscore final",
+  "output": "file_name_final",
+  "app_category": "Work"
+}
+
+{
+  "input": "true pipe pipe false",
+  "output": "true || false",
+  "app_category": "Other"
+}
+
+{
+  "input": "home tilde documents",
+  "output": "home~documents",
+  "app_category": "Other"
+}
+
+{
+  "input": "star star bold text star star",
+  "output": "**bold text**",
+  "app_category": "Work"
+}
+
+{
+  "input": "check out the site at https colon forward slash forward slash example dot com",
+  "output": "Check out the site at https://example.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "john ampersand sons is a great company",
+  "output": "John & Sons is a great company.",
+  "app_category": "Work"
+}
+
+{
+  "input": "send it to alex at company dot com",
+  "output": "Send it to alex@company.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "is the report ready question mark",
+  "output": "Is the report ready?",
+  "app_category": "Work"
+}
+
+{
+  "input": "after the first clause comma add the second part",
+  "output": "After the first clause, add the second part.",
+  "app_category": "Other"
+}
+
+{
+  "input": "add a hashtag trending to the post",
+  "output": "Add a #trending to the post.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "mark it with asterisk important asterisk",
+  "output": "Mark it with *important*.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the meeting is at three pm period please be on time exclamation mark",
+  "output": "The meeting is at 3 PM. Please be on time!",
+  "app_category": "Work"
+}
+
+{
+  "input": "first thing check emails new line second thing review PRs new line third thing update docs",
+  "output": "1. Check emails.\n2. Review PRs.\n3. Update docs.",
+  "app_category": "Other"
+}
+
+{
+  "input": "note to self dash buy groceries dash call mom dash fix bike",
+  "output": "Note to self — buy groceries — call mom — fix bike.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the results were open parenthesis mostly close parenthesis positive",
+  "output": "The results were (mostly) positive.",
+  "app_category": "Work"
+}
+
+{
+  "input": "please refer to section open square bracket three close square bracket",
+  "output": "Please refer to section [3].",
+  "app_category": "Other"
+}
+
+{
+  "input": "the variable is open curly bracket name colon single quote john single quote close curly bracket",
+  "output": "The variable is {name: 'john'}.",
+  "app_category": "Other"
+}
+
+{
+  "input": "let me explain full stop the issue is with the API",
+  "output": "Let me explain. The issue is with the API.",
+  "app_category": "Work"
+}
+
+{
+  "input": "go to the website dot com",
+  "output": "Go to the website.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the score was five dash three",
+  "output": "The score was 5—3.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the hyphenated word is well dash known",
+  "output": "The hyphenated word is well—known.",
+  "app_category": "Work"
+}
+
+{
+  "input": "uh can you repeat that question mark I didn't catch it",
+  "output": "Can you repeat that? I didn't catch it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "step one open the app step two tap on settings step three enable notifications",
+  "output": "1. Open the app.\n2. Tap on settings.\n3. Enable notifications.",
+  "app_category": "Other"
+}
+
+{
+  "input": "new paragraph new paragraph",
+  "output": "\n\n\n\n",
+  "app_category": "Other"
+}
+
+{
+  "input": "new line",
+  "output": "\n",
+  "app_category": "Other"
+}
+
+{
+  "input": "tab tab tab",
+  "output": "\t\t\t",
+  "app_category": "Other"
+}
+
+{
+  "input": "next line here's the second point next line and the third one",
+  "output": "\nHere's the second point.\nAnd the third one.",
+  "app_category": "Other"
+}
+
+{
+  "input": "next paragraph let me add more context",
+  "output": "\n\nLet me add more context.",
+  "app_category": "Other"
+}
+
+{
+  "input": "we need help period or maybe not period I'm confused",
+  "output": "We need help. Or maybe not. I'm confused.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the function returns left paren x plus y right paren",
+  "output": "The function returns (x + y).",
+  "app_category": "Work"
+}
+
+{
+  "input": "my email is john at sign company dot com",
+  "output": "My email is john@company.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "merge A ampersand B into one document",
+  "output": "Merge A & B into one document.",
+  "app_category": "Work"
+}
+
+{
+  "input": "home forward slash documents forward slash project",
+  "output": "home/documents/project",
+  "app_category": "Other"
+}
+
+{
+  "input": "the meeting was really great period everyone contributed well period I think we should do this more often",
+  "output": "The meeting was really great. Everyone contributed well. I think we should do this more often.",
+  "app_category": "Work"
+}
+
+{
+  "input": "please email me at sarah dot lee at outlook dot com",
+  "output": "Please email me at sarah.lee@outlook.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the answer is yes period definitely",
+  "output": "The answer is yes. Definitely.",
+  "app_category": "Work"
+}
+
+{
+  "input": "think about it ellipsis and get back to me",
+  "output": "Think about it... and get back to me.",
+  "app_category": "Work"
+}
+
+{
+  "input": "tab name tab age tab email",
+  "output": "\tname\tage\temail",
+  "app_category": "Other"
+}
+
+{
+  "input": "set the opacity to zero dot five",
+  "output": "Set the opacity to 0.5.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the file is at slash users slash john slash documents",
+  "output": "The file is at /users/john/documents.",
+  "app_category": "Work"
+}
+
+{
+  "input": "ls pipe grep error",
+  "output": "ls | grep error",
+  "app_category": "Other"
+}
+
+{
+  "input": "hello underscore world",
+  "output": "hello_world",
+  "app_category": "Other"
+}
+
+{
+  "input": "the growth rate is twelve percent",
+  "output": "The growth rate is 12%.",
+  "app_category": "Work"
+}
+
+{
+  "input": "heading colon meeting notes new paragraph date colon march thirty first new paragraph attendees colon john comma sarah comma mike new paragraph action items colon new line dash finish design review new line dash schedule QA testing new line dash update stakeholders",
+  "output": "Heading: Meeting notes.\n\nDate: March 31st.\n\nAttendees: John, Sarah, Mike.\n\nAction items:\n— Finish design review.\n— Schedule QA testing.\n— Update stakeholders.",
+  "app_category": "Other"
+}
+
+{
+  "input": "you said quote I'll handle it end quote but nothing happened",
+  "output": "You said \"I'll handle it\" but nothing happened.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he literally said begin quote this is fine end quote while the server was on fire",
+  "output": "He literally said \"this is fine\" while the server was on fire.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the error says colon open quote undefined is not a function close quote",
+  "output": "The error says: \"undefined is not a function.\"",
+  "app_category": "Work"
+}
+
+{
+  "input": "I need the API key in the format colon key equals value ampersand key two equals value two",
+  "output": "I need the API key in the format: key = value & key 2 = value 2.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he paused em dash then continued speaking",
+  "output": "He paused — then continued speaking.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the plan is simple colon win period",
+  "output": "The plan is simple: win.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "remember dash the deadline is friday exclamation mark",
+  "output": "Remember — the deadline is Friday!",
+  "app_category": "Work"
+}
+
+{
+  "input": "this is wrong period period period",
+  "output": "This is wrong...",
+  "app_category": "Personal"
+}
+
+{
+  "input": "hello question mark are you there question mark hello question mark",
+  "output": "Hello? Are you there? Hello?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "note colon this is a work in progress open parenthesis do not share close parenthesis",
+  "output": "Note: This is a work in progress (do not share).",
+  "app_category": "Other"
+}
+
+{
+  "input": "the equation is y equals m asterisk x plus b",
+  "output": "The equation is y = m * x + b.",
+  "app_category": "Other"
+}
+
+{
+  "input": "uh sorry period I didn't mean to interrupt",
+  "output": "Sorry. I didn't mean to interrupt.",
+  "app_category": "Work"
+}
+
+{
+  "input": "this is urgent exclamation mark please respond ASAP exclamation mark",
+  "output": "This is urgent! Please respond ASAP!",
+  "app_category": "Work"
+}
+
+{
+  "input": "option A vertical bar option B vertical bar option C",
+  "output": "Option A | option B | option C.",
+  "app_category": "Other"
+}
+
+{
+  "input": "cd tilde forward slash projects",
+  "output": "cd ~/projects",
+  "app_category": "Other"
+}
+
+{
+  "input": "open brace new line tab name colon single quote john single quote comma new line tab age colon twenty five new line close brace",
+  "output": "{\n\tname: 'john',\n\tage: 25\n}",
+  "app_category": "Other"
+}
+
+{
+  "input": "please note colon the office will be closed on december twenty fifth open parenthesis christmas close parenthesis and january first open parenthesis new year's day close parenthesis",
+  "output": "Please note: the office will be closed on December 25th (Christmas) and January 1st (New Year's Day).",
+  "app_category": "Work"
+}
+
+{
+  "input": "click the dot dot dot menu in the top right corner",
+  "output": "Click the ... menu in the top right corner.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the winner is dot dot dot john exclamation mark",
+  "output": "The winner is... John!",
+  "app_category": "Personal"
+}
+
+{
+  "input": "and then she was like open quote are you kidding me question mark close quote",
+  "output": "And then she was like \"Are you kidding me?\"",
+  "app_category": "Personal"
+}
+
+{
+  "input": "step one period wake up step two period go to the gym step three period profit",
+  "output": "1. Wake up.\n2. Go to the gym.\n3. Profit.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the return type is int open bracket close bracket",
+  "output": "The return type is int[].",
+  "app_category": "Other"
+}
+
+{
+  "input": "the regex is open bracket a dash z close bracket plus",
+  "output": "The regex is [a-z]+.",
+  "app_category": "Other"
+}
+
+{
+  "input": "and I was like wait what question mark and he goes yeah",
+  "output": "And I was like wait what? And he goes yeah.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "todo colon new line open square bracket close square bracket fix the bug new line open square bracket close square bracket write tests new line open square bracket close square bracket deploy",
+  "output": "Todo:\n[] Fix the bug.\n[] Write tests.\n[] Deploy.",
+  "app_category": "Other"
+}
+
+{
+  "input": "print open parenthesis single quote hello world single quote close parenthesis",
+  "output": "print('hello world')",
+  "app_category": "Other"
+}
+
+{
+  "input": "const x equals open parenthesis a comma b close parenthesis equals greater than a plus b semicolon",
+  "output": "const x = (a, b) => a + b;",
+  "app_category": "Other"
+}
+
+{
+  "input": "if open parenthesis x greater than five close parenthesis open curly bracket new line tab return true semicolon new line close curly bracket",
+  "output": "if (x > 5) {\n\treturn true;\n}",
+  "app_category": "Other"
+}
+
+{
+  "input": "period",
+  "output": ".",
+  "app_category": "Other"
+}
+
+{
+  "input": "comma",
+  "output": ",",
+  "app_category": "Other"
+}
+
+{
+  "input": "question mark",
+  "output": "?",
+  "app_category": "Other"
+}
+
+{
+  "input": "new line new line new line",
+  "output": "\n\n\n",
+  "app_category": "Other"
+}
+
+{
+  "input": "the meeting is at three pm period don't be late exclamation mark see you there",
+  "output": "The meeting is at 3 PM. Don't be late! See you there.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "tldr colon the project is behind schedule and we need more resources",
+  "output": "TLDR: The project is behind schedule, and we need more resources.",
+  "app_category": "Work"
+}
+
+{
+  "input": "fun fact colon the human brain weighs about three pounds",
+  "output": "Fun fact: the human brain weighs about 3 pounds.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "p dot s dot I love you",
+  "output": "P.S. I love you.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "it's not a bug comma it's a feature exclamation mark",
+  "output": "It's not a bug, it's a feature!",
+  "app_category": "Work"
+}
+
+{
+  "input": "the syntax is colon function open parenthesis arg one comma arg two close parenthesis colon return type",
+  "output": "The syntax is: function(arg 1, arg 2): return type.",
+  "app_category": "Work"
+}
+
+{
+  "input": "roses are red comma new line violets are blue comma new line this is a test comma new line and so are you",
+  "output": "Roses are red,\nviolets are blue,\nthis is a test,\nand so are you.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "pros colon new line dash fast new line dash reliable new line dash cheap new paragraph cons colon new line dash hard to learn new line dash limited support",
+  "output": "Pros:\n— Fast.\n— Reliable.\n— Cheap.\n\nCons:\n— Hard to learn.\n— Limited support.",
+  "app_category": "Other"
+}
+
+{
+  "input": "please confirm receipt period thanks",
+  "output": "Please confirm receipt. Thanks.",
+  "app_category": "Work"
+}
+
+{
+  "input": "hi david comma new line the report is attached",
+  "output": "Hi David,\nthe report is attached.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he said open quote i will be there at five close quote and hung up",
+  "output": "He said \"I will be there at 5\" and hung up.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "okay period that works for me",
+  "output": "Okay. That works for me.",
+  "app_category": "Work"
+}
+
+{
+  "input": "open quote error formatting disk close quote on screen",
+  "output": "\"Error formatting disk\" on screen.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the event is on friday comma saturday comma and sunday",
+  "output": "The event is on Friday, Saturday, and Sunday.",
+  "app_category": "Work"
+}
+
+{
+  "input": "hello everyone comma new line welcome to the team",
+  "output": "Hello everyone,\nwelcome to the team.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the sign read open quote out of order close quote",
+  "output": "The sign read \"out of order\"",
+  "app_category": "Personal"
+}
+
+{
+  "input": "it is what it is",
+  "output": "It is what it is.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "name colon bob smith new line age colon thirty",
+  "output": "Name: Bob Smith\nAge: 30",
+  "app_category": "Work"
+}
+
+{
+  "input": "my response was open quote no way exclamation mark close quote",
+  "output": "My response was \"No way!\"",
+  "app_category": "Personal"
+}
+
+{
+  "input": "open parenthesis see attached document close parenthesis for details",
+  "output": "(See attached document) for details.",
+  "app_category": "Work"
+}
+
+{
+  "input": "yes exclamation mark period period period wait no period",
+  "output": "Yes!... Wait no.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "url is https colon slash slash google dot com",
+  "output": "URL is https://google.com",
+  "app_category": "Personal"
+}
+
+{
+  "input": "what comma why would you do that question mark",
+  "output": "What, why would you do that?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "hey mark comma new line are we still on for lunch question mark",
+  "output": "Hey Mark,\nare we still on for lunch?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "open quote to be or not to be close quote is from shakespeare",
+  "output": "\"To be or not to be\" is from Shakespeare.",
+  "app_category": "Other"
+}
+
+{
+  "input": "first draft colon new line title dash the future of ai new paragraph the world is changing",
+  "output": "First draft:\nTitle — The future of AI\n\nThe world is changing.",
+  "app_category": "Other"
+}
+
+{
+  "input": "twenty four slash seven customer support available",
+  "output": "24/7 customer support available.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "add the word open quote urgent close quote to the title of the email",
+  "output": "Add the word \"urgent\" to the title of the email.",
+  "app_category": "Work"
+}
+
+{
+  "input": "total price is one hundred dollars open parenthesis including tax close parenthesis",
+  "output": "Total price is $100 (including tax).",
+  "app_category": "Work"
+}
+
+{
+  "input": "wait comma actually comma never mind",
+  "output": "Wait, actually, never mind.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "topic colon finance ampersand accounting period",
+  "output": "Topic: Finance & Accounting.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i am period extremely period annoyed",
+  "output": "I am. Extremely. Annoyed.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "price drop open parenthesis from fifty to thirty dollars close parenthesis starts today",
+  "output": "Price drop (from $50 to $30) starts today.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "project alpha dash phase two is starting",
+  "output": "Project Alpha — Phase 2 is starting.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i am period just period done",
+  "output": "I am. Just. Done.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "folder path is users slash admin slash documents",
+  "output": "Folder path is users/admin/documents.",
+  "app_category": "Work"
+}
+
+{
+  "input": "client ampersand partners meeting at four pm",
+  "output": "Client & partners meeting at 4 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i can't believe it exclamation mark exclamation mark",
+  "output": "I can't believe it!!",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we need milk comma eggs comma bread",
+  "output": "We need milk, eggs, bread.",
+  "app_category": "Other"
+}
+
+{
+  "input": "urgent new line please call me asap",
+  "output": "Urgent\nPlease call me ASAP.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "who comma what comma where comma when question mark",
+  "output": "Who, what, where, when?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "it works period new line let's ship it",
+  "output": "It works.\nLet's ship it.",
+  "app_category": "Work"
+}
+
+{
+  "input": "john at example dot com",
+  "output": "john@example.com",
+  "app_category": "Work"
+}
+
+{
+  "input": "what question mark when did this happen question mark",
+  "output": "What? When did this happen?",
+  "app_category": "Personal"
+}
+
+{
+  "input": "send it to jane smith at gmail dot com",
+  "output": "Send it to janesmith@gmail.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "status is open parenthesis pending approval close parenthesis",
+  "output": "Status is (pending approval).",
+  "app_category": "Work"
+}
+
+{
+  "input": "no exclamation mark i said no exclamation mark",
+  "output": "No! I said no!",
+  "app_category": "Personal"
+}
+
+{
+  "input": "send it to john at gmail dot com",
+  "output": "Send it to john@gmail.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the website is w w w dot stayfree dot app",
+  "output": "The website is www.stayfree.app.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "go to https colon slash slash docs dot google dot com",
+  "output": "Go to https://docs.google.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "my email is john at the rate gmail dot com",
+  "output": "My email is john@gmail.com.",
+  "app_category": "Work"
+}
+
+{
+  "input": "please tag me at the rate marketing team",
+  "output": "Please tag me @marketing team.",
+  "app_category": "Work"
+}
+

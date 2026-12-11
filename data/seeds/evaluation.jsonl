@@ -1,0 +1,3157 @@
+{
+  "input": "uh we pushed the latest changes to staging just now",
+  "output": "We pushed the latest changes to staging just now.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um the package delivery arrived this morning before I woke up",
+  "output": "The package delivery arrived this morning before I woke up.",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm the onboarding session is scheduled for nine on thursday",
+  "output": "The onboarding session is scheduled for 9 on Thursday.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "er she forwarded the invoice to the accounts team already",
+  "output": "She forwarded the invoice to the accounts team already.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh the feature flag is still turned on in production",
+  "output": "The feature flag is still turned on in production.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm the design review got moved to wednesday morning",
+  "output": "The design review got moved to Wednesday morning.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "er the team standup is running fifteen minutes late today",
+  "output": "The team standup is running 15 minutes late today.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh we still haven't received the signed contract from the client",
+  "output": "We still haven't received the signed contract from the client.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um the notification came from figma not from jira",
+  "output": "The notification came from Figma, not from Jira.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh did the build pass on the main branch",
+  "output": "Did the build pass on the main branch?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm have you eaten anything today",
+  "output": "Have you eaten anything today?",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um when does the project retrospective usually happen",
+  "output": "When does the project retrospective usually happen?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "er is the office still open on saturday",
+  "output": "Is the office still open on Saturday?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh do we have a backup before we run the migration",
+  "output": "Do we have a backup before we run the migration?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm did she confirm whether she is coming to the workshop",
+  "output": "Did she confirm whether she is coming to the workshop?",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "um can you remind me what the API rate limit is set to",
+  "output": "Can you remind me what the API rate limit is set to?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "er who approved the access request for the new contractor",
+  "output": "Who approved the access request for the new contractor?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "uh is the hotfix already deployed to the eu cluster",
+  "output": "Is the hotfix already deployed to the EU cluster?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "hmm what is the wifi password at the new office",
+  "output": "What is the wifi password at the new office?",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the PR is approved you can merge it now",
+  "output": "The PR is approved. You can merge it now.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the package is out of stock I will check again tomorrow",
+  "output": "The package is out of stock. I will check again tomorrow.",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the release went out cleanly no rollback needed",
+  "output": "The release went out cleanly. No rollback needed.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "she called in sick today the meeting is postponed",
+  "output": "She called in sick today. The meeting is postponed.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the gym was closed I went for a run outside instead",
+  "output": "The gym was closed. I went for a run outside instead.",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the new onboarding doc is live all new hires must read it",
+  "output": "The new onboarding doc is live. All new hires must read it.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the credentials expired I will rotate them this afternoon",
+  "output": "The credentials expired. I will rotate them this afternoon.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the interview went really well they are sending an offer by friday",
+  "output": "The interview went really well. They are sending an offer by Friday.",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the staging environment is clean you can start testing",
+  "output": "The staging environment is clean. You can start testing.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the flight is delayed by two hours we have time to grab food",
+  "output": "The flight is delayed by 2 hours. We have time to grab food.",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "so the CI pipeline is broken and nobody has picked it up yet",
+  "output": "So the CI pipeline is broken and nobody has picked it up yet.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "well the client has not responded to the proposal in three days",
+  "output": "Well, the client has not responded to the proposal in 3 days.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "honestly I think we should push the launch by a week",
+  "output": "Honestly, I think we should push the launch by a week.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "you know the code review process has gotten way more rigorous lately",
+  "output": "You know, the code review process has gotten way more rigorous lately.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "basically the marketing team wants the feature before the campaign goes live",
+  "output": "Basically, the marketing team wants the feature before the campaign goes live.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "like I was telling you the repo was not updated before the demo",
+  "output": "Like I was telling you, the repo was not updated before the demo.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "actually she already handled the escalation this morning",
+  "output": "Actually, she already handled the escalation this morning.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "okay so let me walk you through what happened during the incident",
+  "output": "Okay, so let me walk you through what happened during the incident.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "right so the main concern here is the response latency under load",
+  "output": "Right, so the main concern here is the response latency under load.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "just letting you know the deployment window is tonight not tomorrow",
+  "output": "Just letting you know, the deployment window is tonight, not tomorrow.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the team lead past the final design for review last week",
+  "output": "The team lead past the final design for review last week.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "there releasing the update on monday without notice",
+  "output": "There releasing the update on Monday without notice.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "we should of reviewed the pull request before merging",
+  "output": "We should of reviewed the pull request before merging.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "its the third time this issue has come back",
+  "output": "Its the third time this issue has come back.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the new lead really complemented the existing culture well",
+  "output": "The new lead really complemented the existing culture well.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "can you sea any obvious problems with this approach",
+  "output": "Can you sea any obvious problems with this approach?",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "youre going to love the new dashboard they built",
+  "output": "Youre going to love the new dashboard they built.",
+  "app_category": "Personal",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "their not coming to the all hands tomorrow",
+  "output": "Their not coming to the all hands tomorrow.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "we excepted the proposal even though the pricing was high",
+  "output": "We excepted the proposal even though the pricing was high.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "he past the technical screen on the first attempt",
+  "output": "He past the technical screen on the first attempt.",
+  "app_category": "Work",
+  "bucket": "basic_formatting"
+}
+
+{
+  "input": "the ops team runs a sync every day at eight forty five am",
+  "output": "The ops team runs a sync every day at 8:45 AM.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the pharmacy closes at nine pm on weekdays",
+  "output": "The pharmacy closes at 9 PM on weekdays.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the deployment window opens at eleven pm and closes at two am",
+  "output": "The deployment window opens at 11 PM and closes at 2 AM.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "standup is at ten fifteen sharp every weekday",
+  "output": "Standup is at 10:15 sharp every weekday.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the client meeting is at three forty five pm on thursday",
+  "output": "The client meeting is at 3:45 PM on Thursday.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "flight check in opens at four thirty am tomorrow",
+  "output": "Flight check in opens at 4:30 AM tomorrow.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "dinner reservation is at eight thirty at the rooftop place",
+  "output": "Dinner reservation is at 8:30 at the rooftop place.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the interview is scheduled for eleven am on monday",
+  "output": "The interview is scheduled for 11 AM on Monday.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the gym I go to opens at five am and closes at eleven pm",
+  "output": "The gym I go to opens at 5 AM and closes at 11 PM.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the server maintenance starts at midnight and should be done by two am",
+  "output": "The server maintenance starts at midnight and should be done by 2 AM.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the annual software license comes to twelve thousand dollars",
+  "output": "The annual software license comes to $12,000.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "they quoted us around eight hundred dollars for the design work",
+  "output": "They quoted us around $800 for the design work.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "my flight upgrade cost an extra three hundred and fifty dollars",
+  "output": "My flight upgrade cost an extra $350.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the team budget for Q3 is one point five million dollars",
+  "output": "The team budget for Q3 is $1.5 million.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the catering for the event cost us forty two thousand rupees",
+  "output": "The catering for the event cost us ₹42,000.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "my monthly house rent is twenty two thousand rupees",
+  "output": "My monthly house rent is ₹22,000.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the laptop I want costs eighty five thousand rupees with warranty",
+  "output": "The laptop I want costs ₹85,000 with warranty.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we allocated five lakh rupees for the rebrand this quarter",
+  "output": "We allocated ₹5,00,000 for the rebrand this quarter.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the freelancer quoted seventy five dollars per hour for development",
+  "output": "The freelancer quoted $75 per hour for development.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we raised two point three million dollars in the seed round",
+  "output": "We raised $2.3 million in the seed round.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the sprint demo is scheduled for the twenty first of this month",
+  "output": "The sprint demo is scheduled for the 21st of this month.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the warranty expires on the fifteenth of november",
+  "output": "The warranty expires on the 15th of November.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "they are targeting a launch in early february twenty twenty six",
+  "output": "They are targeting a launch in early February 2026.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "this is the third time this month the build has failed on main",
+  "output": "This is the 3rd time this month the build has failed on main.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the contract renewal is due on the first of july",
+  "output": "The contract renewal is due on the 1st of July.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "my parents anniversary is on the twenty eighth of march",
+  "output": "My parents anniversary is on the 28th of March.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the annual report is due by the thirty first of december",
+  "output": "The annual report is due by the 31st of December.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "version three dot four launches on the ninth of this month",
+  "output": "Version 3.4 launches on the 9th of this month.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "she got the job offer on the second of april twenty twenty five",
+  "output": "She got the job offer on the 2nd of April 2025.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "Q four starts october first and ends december thirty first",
+  "output": "Q4 starts October 1st and ends December 31st.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "error rate dropped from four point two percent to zero point eight percent",
+  "output": "Error rate dropped from 4.2% to 0.8%.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the test coverage for the auth module is ninety one percent",
+  "output": "The test coverage for the auth module is 91%.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "cpu usage jumped from thirty percent to ninety two percent during the load test",
+  "output": "CPU usage jumped from 30% to 92% during the load test.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "retention improved by fourteen percent after the onboarding revamp",
+  "output": "Retention improved by 14% after the onboarding revamp.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the image takes up three point seven megabytes after compression",
+  "output": "The image takes up 3.7 MB after compression.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "latency on the new endpoint is consistently under forty milliseconds",
+  "output": "Latency on the new endpoint is consistently under 40ms.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the server ip address is one ninety two dot one sixty eight dot one dot one",
+  "output": "The server IP address is 192.168.1.1.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we need to upgrade python from three point nine to three point twelve",
+  "output": "We need to upgrade Python from 3.9 to 3.12.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the throughput went from four hundred megabytes per second to one point two gigabytes per second",
+  "output": "The throughput went from 400 MB/s to 1.2 GB/s.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the new screen has a resolution of twenty five sixty by sixteen forty four",
+  "output": "The new screen has a resolution of 2560×1644.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "she said it would cost a few hundred bucks",
+  "output": "She said it would cost a few hundred bucks.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "we probably have a couple more weeks of runway at this burn rate",
+  "output": "We probably have a couple more weeks of runway at this burn rate.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "he earns somewhere in the range of sixty to eighty thousand a year",
+  "output": "He earns somewhere in the range of 60 to 80 thousand a year.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "there were maybe fifty odd people at the event",
+  "output": "There were maybe 50 odd people at the event.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the download takes like a minute or two on average",
+  "output": "The download takes like a minute or two on average.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "um the budget for this is around a lakh give or take",
+  "output": "The budget for this is around a lakh, give or take.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "a few thousand signups came in after the product hunt launch",
+  "output": "A few thousand signups came in after the Product Hunt launch.",
+  "app_category": "Work",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "it takes roughly half an hour from the station to the office",
+  "output": "It takes roughly half an hour from the station to the office.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the package is somewhere around two to three kilos",
+  "output": "The package is somewhere around 2 to 3 kilos.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "she called like ten or fifteen times before anyone picked up",
+  "output": "She called like 10 or 15 times before anyone picked up.",
+  "app_category": "Personal",
+  "bucket": "numbers_formatting"
+}
+
+{
+  "input": "the backend is written in python no wait in node js they migrated it",
+  "output": "The backend is written in Node.js, they migrated it.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "use mongodb for the session cache no actually redis is much better suited for this",
+  "output": "Redis is much better suited for this.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "our cloud provider is aws sorry we moved to gcp last year",
+  "output": "We moved to GCP last year.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "install the npm package globally wait no just add it to dev dependencies",
+  "output": "Just add it to dev dependencies.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "spin up a new ec2 instance no sorry let's just use a docker container",
+  "output": "Let's just use a Docker container.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "escalate the issue to the cto no wait the vp of engineering handles these outages",
+  "output": "The VP of Engineering handles these outages.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "forward the invoice to accounting no sorry send it directly to the cfo for approval",
+  "output": "Send it directly to the CFO for approval.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "assign the bug to priya actually give it to rahul he wrote that module",
+  "output": "Give it to Rahul, he wrote that module.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "ping the marketing channel wait sorry just message the product lead privately",
+  "output": "Just message the product lead privately.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "tell the client we need three days correction tell them a week to manage expectations",
+  "output": "Tell them a week to manage expectations.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "let's do the sprint planning on thursday no wait friday morning is our standard slot",
+  "output": "Friday morning is our standard slot.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the release window is at midnight sorry it's at two am to avoid peak traffic",
+  "output": "It's at 2 AM to avoid peak traffic.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "i'll take my PTO in august no actually september makes more sense for my trip",
+  "output": "September makes more sense for my trip.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we have a hard stop at three thirty no wait four pm the client extended it",
+  "output": "We have a hard stop at 4 PM, the client extended it.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "our mr r grew by ten percent sorry twelve percent according to the latest report",
+  "output": "Our MRR grew by 12% according to the latest report.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we need around fifty servers wait actually eighty servers to handle the expected load",
+  "output": "We need around 80 to handle the expected load.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the error rate is around five percent no wait it dropped to two percent this morning",
+  "output": "It dropped to 2% this morning.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the budget is capped at fifty thousand dollars no wait seventy five thousand was approved",
+  "output": "75,000 was approved.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "push your code to the develop branch sorry no the staging branch",
+  "output": "Push your code to the staging branch.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "revert the last commit wait no just push a fix forward it's less messy",
+  "output": "Just push a fix forward, it's less messy.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "merge the pull request actually leave it open for one more review",
+  "output": "Leave it open for one more review.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "let's grab italian for lunch no wait i had pizza yesterday let's do sushi",
+  "output": "I had pizza yesterday, let's do sushi.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "i left my keys on the counter actually no they are in my jacket pocket",
+  "output": "They are in my jacket pocket.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the movie starts at eight fifteen sorry eight forty five we have plenty of time",
+  "output": "The movie starts at 8:45, we have plenty of time.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "i need to buy a new laptop no wait a monitor my laptop is fine",
+  "output": "I just need to buy a monitor, my laptop is fine.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "meet me at the coffee shop no sorry wait for me at the station entrance",
+  "output": "Wait for me at the station entrance.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the project is marked as complete no wait it's blocked pending client approval",
+  "output": "It's blocked pending client approval.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "add a new ticket to the backlog no wait actually put it in the current sprint we need it now",
+  "output": "Put it in the current sprint, we need it now.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the feature flag is turned off sorry it's enabled for five percent of users",
+  "output": "It's enabled for 5% of users.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the deadline is strict wait no they are flexible as long as core features are done",
+  "output": "They are flexible as long as core features are done.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "I I think the database migration failed last night",
+  "output": "I think the database migration failed last night.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "please please review the document before you send it to legal",
+  "output": "Please review the document before you send it to legal.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we we really need to improve the test coverage on this module",
+  "output": "We really need to improve the test coverage on this module.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "can can you double check the server logs for that error",
+  "output": "Can you double check the server logs for that error?",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "don't don't deploy anything until the build is green",
+  "output": "Don't deploy anything until the build is green.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the subscription costs ten dollars a month sorry fifteen dollars a month they raised prices",
+  "output": "The subscription costs $15 a month, they raised prices.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the total bill was three thousand rupees no actually three thousand five hundred rupees with taxes",
+  "output": "The total bill was ₹3,500 with taxes.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "I transferred fifty bucks no wait I sent sixty dollar just to be safe",
+  "output": "I sent $60 just to be safe.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the hotel is two hundred a night no sorry two hundred and fifty dollar on weekends",
+  "output": "The hotel is $250 on weekends.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "we are staying at the mariott no wait the hilton we switched at the last minute",
+  "output": "We are staying at the Hilton, we switched at the last minute.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "take the metro to the office no actually just book an uber it's raining heavily",
+  "output": "Just book an Uber, it's raining heavily.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "pack a jacket it's going to be cold wait sorry it's going to be warm don't bother",
+  "output": "It's going to be warm, don't bother.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the train leaves from platform two wait no platform four they just announced it",
+  "output": "The train leaves from platform 4, they just announced it.",
+  "app_category": "Personal",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "the event is in san francisco no sorry san jose it's further south",
+  "output": "The event is in San Jose, it's further south.",
+  "app_category": "Work",
+  "bucket": "self_correction"
+}
+
+{
+  "input": "hi arjun comma are you available for a quick sync",
+  "output": "Hi Arjun, are you available for a quick sync?",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the server is down period we need to investigate immediately",
+  "output": "The server is down. We need to investigate immediately.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "wait comma I think there is a bug in this function",
+  "output": "Wait, I think there is a bug in this function.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "that is absolutely amazing",
+  "output": "That is absolutely amazing!",
+  "app_category": "Personal",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "what time is the flight tomorrow",
+  "output": "What time is the flight tomorrow?",
+  "app_category": "Personal",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "we finished the deployment full stop everything looks stable",
+  "output": "We finished the deployment. Everything looks stable.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "hello anjali comma please review the attached document",
+  "output": "Hello Anjali, please review the attached document.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "do you have the latest design files",
+  "output": "Do you have the latest design files?",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "wow exclamation mark the new UI looks fantastic",
+  "output": "Wow! The new UI looks fantastic.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the test passed period you can merge the pull request",
+  "output": "The test passed. You can merge the pull request.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "send the invoice to billing at sign acme dot com",
+  "output": "Send the invoice to billing@acme.com.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "you can check the logs at w w w dot server logs dot com slash prod",
+  "output": "You can check the logs at www.serverlogs.com/prod.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the variable is called user underscore name underscore config",
+  "output": "The variable is called user_name_config.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "contact support at sign help dot org",
+  "output": "Contact support@help.org.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "go to example dot com slash api slash v one",
+  "output": "Go to example.com/api/v1.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the css class is card dash container dash active",
+  "output": "The css class is card-container-active.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "email me at rahul dot sharma at sign company dot co dot in",
+  "output": "Email me at rahul.sharma@company.co.in.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "rename the file to backup underscore twenty twenty four dot zip",
+  "output": "Rename the file to backup_2024.zip.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "navigate to app dot internal dot net slash dashboard",
+  "output": "Navigate to app.internal.net/dashboard.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the slack channel is hashtag dev dash ops",
+  "output": "The slack channel is #dev-ops.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "I have two options colon approve or reject",
+  "output": "I have two options: approve or reject.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the system crashed semicolon however comma data was saved",
+  "output": "The system crashed; however, data was saved.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "he replied open quote I will fix it today close quote",
+  "output": "He replied \"I will fix it today\"",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "I am not entirely sure dot dot dot let me check",
+  "output": "I am not entirely sure... let me check.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the manager said quote push it to prod end quote",
+  "output": "The manager said \"push it to prod\"",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "we need three things colon time comma resources comma and scope",
+  "output": "We need three things: time, resources, and scope.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the API returns a timeout ellipsis we should retry",
+  "output": "The API returns a timeout... we should retry.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "it works fine semicolon otherwise we would have alerts",
+  "output": "It works fine; otherwise we would have alerts.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "she typed open quote LGTM close quote and approved it",
+  "output": "She typed \"LGTM\" and approved it.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the response was three dots unexpected",
+  "output": "The response was ... unexpected.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the total revenue is dollar forty five thousand",
+  "output": "The total revenue is $45,000.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "cpu usage spiked to ninety nine percent",
+  "output": "CPU usage spiked to 99%.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "use the hashtag launch day in the tweet",
+  "output": "Use the #launchday in the tweet.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the logic is user is admin pipe pipe user is owner",
+  "output": "The logic is user is admin || user is owner.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "we need peanut butter ampersand jelly",
+  "output": "We need peanut butter & jelly.",
+  "app_category": "Personal",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "add the prefix dollar to the input field",
+  "output": "Add the prefix $ to the input field.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the discount is twenty percent for all users",
+  "output": "The discount is 20% for all users.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "search for hashtag frontend bugs",
+  "output": "Search for #frontendbugs.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "it requires read ampersand write permissions",
+  "output": "It requires read & write permissions.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "if status equals error pipe pipe status equals pending",
+  "output": "If status equals error || status equals pending.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the array is open square bracket one comma two comma three close square bracket",
+  "output": "The array is [1, 2, 3]",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "it apostrophe s going to be a long night",
+  "output": "It's going to be a long night.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "call the function calculate open bracket x close bracket",
+  "output": "Call the function calculate(x)",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the json object starts with open curly bracket",
+  "output": "The json object starts with {.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "that apostrophe s exactly what I meant",
+  "output": "That's exactly what I meant.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the index is open square bracket i close square bracket",
+  "output": "The index is [i]",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the payload is open curly bracket id colon five close curly bracket",
+  "output": "The payload is {id: 5}.",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "the method parameters are open bracket name comma age close bracket",
+  "output": "The method parameters are (name, age)",
+  "app_category": "Work",
+  "bucket": "voice_commands"
+}
+
+{
+  "input": "and then i realized that the whole time it was",
+  "output": "And then I realized that the whole time it was",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "but what if we actually tried to",
+  "output": "But what if we actually tried to",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "i guess the main issue here is",
+  "output": "I guess the main issue here is",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "so when they finally get back to us we can",
+  "output": "So when they finally get back to us we can",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "um i was hoping that maybe you could",
+  "output": "I was hoping that maybe you could",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "if the server keeps throwing these errors then",
+  "output": "If the server keeps throwing these errors then",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "that is completely fine but",
+  "output": "That is completely fine but",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "she called me yesterday to ask if",
+  "output": "She called me yesterday to ask if",
+  "app_category": "Personal",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "well to be perfectly honest i",
+  "output": "Well, to be perfectly honest, I",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "because at the end of the day if we just",
+  "output": "Because at the end of the day, if we just",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "absolutely",
+  "output": "Absolutely.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "alright",
+  "output": "Alright.",
+  "app_category": "Personal",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "yeah sure",
+  "output": "Yeah, sure.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "no problem",
+  "output": "No problem.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "spot on",
+  "output": "Spot on.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "maybe",
+  "output": "Maybe.",
+  "app_category": "Personal",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "definitely not",
+  "output": "Definitely not.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "understood",
+  "output": "Understood.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "will do",
+  "output": "Will do.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "exactly",
+  "output": "Exactly.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "we need to buy coffee sugar tea and biscuits",
+  "output": "We need to buy coffee, sugar, tea, and biscuits.",
+  "app_category": "Personal",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the team consists of developers designers testers and product managers",
+  "output": "The team consists of developers, designers, testers, and product managers.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "please review the frontend backend database and infrastructure",
+  "output": "Please review the frontend, backend, database, and infrastructure.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "bring your laptop charger notebook and pen",
+  "output": "Bring your laptop, charger, notebook, and pen.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "i spoke to HR marketing sales and support today",
+  "output": "I spoke to HR, marketing, sales, and support today.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "then my boss was like we need this done by tomorrow",
+  "output": "Then my boss was like, 'We need this done by tomorrow.'",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the client said this design is exactly what we wanted",
+  "output": "The client said, 'This design is exactly what we wanted.'",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "and i told him look we can't push to prod on a friday",
+  "output": "And I told him, 'Look, we can't push to prod on a Friday.'",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "she was like omg that is such a great idea",
+  "output": "She was like, 'Omg, that is such a great idea.'",
+  "app_category": "Personal",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "they explicitly told us do not restart the server during peak hours",
+  "output": "They explicitly told us, 'Do not restart the server during peak hours.'",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "oops i completely forgot to attach the file",
+  "output": "Oops, I completely forgot to attach the file.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "yikes that error message looks really bad",
+  "output": "Yikes, that error message looks really bad.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "hahaha you actually did that",
+  "output": "Hahaha, you actually did that.",
+  "app_category": "Personal",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "whoa we just hit a hundred thousand users",
+  "output": "Whoa, we just hit 100,000 users.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the cto wants the api specs before the poc is approved",
+  "output": "The CTO wants the API specs before the POC is approved.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "ping the pm to update the jira ticket with the new ui mocks",
+  "output": "Ping the PM to update the Jira ticket with the new UI mocks.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "our seo strategy improved the roi by thirty percent in q two",
+  "output": "Our SEO strategy improved the ROI by 30% in Q2.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "deploy the docker container to aws using the ci cd pipeline",
+  "output": "Deploy the Docker container to AWS using the CI/CD pipeline.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "fyi the vpn is down so rdp won't work",
+  "output": "FYI, the VPN is down so RDP won't work.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "the qa team found a bug in the html parsing logic",
+  "output": "The QA team found a bug in the HTML parsing logic.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "ask the vp of sales about the q three kpis",
+  "output": "Ask the VP of sales about the Q3 KPIs.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "we need to secure the ssh keys for the ec two instances",
+  "output": "We need to secure the SSH keys for the EC2 instances.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "send an sms to the devops team if the db crashes",
+  "output": "Send an SMS to the DevOps team if the DB crashes.",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "why would anyone even write code like that",
+  "output": "Why would anyone even write code like that?",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "what were they actually thinking when they approved this",
+  "output": "What were they actually thinking when they approved this?",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "are we seriously going to rebuild the whole app from scratch",
+  "output": "Are we seriously going to rebuild the whole app from scratch?",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "how is it even possible to fail the same test ten times",
+  "output": "How is it even possible to fail the same test 10 times?",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "do you honestly believe the client won't notice",
+  "output": "Do you honestly believe the client won't notice?",
+  "app_category": "Work",
+  "bucket": "edge_cases"
+}
+
+{
+  "input": "[NOISE]",
+  "output": "",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ ♪ ♪ ♪",
+  "output": "",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "...",
+  "output": "",
+  "app_category": "Personal",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "um uh",
+  "output": "",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "ah um er",
+  "output": "",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ ♪",
+  "output": "",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "   ",
+  "output": "",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "er uh",
+  "output": "",
+  "app_category": "Personal",
+  "bucket": "asr_errors"
+}
+
+
+{
+  "input": "♪ the deployment was successful",
+  "output": "The deployment was successful.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "can you hear me now ♪",
+  "output": "Can you hear me now?",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ ♪ let's schedule a meeting for tomorrow",
+  "output": "Let's schedule a meeting for tomorrow.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the revenue is up this quarter ♪",
+  "output": "The revenue is up this quarter.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "♪ wait for the confirmation email ♪",
+  "output": "Wait for the confirmation email.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need to config the env variables",
+  "output": "We need to config the env variables.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "i will send the docu to you",
+  "output": "I will send the docu to you.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "please auth the payment",
+  "output": "Please auth the payment.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the applica crashed on startup",
+  "output": "The applica crashed on startup.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "check the repo for the latest com",
+  "output": "Check the repo for the latest com.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "their going to review the pull request today",
+  "output": "Their going to review the pull request today.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "put the servers over they're in the new rack",
+  "output": "Put the servers over they're in the new rack.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "there laptops are completely out of date",
+  "output": "There laptops are completely out of date.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "i think your right about the database schema",
+  "output": "I think your right about the database schema.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "let me know when you're shift is over",
+  "output": "Let me know when you're shift is over.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need to instances for the load balancer",
+  "output": "We need to instances for the load balancer.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the latency is way too high on this endpoint",
+  "output": "The latency is way too high on this endpoint.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "im going two fix the bug right now",
+  "output": "Im going two fix the bug right now.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the company lost it's major client",
+  "output": "The company lost it's major client.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we accepted all the changes accept for the styling",
+  "output": "We accepted all the changes accept for the styling.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "how will this downtime effect the users",
+  "output": "How will this downtime effect the users?",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the new policy had no affect on performance",
+  "output": "The new policy had no affect on performance.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the color pallet looks great on the homepage",
+  "output": "The color pallet looks great on the homepage.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "he is a man of strong principals",
+  "output": "He is a man of strong principals.",
+  "app_category": "Personal",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the principle reason for the crash was a memory leak",
+  "output": "The principle reason for the crash was a memory leak.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "that is a nice complement to the existing features",
+  "output": "That is a nice complement to the existing features.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "she gave me a nice compliment on my code",
+  "output": "She gave me a nice compliment on my code.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need to ensure the system is secure",
+  "output": "We need to ensure the system is secure.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "can you insure that the backup is running",
+  "output": "Can you insure that the backup is running?",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "I past the certification exam yesterday",
+  "output": "I past the certification exam yesterday.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "he walked right passed the office",
+  "output": "He walked right passed the office.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the whether is supposed to be rainy tomorrow",
+  "output": "The whether is supposed to be rainy tomorrow.",
+  "app_category": "Personal",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "i don't know weather we should deploy today",
+  "output": "I don't know weather we should deploy today.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "please bare with me while I check the logs",
+  "output": "Please bare with me while I check the logs.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the bear metal servers are down",
+  "output": "The bear metal servers are down.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "we need to break the loop to avoid infinite recursion",
+  "output": "We need to break the loop to avoid infinite recursion.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the brakes on my car need to be replaced",
+  "output": "The brakes on my car need to be replaced.",
+  "app_category": "Personal",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "can you right a script for this automation",
+  "output": "Can you right a script for this automation?",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "you are absolutely write about the architecture",
+  "output": "You are absolutely write about the architecture.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "the site is completely stationary",
+  "output": "The site is completely stationary.",
+  "app_category": "Work",
+  "bucket": "asr_errors"
+}
+
+{
+  "input": "kal subah ki meeting ko reschedule kar do",
+  "output": "Kal subah ki meeting ko reschedule kar do.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "maine client ko proposal bhej diya hai ek baar review kar lena",
+  "output": "Maine client ko proposal bhej diya hai, ek baar review kar lena.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yeh naya feature deploy karne ke baad mujhe bata dena",
+  "output": "Yeh naya feature deploy karne ke baad mujhe bata dena.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "sabko bol do ki office monday se khul raha hai",
+  "output": "Sabko bol do ki office Monday se khul raha hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "humara presentation tayar hai kya kal ke liye",
+  "output": "Humara presentation tayar hai kya kal ke liye?",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bhai kahan hai tu jaldi bata",
+  "output": "Bhai kahan hai tu jaldi bata.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "mereko lagta hai ki humein wahan nahi jana chahiye",
+  "output": "Mereko lagta hai ki humein wahan nahi jana chahiye.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "aaj raat ko bahar khana khayenge theek hai",
+  "output": "Aaj raat ko bahar khana khayenge theek hai?",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar traffic bahot zyada hai mujhe aane mein time lagega",
+  "output": "Yaar traffic bahot zyada hai mujhe aane mein time lagega.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "phone utha jab time mile tujhe",
+  "output": "Phone utha jab time mile tujhe.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "mujhe lagta hai toh basically humein strategy badalni hogi",
+  "output": "Mujhe lagta hai toh basically humein strategy badalni hogi.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab yeh system bilkul hi band pad gaya hai",
+  "output": "Matlab yeh system bilkul hi band pad gaya hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "agar woh nahi aayega toh matlab main akele jaunga",
+  "output": "Agar woh nahi aayega toh matlab main akele jaunga.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki project deadline aaj raat ki thi",
+  "output": "Yani ki project deadline aaj raat ki thi.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bas actually main yahi keh raha tha subah se",
+  "output": "Bas actually main yahi keh raha tha subah se.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "mera paytm account chal nahi raha hai support ko call kar",
+  "output": "Mera Paytm account chal nahi raha hai support ko call kar.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "hum agle hafte bangalore office shift ho rahe hain",
+  "output": "Hum agle hafte Bangalore office shift ho rahe hain.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "swiggy se kuch mangwa le mujhe bahot bhukh lagi hai",
+  "output": "Swiggy se kuch mangwa le mujhe bahot bhukh lagi hai.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "backend ka code spring boot mein likh raha hoon",
+  "output": "Backend ka code Spring Boot mein likh raha hoon.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "aws console khol ke ek baar check kar le bills",
+  "output": "AWS console khol ke ek baar check kar le bills.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "kya baat kar raha hai sach mein aisa hua",
+  "output": "Kya baat kar raha hai sach mein aisa hua?",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "arey isko aise mat karna yahan error aa jayega",
+  "output": "Arey isko aise mat karna yahan error aa jayega.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "kya tumne boss ko file bhej di hai ya main bheju",
+  "output": "Kya tumne boss ko file bhej di hai ya main bheju?",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "wow yeh toh bilkul alag hi level ki cheez hai",
+  "output": "Wow yeh toh bilkul alag hi level ki cheez hai.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "pagal ho gaya hai kya production server pe test mat kar",
+  "output": "Pagal ho gaya hai kya production server pe test mat kar.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki toh basically ab release mein sirf ek feature aur bacha hai ship karte hain",
+  "output": "Ab release mein sirf ek feature aur bacha hai, ship karte hain",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh basically toh ab hum Q2 mein naya vendor onboard karne wale hain",
+  "output": "Matlab toh basically toh ab hum Q2 mein naya vendor onboard karne wale hain",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar toh matlab teri baat sahi thi main galat tha sorry yaar",
+  "output": "Yaar toh matlab teri baat sahi thi main galat tha sorry yaar.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki basically naya version push ho gaya hai sab ko update lena hoga",
+  "output": "Yani ki basically naya version push ho gaya hai sab ko update lena hoga.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh yaar tension mat lo ek baar agar nahi hua toh dekhenge",
+  "output": "Matlab toh yaar tension mat lo ek baar agar nahi hua toh dekhenge.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically ab client ka demo postpone ho gaya hai agle hafte ke liye",
+  "output": "Toh basically ab client ka demo postpone ho gaya hai agle hafte ke liye.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh basically documentation update ho gayi hai wiki pe check karo",
+  "output": "Matlab toh basically documentation update ho gayi hai wiki pe check karo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar apna dhyan rakhna aur khaane ka time se kha lena bhai",
+  "output": "Toh yaar apna dhyan rakhna aur khaane ka time se kha lena bhai.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki basically next sprint ka planning meeting monday morning hai please block karo",
+  "output": "Yani ki basically next sprint ka planning meeting monday morning hai please block karo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar sham ke liye koi plan hai ya phir ghar pe hi rehna hai aaj",
+  "output": "Toh yaar shaam ke liye koi plan hai ya phir ghar pe hi rehna hai aaj.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar raat ko thanda tha bilkul maza aaya bahar ghoomne mein",
+  "output": "Toh yaar raat ko thanda tha bilkul maza aaya bahar ghoomne mein.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh matlab yaar abhi toh sab busy hain but evening mein baat karte hain",
+  "output": "Toh matlab yaar abhi toh sab busy hain but evening mein baat karte hain.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki basically toh database replication lag fix ho gayi hai ab sab smooth hai",
+  "output": "Yani ki basically toh database replication lag fix ho gayi hai ab sab smooth hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki toh yaar itna zyada stress mat lo sab theek ho jaayega",
+  "output": "Yani ki toh yaar itna zyada stress mat lo sab theek ho jaayega.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki basically ab code freeze officially start ho gayi hai no new commits",
+  "output": "Yani ki basically ab code freeze officially start ho gayi hai no new commits.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar kya scene hai trip ka kab schedule kar rahe ho log",
+  "output": "Toh yaar kya scene hai trip ka? Kab schedule kar rahe ho log?",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki toh basically feature flag enable karo aur phir monitor karo closely",
+  "output": "Yani ki toh basically feature flag enable karo aur phir monitor karo closely.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab yaar office saadhe chhe baje se pehle chhod dena aaj",
+  "output": "Matlab yaar office 6:30 baje se pehle chhod dena aaj.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "lunch paune barah baje rakh lo conference ke pehle",
+  "output": "Lunch 11:45 baje rakh lo conference ke pehle.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "sawa saat baje ki bus pakadni hai station se",
+  "output": "7:15 baje ki bus pakadni hai station se.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bhai dedh baje ki call hai kal raat mujhe yaad dila dena",
+  "output": "Bhai 1:30 baje ki call hai kal raat mujhe yaad dila dena.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar client call saadhe gyarah baje hai prepare kar lo",
+  "output": "Toh yaar client call 11:30 baje hai prepare kar lo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "paune paanch baje tak office se nikal jaana meeting hai bahar",
+  "output": "4:45 baje tak office se nikal jaana meeting hai bahar.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "subah sawa nau baje gym jaana hai kal pakka",
+  "output": "Subah 9:15 baje gym jaana hai kal pakka.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar workshop saadhe do baje se paune paanch baje tak hai",
+  "output": "Yaar workshop 2:30 baje se 4:45 baje tak hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar thodi der ruko aadha ghanta aur lagega server restart hone mein",
+  "output": "Yaar thodi der ruko aadha ghanta aur lagega server restart hone mein.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "dedh ghante ka safar hai station se aane mein traffic mein",
+  "output": "Dedh ghante ka safar hai station se aane mein traffic mein.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar do hazaar ki EMI hai is phone ki",
+  "output": "Yaar 2,000 ki EMI hai is phone ki.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically event ka budget teen lakh ke andar rakhna hai",
+  "output": "Toh basically event ka budget 3 lakh ke andar rakhna hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab paanch sau ka kharcha hua tha petrol mein kal",
+  "output": "Matlab 500 ka kharcha hua tha petrol mein kal.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "security deposit ek lakh pachaas hazaar hai is flat ka",
+  "output": "Security deposit 1,50,000 hai is flat ka.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "doctor ne chaar hazaar rupaye ki dawaai likhi hai",
+  "output": "Doctor ne ₹4,000 ki dawaai likhi hai.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar teen so rupaye de do khaane mein split karein",
+  "output": "Yaar ₹300 de do khaane mein split karein.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically team ka total bonus paanch lakh rupaye hai is quarter",
+  "output": "Toh basically team ka total bonus ₹5,00,000 hai is quarter.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "teen chaar ghante aur lagenge test suite complete hone mein",
+  "output": "Teen chaar ghante aur lagenge test suite complete hone mein.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar paanch chhe log aur aane wale hain dinner pe tonight",
+  "output": "Yaar paanch chhe log aur aane wale hain dinner pe tonight.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "do paanch kaam baaki hain release ke pehle clear karo",
+  "output": "Do paanch kaam baaki hain release ke pehle clear karo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab do teen baar explain kar chuka hoon usse phir bhi samjha nahi",
+  "output": "Matlab do teen baar explain kar chuka hoon usse phir bhi samjha nahi.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "pehle staging pe test karo phir prod pe push karo zaroor",
+  "output": "Pehle staging pe test karo phir prod pe push karo zaroor.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "teesra attempt hai yaar is bar ho jana chahiye",
+  "output": "Teesra attempt hai yaar is bar ho jana chahiye.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically doosre iteration mein humne design bilkul badal diya",
+  "output": "Toh basically doosre iteration mein humne design bilkul badal diya.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "ek do din aur wait kar lo patch release hone wala hai",
+  "output": "Ek do din aur wait kar lo patch release hone wala hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar ek do suggestions de tujhe kuch aaya kya mind mein",
+  "output": "Yaar ek do suggestions de tujhe kuch aaya kya mind mein?",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "ek do bugs aur hain phir ship kar sakte hain",
+  "output": "Ek do bugs aur hain phir ship kar sakte hain.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "HR ka contact number hai nine eight seven six five zero zero zero zero three",
+  "output": "HR ka contact number hai 9876500003.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar apna naya number bhej mujhe nine eight seven six five zero zero zero zero four",
+  "output": "Yaar apna naya number bhej mujhe 9876500004.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar subah uthke ek baar deploy status check karo hua kya nahi",
+  "output": "Yaar subah uthke ek baar deploy status check karo hua kya nahi.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bhai kuch nahi samajh raha mujhe yeh logs dekh ke explain karo",
+  "output": "Bhai kuch nahi samajh raha mujhe yeh logs dekh ke explain karo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "arre yeh dashboard ekdum slow ho gaya hai kuch to karo",
+  "output": "Arre yeh dashboard ekdum slow ho gaya hai kuch to karo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "acha toh phir aaj raat tak feature ready ho jaani chahiye na",
+  "output": "Acha toh phir aaj raat tak feature ready ho jaani chahiye na.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "waise yaar tune socha hai ki next year switch karna hai ya nahi",
+  "output": "Waise yaar tune socha hai ki next year switch karna hai ya nahi?",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "haan haan dekh liya maine PR ready hai review kar do",
+  "output": "Haan haan dekh liya maine PR ready hai review kar do.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "nahi nahi usse directly production access mat do abhi",
+  "output": "Nahi nahi usse directly production access mat do abhi.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bilkul bilkul yahi soch raha tha main itna hi karna chahiye",
+  "output": "Bilkul bilkul yahi soch raha tha main itna hi karna chahiye.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "jaldi jaldi karo yaar deployment window close hone wala hai",
+  "output": "Jaldi jaldi karo yaar deployment window close hone wala hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh matlab kal sham ko sab log office mein honge na",
+  "output": "Toh matlab kal sham ko sab log office mein honge na.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar feature freeze se pehle yeh wala kaam nipta lena hai na",
+  "output": "Yaar feature freeze se pehle yeh wala kaam nipta lena hai na.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "basically hum next week tak production mein push kar denge na",
+  "output": "Basically hum next week tak production mein push kar denge na.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yahi toh bol raha tha main kal se ki testing zaroor karo",
+  "output": "Yahi toh bol raha tha main kal se ki testing zaroor karo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "abhi hi escalate karo nahi toh kal tak aur bada ho jaayega",
+  "output": "Abhi hi escalate karo nahi toh kal tak aur bada ho jaayega.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "sirf yahi ek cheez clear nahi thi baaki sab samajh aa gaya",
+  "output": "Sirf yahi ek cheez clear nahi thi baaki sab samajh aa gaya.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab basically yeh issue tab se chal raha hai jab se deploy kiya tha",
+  "output": "Matlab basically yeh issue tab se chal raha hai jab se deploy kiya tha.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "waise yaar kabhi kabhi sochta hoon ki remote hi rehna chahiye tha",
+  "output": "Waise yaar kabhi kabhi sochta hoon ki remote hi rehna chahiye tha.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki basically ab sprint extend nahi karenge as is release karenge",
+  "output": "Yani ki basically ab sprint extend nahi karenge as is release karenge.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh uh basically migration complete ho gayi hai production pe",
+  "output": "Toh basically migration complete ho gayi hai production pe.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "uhh yaar staging pe deploy karo pehle phir prod pe jayenge",
+  "output": "Yaar staging pe deploy karo pehle phir prod pe jayenge.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab um basically yeh route change karni padegi kuch nahi ho raha",
+  "output": "Matlab basically yeh route change karni padegi kuch nahi ho raha.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar kaam khatam karo phir call karo main wait kar raha hoon",
+  "output": "Yaar kaam khatam karo phir call karo main wait kar raha hoon.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh basically issue dekho log check karo fix deploy karo",
+  "output": "Toh basically issue dekho log check karo fix deploy karo.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "bhai chai pee lo thoda rest karo phir kaam shuru karo",
+  "output": "Bhai chai pee lo thoda rest karo phir kaam shuru karo.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh matlab yaar mujhe bata kya hua kaise solve karein",
+  "output": "Toh matlab yaar mujhe bata kya hua kaise solve karein?",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yaar sham ko milte hain matlab nahi raat ko schedule better rahega",
+  "output": "Yaar sham ko milte hain matlab nahi raat ko schedule better rahega.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "pehle client ko bhejo matlab ruko legal se approve karwao pehle",
+  "output": "Pehle client ko bhejo matlab ruko legal se approve karwao pehle.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "meeting mein main bolunga matlab actually tu hi bol tu better explain karta hai",
+  "output": "Meeting mein main bolunga matlab actually tu hi bol tu better explain karta hai.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar kafi dino baad tumse baat ho rahi hai sab badhiya chal raha hai na",
+  "output": "Toh yaar kafi dino baad tumse baat ho rahi hai sab badhiya chal raha hai na.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh yaar itni mehnat ke baad bhi acknowledgement nahi mila thoda frustrating hai",
+  "output": "Toh yaar itni mehnat ke baad bhi acknowledgement nahi mila thoda frustrating hai.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh matlab yaar ghar pe cooking try ki aaj pehli baar aur kaafi sahi bana",
+  "output": "Toh matlab yaar ghar pe cooking try ki aaj pehli baar aur kaafi sahi bana.",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki toh ab naye joinees ka onboarding process shuru ho gaya hai officially",
+  "output": "Yani ki toh ab naye joinees ka onboarding process shuru ho gaya hai officially.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh basically vo codebase itna legacy hai ki koi touch hi nahi karna chahta",
+  "output": "Matlab toh basically vo codebase itna legacy hai ki koi touch hi nahi karna chahta.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki basically sprint review kal do baje hai sab tayaar raho",
+  "output": "Yani ki basically sprint review kal 2 baje hai sab tayaar raho.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "matlab toh basically backend team ne API fix ki hai ab test karo please",
+  "output": "Matlab toh basically backend team ne API fix ki hai ab test karo please.",
+  "app_category": "Work",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "toh matlab yaar kya kar rahe ho aaj ka koi plan hai kya",
+  "output": "Toh matlab yaar kya kar rahe ho aaj ka koi plan hai kya?",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "yani ki toh hum aaj shaam ko seven baje ke baad hi plan kar sakte hain",
+  "output": "Yani ki toh hum aaj shaam ko 7 baje ke baad hi plan kar sakte hain",
+  "app_category": "Personal",
+  "bucket": "hinglish"
+}
+
+{
+  "input": "hello michael just checking in on the status of the contract please update me when you can warm regards diana",
+  "output": "Hello Michael,\n\nJust checking in on the status of the contract. Please update me when you can.\n\nWarm regards,\nDiana",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi neha i wanted to let you know that your leave request has been approved see you when you return cheers sam",
+  "output": "Hi Neha,\n\nI wanted to let you know that your leave request has been approved. See you when you return.\n\nCheers,\nSam",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear team please be reminded that the parking lot will be unavailable this weekend regards",
+  "output": "Dear team,\n\nPlease be reminded that the parking lot will be unavailable this weekend.\n\nRegards.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi all the wifi password has been updated please check your email for the new credentials thank you",
+  "output": "Hi all,\n\nThe wifi password has been updated. Please check your email for the new credentials.\n\nThank you.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "sure thing leave it with me",
+  "output": "Sure thing, leave it with me.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "sounds good see you there",
+  "output": "Sounds good, see you there.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi marketing team please share the campaign brief by wednesday regards",
+  "output": "Hi marketing team,\n\nPlease share the campaign brief by Wednesday.\n\nRegards.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear compliance team we have submitted all required documents for your review thank you",
+  "output": "Dear compliance team,\n\nWe have submitted all required documents for your review.\n\nThank you.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi everyone the quarterly targets have been updated please review them at your earliest best regards sales team",
+  "output": "Hi everyone,\n\nThe quarterly targets have been updated. Please review them at your earliest.\n\nBest regards,\nsales team",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear all please note the new escalation process is live as of today regards operations team",
+  "output": "Dear all,\n\nPlease note the new escalation process is live as of today.\n\nRegards,\noperations team",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear doctor krishna i am writing to follow up on my recent blood test results",
+  "output": "Dear Dr. Krishna,\n\nI am writing to follow up on my recent blood test results.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi doctor gupta just a quick note to confirm that i have attached the patient intake form",
+  "output": "Hi Dr. Gupta,\n\nJust a quick note to confirm that I have attached the patient intake form.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear dr verma i wanted to thank you for your feedback on the research paper",
+  "output": "Dear Dr. Verma,\n\nI wanted to thank you for your feedback on the research paper.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi dr nair please confirm whether the wednesday slot still works for you",
+  "output": "Hi Dr. Nair,\n\nPlease confirm whether the Wednesday slot still works for you.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear hiring manager my application includes the following one my updated resume two a cover letter three two professional references sincerely",
+  "output": "Dear hiring manager,\n\nMy application includes the following:\n\n1. My updated resume.\n2. A cover letter.\n3. Two professional references.\n\nSincerely.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi team please ensure the following before the release one all tests are passing two the staging environment is stable three the rollback plan is documented thanks",
+  "output": "Hi team,\n\nPlease ensure the following before the release:\n\n1. All tests are passing.\n2. The staging environment is stable.\n3. The rollback plan is documented.\n\nThanks.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi please call me back on nine eight seven six five zero zero zero zero five at your convenience",
+  "output": "Hi,\n\nPlease call me back on 9876500005 at your convenience.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear team for urgent issues please contact the helpdesk at nine eight seven six five zero zero zero zero six",
+  "output": "Dear team,\n\nFor urgent issues please contact the helpdesk at 9876500006.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi all we need to schedule a one dash on dash one meeting with each team member this week",
+  "output": "Hi all,\n\nWe need to schedule a one-on-one meeting with each team member this week.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear priya please prepare a month dash end summary for the client by friday thanks",
+  "output": "Dear Priya,\n\nPlease prepare a month-end summary for the client by Friday.\n\nThanks.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi this is regarding your application to the marketing ampersand communications team",
+  "output": "Hi,\n\nThis is regarding your application to the marketing & communications team.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear all please send your feedback to the design ampersand product leads before thursday",
+  "output": "Dear all,\n\nPlease send your feedback to the design & product leads before Thursday.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi please coordinate with the frontend and backend teams for the handoff",
+  "output": "Hi,\n\nPlease coordinate with the frontend and backend teams for the handoff.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear leena kindly share the updated scope and timeline by end of week",
+  "output": "Dear Leena,\n\nKindly share the updated scope and timeline by end of week.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "to whom it may concern i am writing on behalf of my team to request access to the vendor portal",
+  "output": "To Whom It May Concern,\n\nI am writing on behalf of my team to request access to the vendor portal.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "to whom it may concern this letter serves as confirmation of employment for the period specified",
+  "output": "To Whom It May Concern,\n\nThis letter serves as confirmation of employment for the period specified.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear team thank you for your cooperation during the audit best",
+  "output": "Dear team,\n\nThank you for your cooperation during the audit.\n\nBest regards.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi the proposal document has been shared with you please review at your earliest best",
+  "output": "Hi,\n\nThe proposal document has been shared with you. Please review at your earliest.\n\nBest regards.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear professor chen i am reaching out to enquire about your current research openings",
+  "output": "Dear Professor Chen,\n\nI am reaching out to enquire about your current research openings.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi principal anderson i wanted to follow up on the scholarship application we submitted last month",
+  "output": "Hi Principal Anderson,\n\nI wanted to follow up on the scholarship application we submitted last month.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear manager i would like to request a day off on the twenty third",
+  "output": "Dear manager,\n\nI would like to request a day off on the 23rd.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi hiring manager i am writing to express my interest in the product design role",
+  "output": "Hi hiring manager,\n\nI am writing to express my interest in the product design role.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear team um just a heads up uh the server maintenance window has been moved to saturday",
+  "output": "Dear team,\n\nJust a heads up, the server maintenance window has been moved to Saturday.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi uh rohan um i just uh wanted to let you know that your invoice has been processed",
+  "output": "Hi Rohan,\n\nI just wanted to let you know that your invoice has been processed.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi lisa your request has been approved thanks",
+  "output": "Hi Lisa,\n\nYour request has been approved.\n\nThanks.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear john the documents are ready for signing regards",
+  "output": "Dear John,\n\nThe documents are ready for signing.\n\nRegards.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi team we have a new policy update em dash please read it carefully before monday",
+  "output": "Hi team,\n\nWe have a new policy update — please read it carefully before Monday.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear all the shortlisted candidates em dash as listed below em dash will be contacted by friday",
+  "output": "Dear all,\n\nThe shortlisted candidates — as listed below — will be contacted by Friday.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "quick note the backend service will be in read only mode from midnight to two am",
+  "output": "Quick note, the backend service will be in read only mode from midnight to 2 AM.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "just a reminder the deadline for submitting your feedback is tomorrow",
+  "output": "Just a reminder, the deadline for submitting your feedback is tomorrow.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "subject meeting reschedule request hi sanjay could we move our friday call to monday instead thanks",
+  "output": "Subject: Meeting Reschedule Request\n\nHi Sanjay,\n\nCould we move our Friday call to Monday instead?\n\nThanks.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "subject interview confirmation dear applicant we are pleased to confirm your interview for the role of senior developer sincerely the recruitment team",
+  "output": "Subject: Interview Confirmation\n\nDear applicant,\n\nWe are pleased to confirm your interview for the role of senior developer.\n\nSincerely,\nthe recruitment team",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi the event management budget for the conference is fifty thousand rupees please plan accordingly",
+  "output": "Hi,\n\nThe event management budget for the conference is ₹50,000. Please plan accordingly.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear raj the advance payment of twenty five thousand rupees has been transferred to your account",
+  "output": "Dear Raj,\n\nThe advance payment of ₹25,000 has been transferred to your account.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear ms singh thank you for reaching out we will get back to you shortly",
+  "output": "Dear Ms. Singh,\n\nThank you for reaching out. We will get back to you shortly.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi prof kumar i am attaching my midterm report for your evaluation",
+  "output": "Hi Prof. Kumar,\n\nI am attaching my midterm report for your evaluation.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "got it will update the tracker",
+  "output": "Got it, will update the tracker.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "noted thanks for letting me know",
+  "output": "Noted, thanks for letting me know.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear it support team we are experiencing login issues on three machines please assist at the earliest",
+  "output": "Dear IT support team,\n\nWe are experiencing login issues on 3 machines. Please assist at the earliest.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi the new hr policy document is attached please review and acknowledge receipt best regards hr department",
+  "output": "Hi,\n\nThe new HR policy document is attached. Please review and acknowledge receipt.\n\nBest regards,\nHR department",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi the sprint will cover authentication search and notification features",
+  "output": "Hi,\n\nThe sprint will cover authentication, search, and notification features.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear team please ensure all timesheets receipts and approvals are submitted before friday",
+  "output": "Dear team,\n\nPlease ensure all timesheets, receipts, and approvals are submitted before Friday.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "hi all please attend the kick off session tomorrow morning at ten am",
+  "output": "Hi all,\n\nPlease attend the kick off session tomorrow morning at 10 AM.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear team we will have a wrap up call on friday at four pm to close out the sprint",
+  "output": "Dear team,\n\nWe will have a wrap up call on Friday at 4 PM to close out the sprint.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear sir or madam i would like to request a refund for the order placed on the twelfth",
+  "output": "Dear Sir or Madam,\n\nI would like to request a refund for the order placed on the 12th.",
+  "app_category": "email",
+  "bucket": "email"
+}
+
+{
+  "input": "dear sir or madam we are writing to request an update on the status of our pending application",
+  "output": "Dear Sir or Madam,\n\nWe are writing to request an update on the status of our pending application.",
+  "app_category": "email",
+  "bucket": "email"
+}

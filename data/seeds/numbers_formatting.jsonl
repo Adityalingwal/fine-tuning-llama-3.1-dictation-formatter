@@ -1,0 +1,1070 @@
+{
+  "input": "the meeting is at three thirty pm",
+  "output": "The meeting is at 3:30 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "let's meet at quarter past five",
+  "output": "Let's meet at 5:15.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the flight lands at half past ten in the morning",
+  "output": "The flight lands at 10:30 in the morning.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "i wake up at six am every day",
+  "output": "I wake up at 6 AM every day.",
+  "app_category": "Other"
+}
+
+{
+  "input": "dinner reservation at seven forty five pm tonight",
+  "output": "Dinner reservation at 7:45 PM tonight.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the standup is at nine fifteen sharp don't be late",
+  "output": "The standup is at 9:15 sharp, don't be late.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we have a call at noon and another at two thirty",
+  "output": "We have a call at noon and another at 2:30.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the event starts at five o'clock and ends at eight",
+  "output": "The event starts at 5 o'clock and ends at 8.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "i stayed up till midnight working on the presentation",
+  "output": "I stayed up till midnight working on the presentation.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the train departs at eleven oh five am from platform three",
+  "output": "The train departs at 11:05 AM from platform 3.",
+  "app_category": "Other"
+}
+
+{
+  "input": "set an alarm for quarter to seven",
+  "output": "Set an alarm for 6:45.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "office hours are from nine am to five thirty pm",
+  "output": "Office hours are from 9 AM to 5:30 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "it costs fifty dollars for the basic plan",
+  "output": "It costs $50 for the basic plan.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the total came out to twenty five dollars and ninety nine cents",
+  "output": "The total came out to $25.99.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "i paid five hundred bucks for the ticket",
+  "output": "I paid 500 bucks for the ticket.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "that startup just raised ten grand in their seed round",
+  "output": "That startup just raised 10 grand in their seed round.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the price is three hundred rupees per kilo",
+  "output": "The price is ₹300 per kilo.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "rent is fifteen hundred a month",
+  "output": "Rent is 1,500 a month.",
+  "app_category": "Other"
+}
+
+{
+  "input": "it'll cost you around ninety nine cents per unit",
+  "output": "It'll cost you around $0.99 per unit.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the deadline is march fifteenth",
+  "output": "The deadline is March 15th.",
+  "app_category": "Work"
+}
+
+{
+  "input": "my birthday is on the twenty third of july",
+  "output": "My birthday is on the 23rd of July.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we launched on january first twenty twenty four",
+  "output": "We launched on January 1st, 2024.",
+  "app_category": "Work"
+}
+
+{
+  "input": "next tuesday is the last day to submit",
+  "output": "Next Tuesday is the last day to submit.",
+  "app_category": "Work"
+}
+
+{
+  "input": "day after tomorrow is the deadline",
+  "output": "Day after tomorrow is the deadline.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the project started december tenth and ends february twenty eighth",
+  "output": "The project started December 10th and ends February 28th.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the fiscal year ends on the thirty first of march",
+  "output": "The fiscal year ends on the 31st of March.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i think it was around august twenty nineteen when we started",
+  "output": "I think it was around August 2019 when we started.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "our daily active users crossed ten thousand last week",
+  "output": "Our daily active users crossed 10,000 last week.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the company is valued at two point five billion dollars",
+  "output": "The company is valued at $2.5 billion.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we processed about a hundred requests per second during the spike",
+  "output": "We processed about 100 requests per second during the spike.",
+  "app_category": "Work"
+}
+
+{
+  "input": "revenue hit three point seven million this quarter",
+  "output": "Revenue hit 3.7 million this quarter.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the population of the city is around one point two million",
+  "output": "The population of the city is around 1.2 million.",
+  "app_category": "Other"
+}
+
+{
+  "input": "we have about two hundred and fifty employees now",
+  "output": "We have about 250 employees now.",
+  "app_category": "Work"
+}
+
+{
+  "input": "a couple of thousand people showed up to the event",
+  "output": "A couple of thousand people showed up to the event.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "there were maybe a few hundred at the concert",
+  "output": "There were maybe a few hundred at the concert.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "conversion rate improved by thirty percent this month",
+  "output": "Conversion rate improved by 30% this month.",
+  "app_category": "Work"
+}
+
+{
+  "input": "battery is at like eighty five percent",
+  "output": "Battery is at like 85%.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "cpu usage spiked to ninety seven point three percent during deployment",
+  "output": "CPU usage spiked to 97.3% during deployment.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we need at least a two point five percent improvement to hit target",
+  "output": "We need at least a 2.5% improvement to hit target.",
+  "app_category": "Work"
+}
+
+{
+  "input": "zero percent chance i'm going to that party",
+  "output": "0% chance I'm going to that party.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "my number is nine one seven five five five one two three four",
+  "output": "My number is 917-555-1234.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "call me at plus one eight zero zero four two three six seven eight nine",
+  "output": "Call me at +1-800-423-6789.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the support number is one eight hundred five five five zero one two three",
+  "output": "The support number is 1-800-555-0123.",
+  "app_category": "Other"
+}
+
+{
+  "input": "extension number is four five six seven",
+  "output": "Extension number is 4567.",
+  "app_category": "Work"
+}
+
+{
+  "input": "this is our twenty first release this year",
+  "output": "This is our 21st release this year.",
+  "app_category": "Work"
+}
+
+{
+  "input": "she came in third place in the competition",
+  "output": "She came in 3rd place in the competition.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "please move this to the second column in the kanban board",
+  "output": "Please move this to the 2nd column in the kanban board.",
+  "app_category": "Other"
+}
+
+{
+  "input": "it's the forty second floor take the elevator on the right",
+  "output": "It's the 42nd floor, take the elevator on the right.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "i'm five feet ten inches tall",
+  "output": "I'm 5'10\" tall.",
+  "app_category": "Other"
+}
+
+{
+  "input": "it's about twenty miles from here to the airport",
+  "output": "It's about 20 miles from here to the airport.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "temperature outside is thirty two degrees celsius",
+  "output": "Temperature outside is 32°C.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the package weighs about three point five kilograms",
+  "output": "The package weighs about 3.5 kilograms.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the screen is six point seven inches",
+  "output": "The screen is 6.7 inches.",
+  "app_category": "Other"
+}
+
+{
+  "input": "water boils at one hundred degrees celsius or two hundred and twelve fahrenheit",
+  "output": "Water boils at 100°C or 212°F.",
+  "app_category": "Other"
+}
+
+
+
+{
+  "input": "we're running version three point two point one",
+  "output": "We're running version 3.2.1.",
+  "app_category": "Work"
+}
+
+{
+  "input": "update to node eighteen point seventeen point zero",
+  "output": "Update to Node 18.17.0.",
+  "app_category": "Work"
+}
+
+{
+  "input": "python three point twelve is now available",
+  "output": "Python 3.12 is now available.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the score was three to one in favor of manchester city",
+  "output": "The score was 3 to 1 in favor of Manchester City.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "i'd rate it a solid eight out of ten",
+  "output": "I'd rate it a solid 8 out of 10.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "four point five stars on the app store with over two thousand reviews",
+  "output": "4.5 stars on the App Store with over 2,000 reviews.",
+  "app_category": "Work"
+}
+
+{
+  "input": "meeting tomorrow three pm room four twelve",
+  "output": "Meeting tomorrow, 3 PM, room 412.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "the budget is forty five thousand dollars and we have three months to deliver",
+  "output": "The budget is $45,000 and we have 3 months to deliver.",
+  "app_category": "Work"
+}
+
+{
+  "input": "he ran five miles in thirty seven minutes and twelve seconds",
+  "output": "He ran 5 miles in 37 minutes and 12 seconds.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the api response time is two hundred and thirty milliseconds on average",
+  "output": "The API response time is 230 milliseconds on average.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i need to transfer five hundred dollars to account ending four seven eight nine",
+  "output": "I need to transfer $500 to account ending 4789.",
+  "app_category": "Other"
+}
+
+{
+  "input": "zip code is nine four one zero three",
+  "output": "Zip code is 94103.",
+  "app_category": "Other"
+}
+
+{
+  "input": "ip address is one ninety two dot one sixty eight dot one dot one",
+  "output": "IP address is 192.168.1.1.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the server runs on port eight zero eight zero",
+  "output": "The server runs on port 8080.",
+  "app_category": "Work"
+}
+
+{
+  "input": "apartment three b on the fifteenth floor",
+  "output": "Apartment 3B on the 15th floor.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "five times ten equals fifty",
+  "output": "5 × 10 = 50.",
+  "app_category": "Other"
+}
+
+
+{
+  "input": "the ratio is like three to one",
+  "output": "The ratio is like 3 to 1.",
+  "app_category": "Work"
+}
+
+{
+  "input": "resolution is nineteen twenty by ten eighty",
+  "output": "Resolution is 1920 × 1080.",
+  "app_category": "Other"
+}
+
+{
+  "input": "he's earning about two lakh rupees per month",
+  "output": "He's earning about ₹2,00,000 per month.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the property costs one point five crore",
+  "output": "The property costs 1.5 crore.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "storage is two fifty six gb ssd",
+  "output": "Storage is 256 GB SSD.",
+  "app_category": "Other"
+}
+
+{
+  "input": "ram is sixteen gb and processor is m three pro",
+  "output": "RAM is 16 GB and processor is M3 Pro.",
+  "app_category": "Other"
+}
+
+{
+  "input": "sprint is two weeks long starting monday ending the following friday",
+  "output": "Sprint is 2 weeks long, starting Monday, ending the following Friday.",
+  "app_category": "Work"
+}
+
+{
+  "input": "double zero seven is my favorite bond film",
+  "output": "007 is my favorite Bond film.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "they offered a fifteen percent discount on orders over one hundred dollars",
+  "output": "They offered a 15% discount on orders over $100.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the file size is about forty seven point three megabytes",
+  "output": "The file size is about 47.3 megabytes.",
+  "app_category": "Work"
+}
+
+{
+  "input": "row twenty three column d has the formula error",
+  "output": "Row 23, column D has the formula error.",
+  "app_category": "Work"
+}
+
+{
+  "input": "chapter seven page one forty three has the quote i was looking for",
+  "output": "Chapter 7, page 143 has the quote I was looking for.",
+  "app_category": "Other"
+}
+
+
+{
+  "input": "about three quarters of users prefer dark mode",
+  "output": "About 3/4 of users prefer dark mode.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we need to buy two dozen eggs and three liters of milk",
+  "output": "We need to buy 2 dozen eggs and 3 liters of milk.",
+  "app_category": "Other"
+}
+
+{
+  "input": "latency is under fifty milliseconds p ninety nine",
+  "output": "Latency is under 50 milliseconds P99.",
+  "app_category": "Work"
+}
+
+{
+  "input": "table for two at eight pm this saturday",
+  "output": "Table for 2 at 8 PM this Saturday.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "eta is about forty five minutes to one hour",
+  "output": "ETA is about 45 minutes to 1 hour.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the error code is four oh four not found",
+  "output": "The error code is 404 not found.",
+  "app_category": "Work"
+}
+
+
+{
+  "input": "it happened at twelve oh one am on january first",
+  "output": "It happened at 12:01 AM on January 1st.",
+  "app_category": "Other"
+}
+
+{
+  "input": "height limit is six foot two maximum weight two hundred and twenty pounds",
+  "output": "Height limit is 6'2\", maximum weight 220 pounds.",
+  "app_category": "Other"
+}
+
+{
+  "input": "my pin is five two seven nine",
+  "output": "My PIN is 5279.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the building is at one twenty three main street apartment four a",
+  "output": "The building is at 123 Main Street, apartment 4A.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the aspect ratio should be sixteen by nine",
+  "output": "The aspect ratio should be 16:9.",
+  "app_category": "Work"
+}
+
+{
+  "input": "i scored seven hundred and twenty on the sat math section",
+  "output": "I scored 720 on the SAT math section.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the subscription renews on april fifth",
+  "output": "The subscription renews on April 5th.",
+  "app_category": "Other"
+}
+
+{
+  "input": "we saw a fifteen point five percent growth in revenue",
+  "output": "We saw a 15.5% growth in revenue.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the battery is already at twelve percent",
+  "output": "The battery is already at 12%.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the train leaves at quarter to nine in the morning",
+  "output": "The train leaves at 8:45 in the morning.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the car repair was around five hundred bucks",
+  "output": "The car repair was around 500 bucks.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "you will get an http five oh three error",
+  "output": "You will get an HTTP 503 error.",
+  "app_category": "Work"
+}
+
+{
+  "input": "they offered him a salary of one hundred and twenty thousand dollars",
+  "output": "They offered him a salary of $120,000.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the rent is fifty thousand rupees per month",
+  "output": "The rent is ₹50,000 per month.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we got married on october twelfth twenty nineteen",
+  "output": "We got married on October 12th, 2019.",
+  "app_category": "Personal"
+}
+
+
+{
+  "input": "his phone number is four one five five five five zero one nine eight",
+  "output": "His phone number is 415-555-0198.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we had nearly two point eight million views on the video",
+  "output": "We had nearly 2.8 million views on the video.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the postal code is one zero zero zero one",
+  "output": "The postal code is 10001.",
+  "app_category": "Other"
+}
+
+{
+  "input": "he is six foot four inches tall",
+  "output": "He is 6'4\" tall.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "wake me up at half past six",
+  "output": "Wake me up at 6:30.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "there is a ninety nine point nine percent uptime guarantee",
+  "output": "There is a 99.9% uptime guarantee.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the video file is eighty two point four megabytes",
+  "output": "The video file is 82.4 megabytes.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we have a sync at four fifteen pm today",
+  "output": "We have a sync at 4:15 PM today.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the temperature dropped to minus five degrees celsius",
+  "output": "The temperature dropped to -5°C.",
+  "app_category": "Other"
+}
+
+{
+  "input": "the final score was four to two",
+  "output": "The final score was 4 to 2.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the new ip address is ten dot zero dot zero dot fifteen",
+  "output": "The new IP address is 10.0.0.15.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the monitor resolution is thirty eight forty by twenty one sixty",
+  "output": "The monitor resolution is 3840 × 2160.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the q one review is on the fourth of february",
+  "output": "The Q1 review is on the 4th of February.",
+  "app_category": "Work"
+}
+
+{
+  "input": "upgrade your system to mac os fourteen point two",
+  "output": "Upgrade your system to macOS 14.2.",
+  "app_category": "Work"
+}
+
+{
+  "input": "lunch break is from twelve thirty to one thirty pm",
+  "output": "Lunch break is from 12:30 to 1:30 PM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the lunch cost about twenty five dollars and fifty cents",
+  "output": "The lunch cost about $25.50.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the deployment window is from midnight to three am",
+  "output": "The deployment window is from midnight to 3 AM.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we hit two hundred and fifty concurrent users during the load test",
+  "output": "We hit 250 concurrent users during the load test.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the API response time is now under one hundred milliseconds",
+  "output": "The API response time is now under 100ms.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the server uptime last month was ninety nine point eight percent",
+  "output": "The server uptime last month was 99.8%.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we need at least eight reviewers for the architectural decision document",
+  "output": "We need at least 8 reviewers for the architectural decision document.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the new endpoint handles up to five thousand requests per second",
+  "output": "The new endpoint handles up to 5,000 requests per second.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the sprint started on april seventh and ends april twenty first",
+  "output": "The sprint started on April 7th and ends April 21st.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we have thirty five open tickets and twenty two in progress",
+  "output": "We have 35 open tickets and 22 in progress.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the error rate spiked to three point seven percent around eight pm last night",
+  "output": "The error rate spiked to 3.7% around 8 PM last night.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the infra upgrade will take approximately four hours and two minutes",
+  "output": "The infra upgrade will take approximately 4 hours and 2 minutes.",
+  "app_category": "Work"
+}
+
+{
+  "input": "approximately forty five percent of users are on android and fifty five on ios",
+  "output": "Approximately 45% of users are on Android and 55% on iOS.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the conference starts on the third of june and wraps on the fifth",
+  "output": "The conference starts on the 3rd of June and wraps on the 5th.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the new pricing starts at twenty nine dollars per month",
+  "output": "The new pricing starts at $29 per month.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we have four hundred and twelve pending support tickets from this week",
+  "output": "We have 412 pending support tickets from this week.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the database is at seventy eight percent capacity need to scale soon",
+  "output": "The database is at 78% capacity, need to scale soon.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the deal closed at one point two million dollars a great win for the team",
+  "output": "The deal closed at $1.2M, a great win for the team.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the subscription renews on the seventeenth of next month",
+  "output": "The subscription renews on the 17th of next month.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the concert tickets were two thousand five hundred rupees each",
+  "output": "The concert tickets were ₹2,500 each.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "my phone battery is now at three percent need to charge it fast",
+  "output": "My phone battery is now at 3%, need to charge it fast.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the train to bangalore departs at quarter past seven in the evening",
+  "output": "The train to Bangalore departs at 7:15 in the evening.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the flat rent has gone up to twenty two thousand rupees this year",
+  "output": "The flat rent has gone up to ₹22,000 this year.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the trip is planned for the twenty eighth to the thirty first of may",
+  "output": "The trip is planned for the 28th to the 31st of May.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "I've been sleeping around six hours a night this week need more rest",
+  "output": "I've been sleeping around 6 hours a night this week, need more rest.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the bike servicing cost about three thousand five hundred bucks",
+  "output": "The bike servicing cost about 3,500 bucks.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we've been waiting in the queue for forty five minutes now",
+  "output": "We've been waiting in the queue for 45 minutes now.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the cab fare was around eight hundred rupees for the airport drop",
+  "output": "The cab fare was around ₹800 for the airport drop.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the headphones were marked down from six thousand to four thousand rupees",
+  "output": "The headphones were marked down from ₹6,000 to ₹4,000.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the recipe calls for two hundred grams of flour and three eggs",
+  "output": "The recipe calls for 200g of flour and 3 eggs.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "I need to lose around four kilograms before the wedding in june",
+  "output": "I need to lose around 4kg before the wedding in June.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the gym membership costs one thousand two hundred rupees per month",
+  "output": "The gym membership costs ₹1,200 per month.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the session logged one thousand two hundred and forty active users today",
+  "output": "The session logged 1,240 active users today.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we reached two million downloads on the app store last quarter",
+  "output": "We reached 2 million downloads on the App Store last quarter.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the incident lasted approximately two hours and fourteen minutes before resolution",
+  "output": "The incident lasted approximately 2 hours and 14 minutes before resolution.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we saw a fifty percent jump in signups on the day of the product launch",
+  "output": "We saw a 50% jump in signups on the day of the product launch.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the new hire joins on the fifteenth of april and needs setup done by the fourteenth",
+  "output": "The new hire joins on April 15th and needs setup done by the 14th.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the project budget is capped at seventy five thousand dollars for Q three",
+  "output": "The project budget is capped at $75,000 for Q3.",
+  "app_category": "Work"
+}
+
+{
+  "input": "we have sixteen points remaining in the sprint and four days left",
+  "output": "We have 16 points remaining in the sprint and 4 days left.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the peak traffic was at nine thirty am with three thousand connections per second",
+  "output": "The peak traffic was at 9:30 AM with 3,000 connections per second.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the app currently has about one point eight million monthly active users",
+  "output": "The app currently has about 1.8 million monthly active users.",
+  "app_category": "Work"
+}
+
+{
+  "input": "our NPS score went from thirty two to forty seven this quarter",
+  "output": "Our NPS score went from 32 to 47 this quarter.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the checkout was around fifteen hundred bucks for the grocery run",
+  "output": "The checkout was around 1,500 bucks for the grocery run.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the wedding is scheduled for the twelfth of december",
+  "output": "The wedding is scheduled for December 12th.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "we need to walk around ten thousand steps today to hit the goal",
+  "output": "We need to walk around 10,000 steps today to hit the goal.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "I ran six point five kilometers this morning before the call",
+  "output": "I ran 6.5km this morning before the call.",
+  "app_category": "Personal"
+}
+
+
+{
+  "input": "we've watched four seasons of that show over the long weekend",
+  "output": "We've watched 4 seasons of that show over the long weekend.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the laptop was on sale for forty nine thousand nine hundred rupees only",
+  "output": "The laptop was on sale for ₹49,900 only.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the first class upgrade was twelve hundred extra each way",
+  "output": "The first class upgrade was 1,200 extra each way.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the total trip including flights was sixty thousand rupees for two people",
+  "output": "The total trip including flights was ₹60,000 for 2 people.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "my budget is around two hundred max",
+  "output": "My budget is around 200 max.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the total bill is one seventy five before tip",
+  "output": "The total bill is 175 before tip.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "parking was twenty bucks for the night",
+  "output": "Parking was 20 bucks for the night.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the fundraiser brought in twenty grand over the weekend",
+  "output": "The fundraiser brought in 20 grand over the weekend.",
+  "app_category": "Other"
+}
+
+{
+  "input": "hotel was around twelve hundred a night during the festival",
+  "output": "Hotel was around 1,200 a night during the festival.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the invoice total is four fifty before shipping",
+  "output": "The invoice total is 450 before shipping.",
+  "app_category": "Work"
+}
+
+{
+  "input": "the grocery run was about three hundred bucks this week",
+  "output": "The grocery run was about 300 bucks this week.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the property listing starts at one point two crore in that area",
+  "output": "The property listing starts at 1.2 crore in that area.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "he spent fifteen grand on the renovation",
+  "output": "He spent 15 grand on the renovation.",
+  "app_category": "Personal"
+}
+
+{
+  "input": "the monthly spend is around eight hundred without taxes",
+  "output": "The monthly spend is around 800 without taxes.",
+  "app_category": "Work"
+}
+

@@ -1,0 +1,1931 @@
+{
+  "input": "hi sarah thanks for the quick turnaround on the report it looks great",
+  "output": "Hi Sarah,\n\nThanks for the quick turnaround on the report. It looks great.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey mike just checking in on the status of the design mockups are they ready for review",
+  "output": "Hey Mike,\n\nJust checking in on the status of the design mockups. Are they ready for review?",
+  "app_category": "email"
+}
+
+{
+  "input": "hello david I wanted to follow up on our conversation from last tuesday regarding the partnership proposal please let me know if you've had a chance to review it thanks james",
+  "output": "Hello David,\n\nI wanted to follow up on our conversation from last Tuesday regarding the partnership proposal. Please let me know if you've had a chance to review it.\n\nThanks,\nJames",
+  "app_category": "email"
+}
+
+{
+  "input": "dear hiring manager I am writing to express my interest in the senior product manager position at your company I have over eight years of experience in product management and I believe my skills would be a great fit for this role I have attached my resume for your review I look forward to hearing from you sincerely alex rivera",
+  "output": "Dear hiring manager,\n\nI am writing to express my interest in the Senior Product Manager position at your company. I have over 8 years of experience in product management, and I believe my skills would be a great fit for this role. I have attached my resume for your review. I look forward to hearing from you.\n\nSincerely,\nAlex Rivera",
+  "app_category": "email"
+}
+
+{
+  "input": "good morning team I wanted to give everyone a heads up that the server migration is scheduled for this saturday between two am and six am there may be some downtime during this window please plan accordingly thanks",
+  "output": "Good morning team,\n\nI wanted to give everyone a heads up that the server migration is scheduled for this Saturday between 2 AM and 6 AM. There may be some downtime during this window. Please plan accordingly.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I hope this email finds you well I'm reaching out because we're looking for a freelance designer for an upcoming project would you be interested in discussing this further",
+  "output": "Hi,\n\nI hope this email finds you well. I'm reaching out because we're looking for a freelance designer for an upcoming project. Would you be interested in discussing this further?",
+  "app_category": "email"
+}
+
+{
+  "input": "hi priya thank you so much for taking the time to meet with me yesterday I really enjoyed learning about your team's work and I'm very excited about the opportunity best regards michael chen",
+  "output": "Hi Priya,\n\nThank you so much for taking the time to meet with me yesterday. I really enjoyed learning about your team's work, and I'm very excited about the opportunity.\n\nBest regards,\nMichael Chen",
+  "app_category": "email"
+}
+
+{
+  "input": "hey lisa quick question do you happen to know the login credentials for the staging environment I can't seem to find them in the docs",
+  "output": "Hey Lisa,\n\nQuick question, do you happen to know the login credentials for the staging environment? I can't seem to find them in the docs.",
+  "app_category": "email"
+}
+
+{
+  "input": "sorry for the delayed response I was out of office last week to answer your question yes we can accommodate the timeline change let me know if you need anything else regards tom",
+  "output": "Sorry for the delayed response. I was out of office last week. To answer your question, yes, we can accommodate the timeline change. Let me know if you need anything else.\n\nRegards,\nTom",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team as discussed in today's standup here are the action items for this week john will handle the API integration sarah will update the documentation and I'll coordinate with the QA team please let me know if you have any questions",
+  "output": "Hi team,\n\nAs discussed in today's standup, here are the action items for this week. John will handle the API integration. Sarah will update the documentation. And I'll coordinate with the QA team. Please let me know if you have any questions.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear professor williams I am a student in your intro to economics class and I was wondering if I could schedule office hours sometime this week I have some questions about the midterm exam thank you emily zhang",
+  "output": "Dear Professor Williams,\n\nI am a student in your intro to economics class, and I was wondering if I could schedule office hours sometime this week. I have some questions about the midterm exam.\n\nThank you,\nEmily Zhang",
+  "app_category": "email"
+}
+
+{
+  "input": "sounds good I'll have the revised proposal ready by thursday",
+  "output": "Sounds good. I'll have the revised proposal ready by Thursday.",
+  "app_category": "email"
+}
+
+{
+  "input": "got it thanks",
+  "output": "Got it, thanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "perfect see you then",
+  "output": "Perfect, see you then.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi rachel I wanted to let you know that I'll be out of office from december twentieth through january second please reach out to kevin if you need anything during that time happy holidays",
+  "output": "Hi Rachel,\n\nI wanted to let you know that I'll be out of office from December 20th through January 2nd. Please reach out to Kevin if you need anything during that time. Happy holidays!",
+  "app_category": "email"
+}
+
+{
+  "input": "good afternoon mr patel I'm writing to confirm our meeting scheduled for wednesday march fifth at ten thirty am in the main conference room please bring your quarterly reports and any supporting documentation regards ashley johnson",
+  "output": "Good afternoon Mr. Patel,\n\nI'm writing to confirm our meeting scheduled for Wednesday, March 5th at 10:30 AM in the main conference room. Please bring your quarterly reports and any supporting documentation.\n\nRegards,\nAshley Johnson",
+  "app_category": "email"
+}
+
+{
+  "input": "hey everyone just a reminder that the office potluck is this friday at noon in the break room please sign up on the shared doc if you haven't already looking forward to it",
+  "output": "Hey everyone,\n\nJust a reminder that the office potluck is this Friday at noon in the break room. Please sign up on the shared doc if you haven't already. Looking forward to it!",
+  "app_category": "email"
+}
+
+{
+  "input": "hi jen and mark thanks for putting together the quarterly review presentation it was really well organized I particularly liked the competitive analysis section a few minor suggestions the font size on some slides was a bit small and it might help to add page numbers otherwise great work",
+  "output": "Hi Jen and Mark,\n\nThanks for putting together the quarterly review presentation. It was really well organized. I particularly liked the competitive analysis section. A few minor suggestions: the font size on some slides was a bit small, and it might help to add page numbers. Otherwise, great work!",
+  "app_category": "email"
+}
+
+{
+  "input": "uh hi I wanted to bring something to your attention regarding the latest software update several users have reported crashes on ios seventeen specifically when they try to open the settings page I've attached the crash logs for your reference please prioritize this as it's affecting a significant portion of our user base",
+  "output": "Hi,\n\nI wanted to bring something to your attention regarding the latest software update. Several users have reported crashes on iOS 17, specifically when they try to open the settings page. I've attached the crash logs for your reference. Please prioritize this, as it's affecting a significant portion of our user base.",
+  "app_category": "email"
+}
+
+{
+  "input": "good morning everyone I'm pleased to announce that our team has successfully closed the deal with acme corp this is a major milestone for our company and I want to thank each and every one of you for your hard work and dedication let's celebrate this win together congratulations",
+  "output": "Good morning everyone,\n\nI'm pleased to announce that our team has successfully closed the deal with Acme Corp. This is a major milestone for our company, and I want to thank each and every one of you for your hard work and dedication. Let's celebrate this win together. Congratulations!",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all as we approach the end of the quarter I'd like to remind everyone to submit their expense reports by march thirty first please use the new template that was shared last week if you have any questions feel free to reach out to the finance team thanks",
+  "output": "Hi all,\n\nAs we approach the end of the quarter, I'd like to remind everyone to submit their expense reports by March 31st. Please use the new template that was shared last week. If you have any questions, feel free to reach out to the finance team.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear customer support I recently purchased a laptop from your website and it arrived with a cracked screen the order number is twelve three four five six I would like to request a replacement or a full refund please advise on the next steps thank you robert klein",
+  "output": "Dear customer support,\n\nI recently purchased a laptop from your website, and it arrived with a cracked screen. The order number is 123456. I would like to request a replacement or a full refund. Please advise on the next steps.\n\nThank you,\nRobert Klein",
+  "app_category": "email"
+}
+
+{
+  "input": "hey can you forward me that email from the client the one with the updated requirements thanks",
+  "output": "Hey,\n\nCan you forward me that email from the client? The one with the updated requirements.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi dr martinez thank you for seeing me on such short notice I wanted to follow up with the test results you mentioned could you please email them to me at your earliest convenience thank you",
+  "output": "Hi Dr. Martinez,\n\nThank you for seeing me on such short notice. I wanted to follow up with the test results you mentioned. Could you please email them to me at your earliest convenience?\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi doctor patel I wanted to follow up on my prescription could you please send the updated dosage instructions at your earliest convenience thank you",
+  "output": "Hi Dr. Patel,\n\nI wanted to follow up on my prescription. Could you please send the updated dosage instructions at your earliest convenience?\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "welcome aboard we're thrilled to have you join the team your start date is monday january thirteenth please arrive by nine am at the main entrance someone from HR will meet you there to complete the onboarding process we look forward to working with you best the people team",
+  "output": "Welcome aboard! We're thrilled to have you join the team. Your start date is Monday, January 13th. Please arrive by 9 AM at the main entrance. Someone from HR will meet you there to complete the onboarding process. We look forward to working with you.\n\nBest,\nThe people team",
+  "app_category": "email"
+}
+
+{
+  "input": "just following up on this did you get a chance to look at the proposal",
+  "output": "Just following up on this. Did you get a chance to look at the proposal?",
+  "app_category": "email"
+}
+
+{
+  "input": "congratulations on the successful launch the whole team worked incredibly hard on this and it shows we should celebrate soon cheers",
+  "output": "Congratulations on the successful launch! The whole team worked incredibly hard on this, and it shows. We should celebrate soon.\n\nCheers.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'd like to cancel my subscription effective immediately my account email is user at example dot com please confirm the cancellation and any final charges thank you",
+  "output": "Hi,\n\nI'd like to cancel my subscription effective immediately. My account email is user@example.com. Please confirm the cancellation and any final charges.\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team just wanted to share some exciting news we hit our Q3 revenue target two weeks ahead of schedule this is a testament to everyone's dedication I've prepared a detailed breakdown which I'll present at tomorrow's meeting",
+  "output": "Hi team,\n\nJust wanted to share some exciting news, we hit our Q3 revenue target 2 weeks ahead of schedule! This is a testament to everyone's dedication. I've prepared a detailed breakdown, which I'll present at tomorrow's meeting.",
+  "app_category": "email"
+}
+
+{
+  "input": "to whom it may concern I am writing to request a letter of recommendation for my graduate school application I was a student in your advanced algorithms course during the fall semester of twenty twenty four and I received an A in the class I would be grateful if you could speak to my analytical abilities and work ethic thank you for your time and consideration sincerely nina patel",
+  "output": "To Whom It May Concern,\n\nI am writing to request a letter of recommendation for my graduate school application. I was a student in your advanced algorithms course during the fall semester of 2024, and I received an A in the class. I would be grateful if you could speak to my analytical abilities and work ethic. Thank you for your time and consideration.\n\nSincerely,\nNina Patel",
+  "app_category": "email"
+}
+
+{
+  "input": "to whom it may concern I am writing to file a formal complaint regarding my recent experience at your downtown branch on april tenth the service was unacceptably slow and the staff was dismissive of my concerns I would appreciate a response and a resolution at your earliest convenience sincerely james walker",
+  "output": "To Whom It May Concern,\n\nI am writing to file a formal complaint regarding my recent experience at your downtown branch on April 10th. The service was unacceptably slow, and the staff was dismissive of my concerns. I would appreciate a response and a resolution at your earliest convenience.\n\nSincerely,\nJames Walker",
+  "app_category": "email"
+}
+
+{
+  "input": "to whom it may concern I am reaching out to inquire about internship opportunities at your organization for the upcoming summer I am currently a third year computer science student at delhi university and I am eager to gain experience in software development please find my resume attached thank you for your consideration regards priya sharma",
+  "output": "To Whom It May Concern,\n\nI am reaching out to inquire about internship opportunities at your organization for the upcoming summer. I am currently a third year computer science student at Delhi University and I am eager to gain experience in software development. Please find my resume attached.\n\nThank you for your consideration.\n\nRegards,\nPriya Sharma",
+  "app_category": "email"
+}
+
+{
+  "input": "to whom it may concern I am writing to request access to my account statements for the past twelve months for tax filing purposes I have been a customer since twenty nineteen and my account number is eight seven three four two please send the documents to my registered email address thank you",
+  "output": "To Whom It May Concern,\n\nI am writing to request access to my account statements for the past 12 months for tax filing purposes. I have been a customer since 2019, and my account number is 87342. Please send the documents to my registered email address.\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi karen I apologize for the confusion regarding the meeting time it should be at two pm not three pm I've updated the calendar invite please check and confirm best chris",
+  "output": "Hi Karen,\n\nI apologize for the confusion regarding the meeting time. It should be at 2 PM, not 3 PM. I've updated the calendar invite. Please check and confirm.\n\nBest,\nChris",
+  "app_category": "email"
+}
+
+{
+  "input": "hello I noticed an error on my latest invoice the amount charged was five hundred dollars but the agreed price was four hundred and fifty dollars could you please issue a corrected invoice invoice number is INV dash twenty twenty five dash zero zero four two thank you",
+  "output": "Hello,\n\nI noticed an error on my latest invoice. The amount charged was $500, but the agreed price was $450. Could you please issue a corrected invoice? Invoice number is INV-2025-0042.\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "um hey so I was wondering if maybe you could extend the deadline for the assignment uhh I've been dealing with some personal stuff and I could really use an extra few days I'd really appreciate it thanks",
+  "output": "Hey,\n\nI was wondering if maybe you could extend the deadline for the assignment. I've been dealing with some personal stuff, and I could really use an extra few days. I'd really appreciate it.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all please find attached the meeting minutes from today's sync uhh key decisions were one we will move forward with vendor A two the launch date is set for april fifteenth and three marketing will handle the press release please review and let me know if I missed anything",
+  "output": "Hi all,\n\nPlease find attached the meeting minutes from today's sync. Key decisions were:\n1. We will move forward with vendor A.\n2. The launch date is set for April 15th.\n3. Marketing will handle the press release.\n\nPlease review and let me know if I missed anything.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi kashish just a heads up on the action items from today's call one you will share the updated deck by thursday two I will set up the client demo for next week and three rahul will send over the contract draft please confirm you have noted these thanks",
+  "output": "Hi Kashish,\n\nJust a heads up on the action items from today's call:\n1. You will share the updated deck by Thursday.\n2. I will set up the client demo for next week.\n3. Rahul will send over the contract draft.\n\nPlease confirm you have noted these.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear applicant to complete your onboarding please submit the following documents one a government issued photo ID two your signed offer letter three your bank details for payroll and four a passport size photograph please send these to hr at your earliest convenience regards the people team",
+  "output": "Dear applicant,\n\nTo complete your onboarding, please submit the following documents:\n1. A government issued photo ID.\n2. Your signed offer letter.\n3. Your bank details for payroll.\n4. A passport size photograph.\n\nPlease send these to HR at your earliest convenience.\n\nRegards,\nThe people team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team a few updates from this week one the staging environment is back up two the release has been pushed to friday and three please make sure your PRs are reviewed before end of day thursday thanks",
+  "output": "Hi team,\n\nA few updates from this week:\n1. The staging environment is back up.\n2. The release has been pushed to Friday.\n3. Please make sure your PRs are reviewed before end of day Thursday.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear team it is with a heavy heart that I share the news of my resignation effective two weeks from today I have accepted a position at another company I want to express my gratitude for the incredible experience and friendships I've built here I'll do my best to ensure a smooth transition warm regards daniel kim",
+  "output": "Dear team,\n\nIt is with a heavy heart that I share the news of my resignation, effective 2 weeks from today. I have accepted a position at another company. I want to express my gratitude for the incredible experience and friendships I've built here. I'll do my best to ensure a smooth transition.\n\nWarm regards,\nDaniel Kim",
+  "app_category": "email"
+}
+
+{
+  "input": "sure that works for me",
+  "output": "Sure, that works for me.",
+  "app_category": "email"
+}
+
+{
+  "input": "works for me let's go with option B",
+  "output": "Works for me. Let's go with option B.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi thanks for reaching out unfortunately we don't have any openings at this time however I'll keep your resume on file and reach out if anything comes up best of luck in your job search kind regards HR team",
+  "output": "Hi,\n\nThanks for reaching out. Unfortunately, we don't have any openings at this time. However, I'll keep your resume on file and reach out if anything comes up. Best of luck in your job search.\n\nKind regards,\nHR team",
+  "app_category": "email"
+}
+
+{
+  "input": "good evening professor lee I apologize for the late email but I wanted to clarify something from today's lecture you mentioned that the deadline for the research paper was moved up is it now due on the tenth or the twelfth I want to make sure I have the right date thank you",
+  "output": "Good evening Professor Lee,\n\nI apologize for the late email, but I wanted to clarify something from today's lecture. You mentioned that the deadline for the research paper was moved up. Is it now due on the 10th or the 12th? I want to make sure I have the right date.\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi andrew I hope you're doing well I came across an article about AI in healthcare and immediately thought of you given your research in this area I've linked it below thought you might find it interesting let's catch up soon best maria",
+  "output": "Hi Andrew,\n\nI hope you're doing well. I came across an article about AI in healthcare and immediately thought of you given your research in this area. I've linked it below — thought you might find it interesting. Let's catch up soon.\n\nBest,\nMaria",
+  "app_category": "email"
+}
+
+{
+  "input": "hey team heads up the demo environment will be down for maintenance tonight from eight pm to midnight please save your work beforehand if you run into issues after the maintenance window reach out to the infrastructure team",
+  "output": "Hey team,\n\nHeads up, the demo environment will be down for maintenance tonight from 8 PM to midnight. Please save your work beforehand. If you run into issues after the maintenance window, reach out to the infrastructure team.",
+  "app_category": "email"
+}
+
+{
+  "input": "I'll take a look and get back to you by end of day",
+  "output": "I'll take a look and get back to you by end of day.",
+  "app_category": "email"
+}
+
+{
+  "input": "let me loop in jessica she has more context on this",
+  "output": "Let me loop in Jessica. She has more context on this.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi diana I'm putting together the seating chart for the company gala and I wanted to check if you have any seating preferences or if there's anyone you'd prefer to sit with let me know by wednesday so I can finalize everything thanks so much",
+  "output": "Hi Diana,\n\nI'm putting together the seating chart for the company gala, and I wanted to check if you have any seating preferences or if there's anyone you'd prefer to sit with. Let me know by Wednesday so I can finalize everything.\n\nThanks so much.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi there we haven't met yet but I'm the new project manager on the atlas initiative I'd love to set up a quick intro call sometime this week would any of these times work for you tuesday at eleven am wednesday at two pm or thursday at four pm",
+  "output": "Hi there,\n\nWe haven't met yet, but I'm the new project manager on the Atlas initiative. I'd love to set up a quick intro call sometime this week. Would any of these times work for you: Tuesday at 11 AM, Wednesday at 2 PM, or Thursday at 4 PM?",
+  "app_category": "email"
+}
+
+{
+  "input": "hi mark and lisa following up on the proposal we sent over last week I wanted to see if you had any questions or concerns about the pricing structure we're flexible and happy to discuss adjustments if needed please let us know a good time to connect regards sales team at widget co",
+  "output": "Hi Mark and Lisa,\n\nFollowing up on the proposal we sent over last week. I wanted to see if you had any questions or concerns about the pricing structure. We're flexible and happy to discuss adjustments if needed. Please let us know a good time to connect.\n\nRegards,\nSales Team at Widget Co",
+  "app_category": "email"
+}
+
+{
+  "input": "thank you for the update this is very helpful",
+  "output": "Thank you for the update. This is very helpful.",
+  "app_category": "email"
+}
+
+{
+  "input": "acknowledged I'll add it to the sprint",
+  "output": "Acknowledged. I'll add it to the sprint.",
+  "app_category": "email"
+}
+
+{
+  "input": "noted",
+  "output": "Noted.",
+  "app_category": "email"
+}
+
+{
+  "input": "will do",
+  "output": "Will do.",
+  "app_category": "email"
+}
+
+{
+  "input": "on it",
+  "output": "On it.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi nicole as per our phone call I'm confirming the following the project scope includes the redesign of the homepage and product pages the timeline is six weeks starting from next monday and the total budget is thirty five thousand dollars please reply to confirm these terms and I'll send over the contract thanks alan",
+  "output": "Hi Nicole,\n\nAs per our phone call, I'm confirming the following. The project scope includes the redesign of the homepage and product pages. The timeline is 6 weeks starting from next Monday. And the total budget is $35,000. Please reply to confirm these terms, and I'll send over the contract.\n\nThanks,\nAlan",
+  "app_category": "email"
+}
+
+{
+  "input": "good morning sarah I hope your week is off to a great start I'm reaching out to schedule a performance review meeting for next week I have availability on tuesday at ten am or wednesday at three pm please let me know which works better for you or suggest an alternative time best wishes hr department",
+  "output": "Good morning Sarah,\n\nI hope your week is off to a great start. I'm reaching out to schedule a performance review meeting for next week. I have availability on Tuesday at 10 AM or Wednesday at 3 PM. Please let me know which works better for you or suggest an alternative time.\n\nBest wishes,\nHR department",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'm interested in the two bedroom apartment listed on your website is it still available I'd like to schedule a viewing this weekend if possible my number is nine one seven five five five three four five six please call or email me back thanks",
+  "output": "Hi,\n\nI'm interested in the 2 bedroom apartment listed on your website. Is it still available? I'd like to schedule a viewing this weekend if possible. My number is 9175553456. Please call or email me back.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi priya I wanted to share my new number as I recently changed my sim my new number is nine eight seven six five zero zero zero zero one please update your records thanks",
+  "output": "Hi Priya,\n\nI wanted to share my new number as I recently changed my SIM. My new number is 9876500001. Please update your records.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear support team I have been facing issues with my internet connection for the past three days my registered mobile number is eight zero zero five five five one two three four please have someone call me to resolve this regards",
+  "output": "Dear support team,\n\nI have been facing issues with my internet connection for the past 3 days. My registered mobile number is 8005551234. Please have someone call me to resolve this.\n\nRegards.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi there I found your profile on linkedin and I am interested in discussing a potential collaboration opportunity you can reach me at nine eight seven six five zero zero zero zero two or reply to this email thanks",
+  "output": "Hi there,\n\nI found your profile on LinkedIn and I am interested in discussing a potential collaboration opportunity. You can reach me at 9876500002 or reply to this email.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello we recently moved to the area and we're looking for a pediatrician for our two children ages four and seven do you have any availability for new patients we have blue cross insurance thanks",
+  "output": "Hello,\n\nWe recently moved to the area, and we're looking for a pediatrician for our 2 children, ages 4 and 7. Do you have any availability for new patients? We have Blue Cross insurance.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey quick update the vendor confirmed delivery for thursday they said it should arrive before noon I'll follow up if there are any delays",
+  "output": "Hey,\n\nQuick update — the vendor confirmed delivery for Thursday. They said it should arrive before noon. I'll follow up if there are any delays.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I placed an order last week order number seven eight nine zero one two and I still haven't received any shipping notification could you please check the status thanks",
+  "output": "Hi,\n\nI placed an order last week, order number 789012, and I still haven't received any shipping notification. Could you please check the status?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi samuel thank you for your interest in volunteering at the food bank our next orientation session is saturday february eighth from ten am to noon at the community center please bring a valid photo ID and wear comfortable clothes looking forward to seeing you there coordinator",
+  "output": "Hi Samuel,\n\nThank you for your interest in volunteering at the food bank. Our next orientation session is Saturday, February 8th from 10 AM to noon at the community center. Please bring a valid photo ID and wear comfortable clothes. Looking forward to seeing you there.\n\ncoordinator",
+  "app_category": "email"
+}
+
+{
+  "input": "please disregard my previous email I sent it to the wrong person apologies for any confusion",
+  "output": "Please disregard my previous email. I sent it to the wrong person. Apologies for any confusion.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team I've created a shared google doc with the project requirements please take a look and add any comments or suggestions by friday the link is in the channel I'd appreciate everyone's input before we finalize the scope",
+  "output": "Hi team,\n\nI've created a shared Google Doc with the project requirements. Please take a look and add any comments or suggestions by Friday. The link is in the channel. I'd appreciate everyone's input before we finalize the scope.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear admissions office I am writing to inquire about the application deadline for the fall twenty twenty six semester I also wanted to know if GRE scores are still required or if they have been made optional thank you for your assistance",
+  "output": "Dear Admissions Office,\n\nI am writing to inquire about the application deadline for the fall 2026 semester. I also wanted to know if GRE scores are still required or if they have been made optional.\n\nThank you for your assistance",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all I know this is last minute but can we push tomorrow's nine am standup to ten thirty instead something came up and I won't be able to make the original time sorry for the inconvenience",
+  "output": "Hi all,\n\nI know this is last minute, but can we push tomorrow's 9 AM standup to 10:30 instead? Something came up, and I won't be able to make the original time. Sorry for the inconvenience.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi laura it was wonderful meeting you at the conference last week your talk on sustainable architecture was really inspiring I'd love to continue our conversation about potential collaboration opportunities would you be available for a virtual coffee chat sometime next week warm regards david chen",
+  "output": "Hi Laura,\n\nIt was wonderful meeting you at the conference last week. Your talk on sustainable architecture was really inspiring. I'd love to continue our conversation about potential collaboration opportunities. Would you be available for a virtual coffee chat sometime next week?\n\nWarm regards,\nDavid Chen",
+  "app_category": "email"
+}
+
+{
+  "input": "good afternoon the annual company picnic will be held on saturday june fourteenth at riverside park from eleven am to four pm food drinks and games will be provided family members are welcome to attend please RSVP by june seventh so we can plan accordingly looking forward to a fun day",
+  "output": "Good afternoon,\n\nThe annual company picnic will be held on Saturday, June 14th at Riverside Park from 11 AM to 4 PM. Food, drinks, and games will be provided. Family members are welcome to attend. Please RSVP by June 7th so we can plan accordingly. Looking forward to a fun day!",
+  "app_category": "email"
+}
+
+{
+  "input": "any updates on this",
+  "output": "Any updates on this?",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'd like to unsubscribe from your mailing list my email is jane at company dot com I've tried the unsubscribe link but it doesn't seem to work please remove me manually thanks",
+  "output": "Hi,\n\nI'd like to unsubscribe from your mailing list. My email is jane@company.com. I've tried the unsubscribe link, but it doesn't seem to work. Please remove me manually.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team please review the attached spreadsheet and fill in your sections by end of day thursday I need everyone's numbers for the board presentation on friday let me know if you have any questions best sarah",
+  "output": "Hi team,\n\nPlease review the attached spreadsheet and fill in your sections by end of day Thursday. I need everyone's numbers for the board presentation on Friday. Let me know if you have any questions.\n\nBest,\nSarah",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I think there might be a mistake on my paycheck this month the gross amount shows eight thousand but it should be eight thousand five hundred could someone from payroll take a look thanks",
+  "output": "Hi,\n\nI think there might be a mistake on my paycheck this month. The gross amount shows $8,000, but it should be $8,500. Could someone from payroll take a look?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "yes I can make it what should I bring",
+  "output": "Yes, I can make it. What should I bring?",
+  "app_category": "email"
+}
+
+{
+  "input": "no that date doesn't work for me could we do the following week instead",
+  "output": "No, that date doesn't work for me. Could we do the following week instead?",
+  "app_category": "email"
+}
+
+{
+  "input": "hi james I'm writing on behalf of the marketing department we're planning a product launch event for the first week of may and we'd love to partner with your team on the content strategy could we schedule a brainstorming session sometime soon thanks olivia",
+  "output": "Hi James,\n\nI'm writing on behalf of the marketing department. We're planning a product launch event for the first week of May, and we'd love to partner with your team on the content strategy. Could we schedule a brainstorming session sometime soon?\n\nThanks,\nOlivia",
+  "app_category": "email"
+}
+
+{
+  "input": "uh hi so I think I may have accidentally deleted an important file from the shared drive is there any way to recover it uhh the file was called Q3 forecast and it was in the finance folder sorry about this",
+  "output": "Hi,\n\nI think I may have accidentally deleted an important file from the shared drive. Is there any way to recover it? The file was called Q3 Forecast, and it was in the finance folder. Sorry about this.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi alex I realize I never responded to your email from last month about the mentorship program I would definitely be interested in participating could you share more details about the time commitment and what's expected thanks for thinking of me",
+  "output": "Hi Alex,\n\nI realize I never responded to your email from last month about the mentorship program. I would definitely be interested in participating. Could you share more details about the time commitment and what's expected? Thanks for thinking of me.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I purchased a gift card from your store last week but the code isn't working when I try to redeem it the card number is GC dash four five six seven eight nine the amount was twenty five dollars could you please look into this thank you",
+  "output": "Hi,\n\nI purchased a gift card from your store last week, but the code isn't working when I try to redeem it. The card number is GC-456789. The amount was $25. Could you please look into this?\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi there just wanted to let you know that the package arrived safely everything looks good thanks for the fast shipping",
+  "output": "Hi there,\n\nJust wanted to let you know that the package arrived safely. Everything looks good. Thanks for the fast shipping.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello I'd like to request a copy of my medical records from the past two years for my records please let me know what documentation you need from me to process this request and if there are any associated fees thank you",
+  "output": "Hello,\n\nI'd like to request a copy of my medical records from the past 2 years for my records. Please let me know what documentation you need from me to process this request and if there are any associated fees.\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi raj unfortunately we've decided to go in a different direction for this project we appreciate the proposal you put together and hope to work with you on future opportunities we'll keep your details on file for upcoming projects best the procurement team",
+  "output": "Hi Raj,\n\nUnfortunately, we've decided to go in a different direction for this project. We appreciate the proposal you put together and hope to work with you on future opportunities. We'll keep your details on file for upcoming projects.\n\nBest,\nThe procurement team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team big news we just received SOC two certification this means we can now pursue enterprise clients that require this compliance standard the security team has been working on this for six months and their effort has paid off let's keep up the momentum",
+  "output": "Hi team,\n\nBig news — we just received SOC 2 certification! This means we can now pursue enterprise clients that require this compliance standard. The security team has been working on this for 6 months, and their effort has paid off. Let's keep up the momentum!",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'm the tenant in unit three B and I'd like to report a maintenance issue the kitchen faucet has been leaking since last wednesday and it's getting worse could someone come by to fix it this week please let me know when to expect the repair person thanks apartment three B",
+  "output": "Hi,\n\nI'm the tenant in unit 3B, and I'd like to report a maintenance issue. The kitchen faucet has been leaking since last Wednesday, and it's getting worse. Could someone come by to fix it this week? Please let me know when to expect the repair person.\n\nThanks,\nApartment 3B",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone as you may know our annual charity drive kicks off next monday this year we're supporting the local food bank last year we raised over ten thousand dollars and I'd love for us to beat that goal please consider donating or volunteering your time every little bit helps thanks for your generosity",
+  "output": "Hi everyone,\n\nAs you may know, our annual charity drive kicks off next Monday. This year we're supporting the local food bank. Last year we raised over $10,000, and I'd love for us to beat that goal. Please consider donating or volunteering your time — every little bit helps. Thanks for your generosity.",
+  "app_category": "email"
+}
+
+{
+  "input": "see attached",
+  "output": "See attached.",
+  "app_category": "email"
+}
+
+{
+  "input": "please see below",
+  "output": "Please see below.",
+  "app_category": "email"
+}
+
+{
+  "input": "per our conversation",
+  "output": "Per our conversation.",
+  "app_category": "email"
+}
+
+{
+  "input": "as discussed",
+  "output": "As discussed.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi tom just a friendly reminder that your trial period ends this friday if you'd like to continue using our service please update your payment information in your account settings otherwise your account will be downgraded to the free plan if you have any questions don't hesitate to reach out best customer success team",
+  "output": "Hi Tom,\n\nJust a friendly reminder that your trial period ends this Friday. If you'd like to continue using our service, please update your payment information in your account settings. Otherwise, your account will be downgraded to the free plan. If you have any questions, don't hesitate to reach out.\n\nBest,\ncustomer success team",
+  "app_category": "email"
+}
+
+{
+  "input": "hey I left my jacket at the restaurant last night it's a black north face can you check with the staff if they found it I'll swing by to pick it up whenever is convenient thanks",
+  "output": "Hey,\n\nI left my jacket at the restaurant last night. It's a black North Face. Can you check with the staff if they found it? I'll swing by to pick it up whenever is convenient.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "good morning I wanted to inform you that our office hours will be changing starting next month the new hours will be monday through friday from eight thirty am to five pm the office will remain closed on weekends and holidays please update your records accordingly",
+  "output": "Good morning,\n\nI wanted to inform you that our office hours will be changing starting next month. The new hours will be Monday through Friday from 8:30 AM to 5 PM. The office will remain closed on weekends and holidays. Please update your records accordingly.",
+  "app_category": "email"
+}
+
+{
+  "input": "adding ben to this thread for visibility",
+  "output": "Adding Ben to this thread for visibility.",
+  "app_category": "email"
+}
+
+{
+  "input": "moving this to email for a paper trail",
+  "output": "Moving this to email for a paper trail.",
+  "app_category": "email"
+}
+
+{
+  "input": "looping in megan from legal on this",
+  "output": "Looping in Megan from legal on this.",
+  "app_category": "email"
+}
+
+{
+  "input": "forwarding this for your reference",
+  "output": "Forwarding this for your reference.",
+  "app_category": "email"
+}
+
+{
+  "input": "plus one to what rachel said I agree we should postpone the launch until the bug is fixed",
+  "output": "+1 to what Rachel said. I agree, we should postpone the launch until the bug is fixed.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone this is my last day at the company I've thoroughly enjoyed working with each of you over the past three years you can reach me at my personal email which is dan at outlook dot com wishing everyone the best take care dan",
+  "output": "Hi everyone,\n\nThis is my last day at the company. I've thoroughly enjoyed working with each of you over the past 3 years. You can reach me at my personal email, which is dan@outlook.com. Wishing everyone the best.\n\nTake care,\nDan",
+  "app_category": "email"
+}
+
+{
+  "input": "hi tech support my laptop keeps freezing whenever I open more than three applications the model number is ThinkPad T fourteen gen three running windows eleven I've already tried restarting and clearing the cache but the issue persists could you please help troubleshoot this",
+  "output": "Hi tech support,\n\nMy laptop keeps freezing whenever I open more than 3 applications. The model number is ThinkPad T14 Gen 3 running Windows 11. I've already tried restarting and clearing the cache, but the issue persists. Could you please help troubleshoot this?",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I accidentally sent a payment of two hundred dollars to the wrong account the transaction ID is TXN dash zero zero seven eight nine could you please reverse this and credit the correct account ending in four five six seven thank you",
+  "output": "Hi,\n\nI accidentally sent a payment of $200 to the wrong account. The transaction ID is TXN-00789. Could you please reverse this and credit the correct account ending in 4567?\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi elena I'm so sorry but I won't be able to make it to your wedding I have a family commitment that weekend that I can't get out of I feel terrible about this and I hope you have the most amazing day I'll send a gift your way congratulations again love tanya",
+  "output": "Hi Elena,\n\nI'm so sorry, but I won't be able to make it to your wedding. I have a family commitment that weekend that I can't get out of. I feel terrible about this, and I hope you have the most amazing day. I'll send a gift your way. Congratulations again!\n\nLove,\nTanya",
+  "app_category": "email"
+}
+
+{
+  "input": "thanks for the intro I'll reach out to them directly",
+  "output": "Thanks for the intro. I'll reach out to them directly.",
+  "app_category": "email"
+}
+
+{
+  "input": "circling back on this any chance we can get an answer by end of week",
+  "output": "Circling back on this. Any chance we can get an answer by end of week?",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team just a heads up I'll be working remotely from next tuesday through thursday I'll be fully available on slack and email during normal business hours",
+  "output": "Hi team,\n\nJust a heads up — I'll be working remotely from next Tuesday through Thursday. I'll be fully available on Slack and email during normal business hours.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi karen I hope you're doing well I'm writing to request a letter of recommendation for my graduate school application I'm applying to the computer science program at stanford and the deadline is april fifteenth I'd be happy to provide any additional information you might need thank you so much for considering this best wishes rahul",
+  "output": "Hi Karen,\n\nI hope you're doing well. I'm writing to request a letter of recommendation for my graduate school application. I'm applying to the computer science program at Stanford, and the deadline is April 15th. I'd be happy to provide any additional information you might need. Thank you so much for considering this.\n\nBest wishes,\nRahul",
+  "app_category": "email"
+}
+
+{
+  "input": "URGENT all hands meeting tomorrow at nine am in the main conference room attendance is mandatory we'll be discussing the restructuring plans please clear your calendars thanks leadership team",
+  "output": "URGENT: All hands meeting tomorrow at 9 AM in the main conference room. Attendance is mandatory. We'll be discussing the restructuring plans. Please clear your calendars.\n\nThanks,\nleadership team",
+  "app_category": "email"
+}
+
+{
+  "input": "hey quick favor can you cover my shift on saturday I have a dentist appointment I'll owe you one",
+  "output": "Hey,\n\nQuick favor can you cover my shift on Saturday? I have a dentist appointment. I'll owe you one.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear mr johnson I regret to inform you that we will not be renewing your contract which expires on december thirty first after careful consideration we've decided to go in a different direction we appreciate your contributions over the past two years and wish you all the best in your future endeavors sincerely hr department",
+  "output": "Dear Mr. Johnson,\n\nI regret to inform you that we will not be renewing your contract, which expires on December 31st. After careful consideration, we've decided to go in a different direction. We appreciate your contributions over the past 2 years and wish you all the best in your future endeavors.\n\nSincerely,\nHR department",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all just letting you know the wifi password for the new office has been changed the new password is capital B ravo one two three exclamation mark please update your devices by end of day",
+  "output": "Hi all,\n\nJust letting you know the WiFi password for the new office has been changed. The new password is Bravo123! Please update your devices by end of day.",
+  "app_category": "email"
+}
+
+{
+  "input": "um hi there uh I wanted to um ask about the refund for my order number uh five six seven eight nine I returned the item like two weeks ago but I still haven't received the refund um could you please look into this thanks",
+  "output": "Hi there,\n\nI wanted to ask about the refund for my order number 56789. I returned the item 2 weeks ago, but I still haven't received the refund. Could you please look into this?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey everybody you're invited to my birthday party this friday at seven pm at the rooftop bar downtown bring your friends the more the merrier RSVP by wednesday so I can give the venue a headcount cheers nadia",
+  "output": "Hey everybody,\n\nYou're invited to my birthday party this Friday at 7 PM at the rooftop bar downtown. Bring your friends, the more the merrier! RSVP by Wednesday so I can give the venue a headcount.\n\nCheers,\nNadia",
+  "app_category": "email"
+}
+
+{
+  "input": "good afternoon this is a reminder that your annual performance review is scheduled for next monday at three thirty pm in room two oh five please come prepared with your self assessment form and any questions you may have for your manager",
+  "output": "Good afternoon,\n\nThis is a reminder that your annual performance review is scheduled for next Monday at 3:30 PM in Room 205. Please come prepared with your self-assessment form and any questions you may have for your manager.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team effective immediately all expense reports over five hundred dollars will require VP approval this is per the new policy from finance please make sure to submit your receipts within seven business days of the expense thanks accounting",
+  "output": "Hi team,\n\nEffective immediately, all expense reports over $500 will require VP approval. This is per the new policy from Finance. Please make sure to submit your receipts within 7 business days of the expense.\n\nThanks,\naccounting",
+  "app_category": "email"
+}
+
+{
+  "input": "hi alex I'm connecting you with my colleague priya sharma she's the lead designer on the project I mentioned priya alex is interested in collaborating on the UI redesign I'll let you two take it from here",
+  "output": "Hi Alex,\n\nI'm connecting you with my colleague Priya Sharma. She's the lead designer on the project I mentioned. Priya, Alex is interested in collaborating on the UI redesign. I'll let you two take it from here.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'm writing to let you know that I'll be taking sick leave today and possibly tomorrow I've been running a fever since last night I'll keep you updated on my status and will try to check emails periodically thanks for understanding",
+  "output": "Hi,\n\nI'm writing to let you know that I'll be taking sick leave today and possibly tomorrow. I've been running a fever since last night. I'll keep you updated on my status and will try to check emails periodically. Thanks for understanding.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey congrats on the promotion you totally deserve it let's grab lunch this week to celebrate my treat",
+  "output": "Hey,\n\nCongrats on the promotion! You totally deserve it. Let's grab lunch this week to celebrate my treat.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi marketing team please review the attached campaign brief and provide your feedback by end of day friday we need to finalize the messaging before the launch on april seventh key areas to focus on are the target audience section the call to action wording and the budget allocation let me know if you have questions thanks director of marketing",
+  "output": "Hi marketing team,\n\nPlease review the attached campaign brief and provide your feedback by end of day Friday. We need to finalize the messaging before the launch on April 7th.\n\nKey areas to focus on are the target audience section, the call to action wording, and the budget allocation. Let me know if you have questions.\n\nThanks,\ndirector of marketing",
+  "app_category": "email"
+}
+
+{
+  "input": "dear residents please be advised that the building's water supply will be shut off on saturday from ten am to two pm for routine maintenance we apologize for any inconvenience and recommend storing water in advance if you have any concerns please contact building management at extension four five zero thank you",
+  "output": "Dear residents,\n\nPlease be advised that the building's water supply will be shut off on Saturday from 10 AM to 2 PM for routine maintenance. We apologize for any inconvenience and recommend storing water in advance. If you have any concerns, please contact building management at extension 450.\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey could you send me the zoom link for tomorrow's meeting I can't find it in the calendar invite",
+  "output": "Hey,\n\nCould you send me the Zoom link for tomorrow's meeting? I can't find it in the calendar invite.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi parents and guardians this is a reminder that the school's annual science fair will be held on friday march twenty first from nine am to three pm in the gymnasium students should arrive by eight thirty am to set up their projects light refreshments will be provided we look forward to seeing you there warm regards principal davis",
+  "output": "Hi parents and guardians,\n\nThis is a reminder that the school's annual science fair will be held on Friday, March 21st from 9 AM to 3 PM in the gymnasium. Students should arrive by 8:30 AM to set up their projects. Light refreshments will be provided. We look forward to seeing you there.\n\nWarm regards,\nPrincipal Davis",
+  "app_category": "email"
+}
+
+{
+  "input": "can you approve my vacation request I put it in the system already it's for june eighth through june twelfth",
+  "output": "Can you approve my vacation request? I put it in the system already. It's for June 8th through June 12th.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'm interested in the two bedroom apartment listed on your website at four fifty elm street is it still available and could I schedule a viewing this weekend my budget is around two thousand per month thanks",
+  "output": "Hi,\n\nI'm interested in the 2 bedroom apartment listed on your website at 450 Elm Street. Is it still available, and could I schedule a viewing this weekend? My budget is around $2,000 per month.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "just wanted to say great job on the presentation today the client loved it",
+  "output": "Just wanted to say great job on the presentation today. The client loved it.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi support team we've noticed that the API response times have increased significantly over the past forty eight hours average latency has gone from two hundred milliseconds to over eight hundred milliseconds this is affecting our production environment and we need this escalated immediately our account ID is ACC dash nine eight seven six five please advise on next steps",
+  "output": "Hi support team,\n\nWe've noticed that the API response times have increased significantly over the past 48 hours. Average latency has gone from 200ms to over 800ms. This is affecting our production environment, and we need this escalated immediately. Our account ID is ACC-98765. Please advise on next steps.",
+  "app_category": "email"
+}
+
+{
+  "input": "thank you",
+  "output": "Thank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "yes that works for me",
+  "output": "Yes, that works for me.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi sam I wanted to let you know that I've been offered a position at another company and I've decided to accept it my last day will be march twenty eighth which is two weeks from today I want to thank you for the mentorship and support during my time here I'm happy to help with the transition and train my replacement if needed warm regards jessica",
+  "output": "Hi Sam,\n\nI wanted to let you know that I've been offered a position at another company, and I've decided to accept it. My last day will be March 28th, which is 2 weeks from today.\n\nI want to thank you for the mentorship and support during my time here. I'm happy to help with the transition and train my replacement if needed.\n\nWarm regards,\nJessica",
+  "app_category": "email"
+}
+
+{
+  "input": "please see attached",
+  "output": "Please see attached.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I need to report a phishing email I received this morning the subject line was your account has been compromised and the sender address was security at bank dash alerts dot com it had a link asking me to reset my password I did not click on it please advise on what to do next",
+  "output": "Hi,\n\nI need to report a phishing email I received this morning. The subject line was \"Your account has been compromised\" and the sender address was security@bank-alerts.com. It had a link asking me to reset my password. I did not click on it. Please advise on what to do next.",
+  "app_category": "email"
+}
+
+{
+  "input": "good morning I wanted to inform you that I'll be out of office from monday through friday next week for a family vacation I've set up an out of office reply and have briefed my colleague nina on any urgent matters she can be reached at nina at company dot com please direct any urgent requests to her during my absence",
+  "output": "Good morning,\n\nI wanted to inform you that I'll be out of office from Monday through Friday next week for a family vacation. I've set up an out-of-office reply and have briefed my colleague Nina on any urgent matters. She can be reached at nina@company.com. Please direct any urgent requests to her during my absence.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi this is to confirm that I'll be attending the conference on november fifteenth my flight arrives at two fifteen pm and I should be at the venue by four can you arrange a hotel room for the night of the fifteenth and possibly the sixteenth as well thanks",
+  "output": "Hi,\n\nThis is to confirm that I'll be attending the conference on November 15th. My flight arrives at 2:15 PM, and I should be at the venue by 4. Can you arrange a hotel room for the night of the 15th and possibly the 16th as well?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "uh hey so like I was wondering um if there's any way we could um push the deadline back a few days I'm still waiting on some data from the research team and um without it I can't really finish the analysis er let me know what you think",
+  "output": "Hey,\n\nI was wondering if there's any way we could push the deadline back a few days. I'm still waiting on some data from the research team, and without it I can't finish the analysis. Let me know what you think.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi nicole per your request I've compiled the quarterly sales figures for q one through q three total revenue was three point two million with q three being our strongest quarter at one point four million the full breakdown is in the attached spreadsheet let me know if you need anything else best jason",
+  "output": "Hi Nicole,\n\nPer your request, I've compiled the quarterly sales figures for Q1 through Q3. Total revenue was $3.2 million, with Q3 being our strongest quarter at $1.4 million. The full breakdown is in the attached spreadsheet. Let me know if you need anything else.\n\nBest,\nJason",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'm sorry for the confusion in my earlier email I accidentally sent the wrong attachment the correct file is attached to this email please disregard the previous one apologies for any inconvenience",
+  "output": "Hi,\n\nI'm sorry for the confusion in my earlier email. I accidentally sent the wrong attachment. The correct file is attached to this email. Please disregard the previous one. Apologies for any inconvenience.",
+  "app_category": "email"
+}
+
+{
+  "input": "you're welcome happy to help",
+  "output": "You're welcome, happy to help.",
+  "app_category": "email"
+}
+
+{
+  "input": "good evening dr patel I wanted to follow up on the blood test results from my visit on march tenth are the results back yet also I've been experiencing some headaches over the past week should I be concerned please let me know if I should schedule another appointment thank you maya",
+  "output": "Good evening Dr. Patel,\n\nI wanted to follow up on the blood test results from my visit on March 10th. Are the results back yet? Also, I've been experiencing some headaches over the past week. Should I be concerned? Please let me know if I should schedule another appointment.\n\nThank you,\nMaya",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team the new intern starts on monday her name is aisha patel she'll be joining the design team please make her feel welcome and help her get set up with access to figma slack and the shared drive",
+  "output": "Hi team,\n\nThe new intern starts on Monday. Her name is Aisha Patel. She'll be joining the design team. Please make her feel welcome and help her get set up with access to Figma, Slack, and the shared drive.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi landlord I'm writing to let you know that the heater in my apartment unit three B has stopped working it happened two days ago and the temperature inside has been dropping significantly I'd appreciate it if someone could come take a look as soon as possible thanks tenant in three B",
+  "output": "Hi,\n\nI'm writing to let you know that the heater in my apartment Unit 3B has stopped working. It happened 2 days ago, and the temperature inside has been dropping significantly. I'd appreciate it if someone could come take a look as soon as possible.\n\nThanks,\nTenant in 3B",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I submitted my expense report two weeks ago for the trip to the new york office the total was one thousand two hundred forty three dollars dot sixty seven cents but I haven't received reimbursement yet the report ID is EXP dash two zero two six dash zero three four could you check the status thanks",
+  "output": "Hi,\n\nI submitted my expense report 2 weeks ago for the trip to the New York office. The total was $1,243.67, but I haven't received reimbursement yet. The report ID is EXP-2026-034. Could you check the status?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone we're excited to announce that our company has been named one of the top fifty best places to work by glassdoor this wouldn't have been possible without each and every one of you thank you for making this such a great place to work we'll be celebrating with a team lunch next friday details to follow cheers the leadership team",
+  "output": "Hi everyone,\n\nWe're excited to announce that our company has been named one of the Top 50 Best Places to Work by Glassdoor! This wouldn't have been possible without each and every one of you. Thank you for making this such a great place to work.\n\nWe'll be celebrating with a team lunch next Friday, details to follow.\n\nCheers,\nThe leadership team",
+  "app_category": "email"
+}
+
+{
+  "input": "sorry wrong thread ignore this",
+  "output": "Sorry, wrong thread. Ignore this.",
+  "app_category": "email"
+}
+
+{
+  "input": "noted I'll take care of it",
+  "output": "Noted. I'll take care of it.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi professor chen I was wondering if you'd be willing to serve as my thesis advisor for the spring semester my research topic is on the applications of machine learning in climate modeling I've attached a brief proposal for your review please let me know if you'd like to meet to discuss this further thank you wei",
+  "output": "Hi Professor Chen,\n\nI was wondering if you'd be willing to serve as my thesis advisor for the spring semester. My research topic is on the applications of machine learning in climate modeling. I've attached a brief proposal for your review. Please let me know if you'd like to meet to discuss this further.\n\nThank you,\nWei",
+  "app_category": "email"
+}
+
+{
+  "input": "hey did you get my last email about the budget I sent it on tuesday",
+  "output": "Hey,\n\nDid you get my last email about the budget? I sent it on Tuesday.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I need access to the analytics dashboard my employee ID is EMP dash zero four five two and my manager is jennifer wu she should have already approved the request please process this at your earliest convenience",
+  "output": "Hi,\n\nI need access to the analytics dashboard. My employee ID is EMP-0452, and my manager is Jennifer Wu. She should have already approved the request. Please process this at your earliest convenience.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi vendor team we've reviewed your proposal for the annual maintenance contract and we'd like to proceed with option B which includes twenty four seven support at fifteen thousand dollars per month please send over the final agreement for signature by friday regards procurement",
+  "output": "Hi vendor team,\n\nWe've reviewed your proposal for the annual maintenance contract, and we'd like to proceed with Option B, which includes 24/7 support at $15,000 per month. Please send over the final agreement for signature by Friday.\n\nRegards,\nprocurement",
+  "app_category": "email"
+}
+
+{
+  "input": "I'll be five minutes late to the meeting start without me",
+  "output": "I'll be 5 minutes late to the meeting. Start without me.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all here's a quick update on project phoenix we completed the backend migration over the weekend frontend testing is on track for next week and the beta launch is still scheduled for april first we're currently at eighty five percent overall completion the remaining tasks are listed in the jira board please flag any blockers by end of day wednesday",
+  "output": "Hi all,\n\nHere's a quick update on Project Phoenix. We completed the backend migration over the weekend. Frontend testing is on track for next week, and the beta launch is still scheduled for April 1st. We're currently at 85% overall completion.\n\nThe remaining tasks are listed in the Jira board. Please flag any blockers by end of day Wednesday.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey I think there's a typo in the contract on page seven it says two thousand twenty five but it should say two thousand twenty six can you fix that before we send it out",
+  "output": "Hey,\n\nI think there's a typo in the contract on page 7. It says 2025 but it should say 2026. Can you fix that before we send it out?",
+  "app_category": "email"
+}
+
+{
+  "input": "dear admissions office I am writing to appeal my financial aid decision for the fall twenty twenty six semester due to a recent change in my family's financial circumstances my father lost his job in january and our household income has decreased by approximately forty percent I have attached the relevant documentation for your review I respectfully request that my aid package be reconsidered thank you for your time sincerely david kim",
+  "output": "Dear admissions office,\n\nI am writing to appeal my financial aid decision for the Fall 2026 semester. Due to a recent change in my family's financial circumstances, my father lost his job in January, and our household income has decreased by approximately 40%. I have attached the relevant documentation for your review. I respectfully request that my aid package be reconsidered. Thank you for your time.\n\nSincerely,\nDavid Kim",
+  "app_category": "email"
+}
+
+{
+  "input": "let me check and get back to you",
+  "output": "Let me check and get back to you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'd like to cancel my subscription effective immediately my account email is john dot smith at email dot com and my subscription ID is SUB dash eight seven six five four I was charged forty nine ninety nine on the first of this month and I'd like a refund for that as well",
+  "output": "Hi,\n\nI'd like to cancel my subscription effective immediately. My account email is john.smith@email.com, and my subscription ID is SUB-87654. I was charged $49.99 on the 1st of this month, and I'd like a refund for that as well.",
+  "app_category": "email"
+}
+
+{
+  "input": "good morning best",
+  "output": "Good morning.\n\nBest regards.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi we're planning a potluck for the team on friday december twentieth please sign up for what you'd like to bring so far we have pasta salad and dessert covered we still need main dishes drinks and utensils reply all with what you can bring thanks",
+  "output": "Hi,\n\nWe're planning a potluck for the team on Friday, December 20th. Please sign up for what you'd like to bring. So far we have pasta, salad, and dessert covered. We still need main dishes, drinks, and utensils. Reply all with what you can bring.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "thanks for flagging that I missed it completely",
+  "output": "Thanks for flagging that. I missed it completely.",
+  "app_category": "email"
+}
+
+{
+  "input": "sounds great looking forward to it",
+  "output": "Sounds great, looking forward to it.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I just wanted to confirm that the deposit of seven hundred and fifty dollars has been received on our end please let us know if you need a receipt",
+  "output": "Hi,\n\nI just wanted to confirm that the deposit of $750 has been received on our end. Please let us know if you need a receipt.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello support checking on my order status order number is O R D dash five five seven one",
+  "output": "Hello support,\n\nChecking on my order status. Order number is ORD-5571.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey can we push the marketing meeting back by thirty minutes I have a hard conflict",
+  "output": "Hey,\n\nCan we push the marketing meeting back by 30 minutes? I have a hard conflict.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi david could you pull the engagement metrics from yesterday's ad campaign",
+  "output": "Hi David,\n\nCould you pull the engagement metrics from yesterday's ad campaign?",
+  "app_category": "email"
+}
+
+{
+  "input": "hey the staging environment is down again can someone from devops take a look",
+  "output": "Hey,\n\nThe staging environment is down again. Can someone from DevOps take a look?",
+  "app_category": "email"
+}
+
+{
+  "input": "sorry for the delayed response I was out of office last week yes we can accommodate the timeline change",
+  "output": "Sorry for the delayed response, I was out of office last week. Yes we can accommodate the timeline change.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear representative my flight booking reference is F L T dash one nine B please upgrade me to economy plus",
+  "output": "Dear representative,\n\nMy flight booking reference is FLT-19B. Please upgrade me to economy plus.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team the frontend deployment was successful let me know if you see bugs",
+  "output": "Hi team,\n\nThe frontend deployment was successful. Let me know if you see bugs.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello we recently moved to the area and we are looking for a pediatrician for our two children ages four and seven",
+  "output": "Hello,\n\nWe recently moved to the area, and we are looking for a pediatrician for our 2 children, ages 4 and 7.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello just a reminder that timesheets are due by end of day friday",
+  "output": "Hello,\n\nJust a reminder that timesheets are due by end of day Friday.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello please find the attached signed NDA let me know if you need any other documents",
+  "output": "Hello,\n\nPlease find the attached signed NDA. Let me know if you need any other documents.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey everybody you are invited to my birthday party this friday at seven PM at the rooftop bar downtown",
+  "output": "Hey everybody,\n\nYou are invited to my birthday party this Friday at 7 PM at the rooftop bar downtown.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi my invoice number I N V dash three zero zero one is showing as unpaid but I transferred the money yesterday",
+  "output": "Hi,\n\nMy invoice number INV-3001 is showing as unpaid but I transferred the money yesterday.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi vendors just a quick update on the supply chain constraints we are experiencing a two week delay on all shipments originating from shanghai we apologize for the inconvenience regards logistics team",
+  "output": "Hi vendors,\n\nJust a quick update on the supply chain constraints. We are experiencing a 2 week delay on all shipments originating from Shanghai. We apologize for the inconvenience.\n\nRegards,\nlogistics team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear sir my application number is A P P dash five zero zero nine please confirm receipt",
+  "output": "Dear Sir,\n\nMy application number is APP-5009. Please confirm receipt.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team deploy artifact version V dash two point four point one to production tonight",
+  "output": "Hi team,\n\nDeploy artifact version V-2.4.1 to production tonight.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello dr adams I am submitting my final research paper for course Biology one oh one attached is the PDF document let me know if you need anything else sincerely david",
+  "output": "Hello Dr. Adams,\n\nI am submitting my final research paper for course Biology 101. Attached is the PDF document. Let me know if you need anything else.\n\nSincerely,\nDavid",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I'm interested in the two bedroom apartment listed on your website is it still available",
+  "output": "Hi,\n\nI'm interested in the 2 bedroom apartment listed on your website. Is it still available?",
+  "app_category": "email"
+}
+
+{
+  "input": "alex the design mockups look great let's schedule a review for tomorrow afternoon",
+  "output": "Alex,\n\nThe design mockups look great. Let's schedule a review for tomorrow afternoon.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi please cancel my subscription my account ID is A C C dash eight one one zero true",
+  "output": "Hi,\n\nPlease cancel my subscription. My account ID is ACC-8110.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey team who is handling the staging deployment tonight I can take it if needed",
+  "output": "Hey team,\n\nWho is handling the staging deployment tonight? I can take it if needed.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear attendees parking validation tickets will be available at the front desk after the seminar",
+  "output": "Dear attendees,\n\nParking validation tickets will be available at the front desk after the seminar.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey can you approve expense report E X P dash eight eight zero two",
+  "output": "Hey,\n\nCan you approve expense report EXP-8802?",
+  "app_category": "email"
+}
+
+{
+  "input": "hello I noticed an error on my latest invoice the amount charged was five hundred dollars but the agreed price was four fifty",
+  "output": "Hello,\n\nI noticed an error on my latest invoice. The amount charged was $500 but the agreed price was $450.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team we are thrilled to announce that we exceeded our Q three revenue targets by fifteen percent this is a massive milestone for the company and we appreciate everyone's hard work best management",
+  "output": "Hi team,\n\nWe are thrilled to announce that we exceeded our Q3 revenue targets by 15%. This is a massive milestone for the company, and we appreciate everyone's hard work.\n\nBest,\nmanagement",
+  "app_category": "email"
+}
+
+{
+  "input": "hey I am looking at document ID D O C dash seven seven three and it seems outdated",
+  "output": "Hey,\n\nI am looking at document ID DOC-773, and it seems outdated.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I am checking in on the status of my refund for order O R D dash one one",
+  "output": "Hi,\n\nI am checking in on the status of my refund for order ORD-11.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello the tracking ID is U P S dash nine zero four please check if it arrived at the warehouse",
+  "output": "Hello,\n\nThe tracking ID is UPS-904. Please check if it arrived at the warehouse.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team quick reminder that the office will be closed on monday for the holiday enjoy the long weekend",
+  "output": "Hi team,\n\nQuick reminder that the office will be closed on Monday for the holiday. Enjoy the long weekend!",
+  "app_category": "email"
+}
+
+{
+  "input": "dear mr johnson I regret to inform you that we will not be renewing your contract",
+  "output": "Dear Mr. Johnson,\n\nI regret to inform you that we will not be renewing your contract.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone the coffee machine in the third floor breakroom is broken again IT has been notified",
+  "output": "Hi everyone,\n\nThe coffee machine in the 3rd floor breakroom is broken again. IT has been notified.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear mr baker your appointment is confirmed for tuesday at nine AM",
+  "output": "Dear Mr. Baker,\n\nYour appointment is confirmed for Tuesday at 9 AM.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey the wifi is extremely slow in the conference room today are others experiencing this",
+  "output": "Hey,\n\nThe WiFi is extremely slow in the conference room today. Are others experiencing this?",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone catering for friday lunch has been ordered don't forget to submit expenses",
+  "output": "Hi everyone,\n\nCatering for Friday lunch has been ordered. Don't forget to submit expenses.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi can you grant me access to the AWS console I need to check the S three bucket",
+  "output": "Hi,\n\nCan you grant me access to the AWS console? I need to check the S3 bucket.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I need access to the analytics dashboard my manager should have already approved the request",
+  "output": "Hi,\n\nI need access to the analytics dashboard. My manager should have already approved the request.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey mark I will be five minutes late to the daily standup start without me",
+  "output": "Hey Mark,\n\nI will be 5 minutes late to the daily standup, start without me.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi I am out of office today for a dental appointment please redirect queries to jessica",
+  "output": "Hi,\n\nI am out of office today for a dental appointment. Please redirect queries to Jessica.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear investors we have officially closed out series A funding round raising twelve million dollars we will host an all hands sync next friday to go over the new strategic roadmap best founder",
+  "output": "Dear investors,\n\nWe have officially closed our Series A funding round, raising $12 million. We will host an all-hands sync next Friday to go over the new strategic roadmap.\n\nBest,\nFounder",
+  "app_category": "email"
+}
+
+{
+  "input": "hello sarah that looks good to me please proceed with option A",
+  "output": "Hello Sarah,\n\nThat looks good to me. Please proceed with option A.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey I pushed the quick fix for the nav bar issue merge whenever you are ready",
+  "output": "Hey,\n\nI pushed the quick fix for the nav bar issue. Merge whenever you are ready.",
+  "app_category": "email"
+}
+
+{
+  "input": "works for me let's go with option B and launch on tuesday",
+  "output": "Works for me. Let's go with option B and launch on Tuesday.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello jennifer I wanted to follow up on the proposal we sent over last tuesday did you have any questions or concerns about the implementation timeline best regards michael",
+  "output": "Hello Jennifer,\n\nI wanted to follow up on the proposal we sent over last Tuesday. Did you have any questions or concerns about the implementation timeline?\n\nBest regards,\nMichael",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team just a quick update the backend migration is complete everything is running smoothly thanks engineering team",
+  "output": "Hi team,\n\nJust a quick update, the backend migration is complete. Everything is running smoothly.\n\nThanks,\nengineering team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear mr sharma please find attached the revised proposal we look forward to your feedback best regards sarah",
+  "output": "Dear Mr. Sharma,\n\nPlease find attached the revised proposal. We look forward to your feedback.\n\nBest regards,\nSarah",
+  "app_category": "email"
+}
+
+{
+  "input": "hello everyone the all hands meeting is rescheduled to thursday at three pm please update your calendars regards admin",
+  "output": "Hello everyone,\n\nThe all hands meeting is rescheduled to Thursday at 3 PM. Please update your calendars.\n\nRegards,\nadmin",
+  "app_category": "email"
+}
+
+{
+  "input": "hi alex hope you're doing well I wanted to confirm our meeting for tomorrow at eleven am let me know if that still works best john",
+  "output": "Hi Alex,\n\nHope you're doing well. I wanted to confirm our meeting for tomorrow at 11 AM. Let me know if that still works.\n\nBest,\nJohn",
+  "app_category": "email"
+}
+
+{
+  "input": "dear hiring team I am writing to apply for the product manager role please find my resume attached sincerely priya",
+  "output": "Dear Hiring Team,\n\nI am writing to apply for the product manager role. Please find my resume attached.\n\nSincerely,\nPriya",
+  "app_category": "email"
+}
+
+{
+  "input": "hi sarah the contract has been reviewed and approved by legal you can proceed with onboarding thanks mark",
+  "output": "Hi Sarah,\n\nThe contract has been reviewed and approved by legal. You can proceed with onboarding.\n\nThanks,\nMark",
+  "app_category": "email"
+}
+
+{
+  "input": "hello professor I am unable to attend the lecture tomorrow due to a medical appointment I will review the notes afterwards warm regards neha",
+  "output": "Hello professor,\n\nI am unable to attend the lecture tomorrow due to a medical appointment. I will review the notes afterwards.\n\nWarm regards,\nNeha",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team the Q3 report is ready for review please check the shared document and send comments by friday thanks product team",
+  "output": "Hi team,\n\nThe Q3 report is ready for review. Please check the shared document and send comments by Friday.\n\nThanks,\nproduct team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear vendor we would like to renew the annual contract please send the updated pricing by end of month regards procurement",
+  "output": "Dear vendor,\n\nWe would like to renew the annual contract. Please send the updated pricing by end of month.\n\nRegards,\nprocurement",
+  "app_category": "email"
+}
+
+{
+  "input": "hi ravi following up on the invoice sent last week please confirm receipt and expected payment date best accounts team",
+  "output": "Hi Ravi,\n\nFollowing up on the invoice sent last week. Please confirm receipt and expected payment date.\n\nBest,\naccounts team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear committee I would like to nominate david for the employee of the quarter award for his exceptional work on the platform migration regards hr team",
+  "output": "Dear committee,\n\nI would like to nominate David for the employee of the quarter award for his exceptional work on the platform migration.\n\nRegards,\nHR team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi meera wanted to let you know the server issue has been resolved all systems are back to normal thanks ops team",
+  "output": "Hi Meera,\n\nWanted to let you know the server issue has been resolved. All systems are back to normal.\n\nThanks,\nops team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear dr patel thank you for your time today I will implement the suggested changes and follow up in two weeks warm regards ankit",
+  "output": "Dear Dr. Patel,\n\nThank you for your time today. I will implement the suggested changes and follow up in two weeks.\n\nWarm regards,\nAnkit",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all the new payroll system goes live on monday please contact HR with any issues thanks finance team",
+  "output": "Hi all,\n\nThe new payroll system goes live on Monday. Please contact HR with any issues.\n\nThanks,\nfinance team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear james I regret to inform you that your application was not selected at this time we wish you the best in your search sincerely recruitment team",
+  "output": "Dear James,\n\nI regret to inform you that your application was not selected at this time. We wish you the best in your search.\n\nSincerely,\nrecruitment team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi client just confirming our kickoff call is scheduled for wednesday at two pm looking forward to it best project team",
+  "output": "Hi client,\n\nJust confirming our kickoff call is scheduled for Wednesday at 2 PM. Looking forward to it.\n\nBest,\nproject team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello team please be advised the office will be closed on friday for the national holiday normal operations resume monday regards administration",
+  "output": "Hello team,\n\nPlease be advised the office will be closed on Friday for the national holiday. Normal operations resume Monday.\n\nRegards,\nadministration",
+  "app_category": "email"
+}
+
+{
+  "input": "hi dev team the hotfix is merged and deployed to production please monitor for the next hour for any regressions thanks release manager",
+  "output": "Hi Dev Team,\n\nThe hotfix is merged and deployed to production. Please monitor for the next hour for any regressions.\n\nThanks,\nrelease manager",
+  "app_category": "email"
+}
+
+{
+  "input": "dear ms johnson I am following up regarding the job offer extended last thursday please let me know if you have any questions sincerely talent team",
+  "output": "Dear Ms. Johnson,\n\nI am following up regarding the job offer extended last Thursday. Please let me know if you have any questions.\n\nSincerely,\ntalent team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all please join the mandatory security training session on tuesday at ten am attendance is required regards IT team",
+  "output": "Hi all,\n\nPlease join the mandatory security training session on Tuesday at 10 AM. Attendance is required.\n\nRegards,\nIT Team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear supplier please note that payment terms have changed from thirty to forty five days effective next quarter regards finance",
+  "output": "Dear supplier,\n\nPlease note that payment terms have changed from 30 to 45 days, effective next quarter.\n\nRegards,\nfinance",
+  "app_category": "email"
+}
+
+{
+  "input": "hi tom great speaking with you today I am attaching the pricing deck as discussed let me know if you'd like to schedule a follow up best priya",
+  "output": "Hi Tom,\n\nGreat speaking with you today. I am attaching the pricing deck as discussed. Let me know if you'd like to schedule a follow up.\n\nBest,\nPriya",
+  "app_category": "email"
+}
+
+{
+  "input": "hello all just a reminder that the performance reviews are due by end of next week please submit on the portal thanks people ops",
+  "output": "Hello all,\n\nJust a reminder that the performance reviews are due by end of next week. Please submit on the portal.\n\nThanks,\npeople ops",
+  "app_category": "email"
+}
+
+{
+  "input": "dear lisa thank you for your order your tracking number is T R K dash nine four seven it will arrive in three to five business days regards shipping team",
+  "output": "Dear Lisa,\n\nThank you for your order. Your tracking number is TRK-947. It will arrive in 3 to 5 business days.\n\nRegards,\nshipping team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi ankur the design review is approved you can now move to development let me know if you need anything from my end cheers anita",
+  "output": "Hi Ankur,\n\nThe design review is approved. You can now move to development. Let me know if you need anything from my end.\n\nCheers,\nAnita",
+  "app_category": "email"
+}
+
+{
+  "input": "hello I am writing to report a billing discrepancy on my account the charge on november fifteenth does not match my subscription plan sincerely rahul",
+  "output": "Hello,\n\nI am writing to report a billing discrepancy on my account. The charge on November 15th does not match my subscription plan.\n\nSincerely,\nRahul",
+  "app_category": "email"
+}
+
+{
+  "input": "hi partners the annual summit is confirmed for march fifth to seventh in bangalore please save the date regards events team",
+  "output": "Hi partners,\n\nThe annual summit is confirmed for March 5th to 7th in Bangalore. Please save the date.\n\nRegards,\nevents team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear rohan apologies for the inconvenience your refund of two thousand rupees has been processed it will reflect in three to five working days best support team",
+  "output": "Dear Rohan,\n\nApologies for the inconvenience. Your refund of ₹2,000 has been processed. It will reflect in 3 to 5 working days.\n\nBest,\nsupport team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team as discussed in today's sync the roadmap for Q4 is finalized please review the shared doc and add your inputs by thursday thanks product",
+  "output": "Hi team,\n\nAs discussed in today's sync, the roadmap for Q4 is finalized. Please review the shared doc and add your inputs by Thursday.\n\nThanks,\nproduct",
+  "app_category": "email"
+}
+
+{
+  "input": "dear customer your annual subscription renews on december first the amount of five hundred dollars will be charged to your card kind regards billing team",
+  "output": "Dear customer,\n\nYour annual subscription renews on December 1st. The amount of $500 will be charged to your card.\n\nKind regards,\nbilling team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi arjun the sprint demo is scheduled for friday at four pm can you prepare a slide deck summarizing what was built this week thanks engineering lead",
+  "output": "Hi Arjun,\n\nThe sprint demo is scheduled for Friday at 4 PM. Can you prepare a slide deck summarizing what was built this week?\n\nThanks,\nengineering lead",
+  "app_category": "email"
+}
+
+{
+  "input": "hello everyone welcome to the team we are thrilled to have you here your onboarding schedule is attached please reach out if you have questions warm regards HR",
+  "output": "Hello everyone,\n\nWelcome to the team! We are thrilled to have you here. Your onboarding schedule is attached. Please reach out if you have questions.\n\nWarm regards,\nHR",
+  "app_category": "email"
+}
+
+{
+  "input": "dear community the platform will undergo scheduled maintenance on saturday from two am to six am all services will be temporarily unavailable apologies for any inconvenience regards tech team",
+  "output": "Dear community,\n\nThe platform will undergo scheduled maintenance on Saturday from 2 AM to 6 AM. All services will be temporarily unavailable. Apologies for any inconvenience.\n\nRegards,\ntech team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi emma please review the attached legal notice and share your feedback by wednesday we need to respond before the deadline best compliance team",
+  "output": "Hi Emma,\n\nPlease review the attached legal notice and share your feedback by Wednesday. We need to respond before the deadline.\n\nBest,\ncompliance team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello applicant congratulations on clearing round two we would like to schedule a final interview next week please share your availability regards talent acquisition",
+  "output": "Hello applicant,\n\nCongratulations on clearing round two! We would like to schedule a final interview next week. Please share your availability.\n\nRegards,\ntalent acquisition",
+  "app_category": "email"
+}
+
+{
+  "input": "dear manager I would like to request a leave of absence for two days on the seventeenth and eighteenth for personal reasons sincerely karan",
+  "output": "Dear manager,\n\nI would like to request a leave of absence for 2 days on the 17th and 18th for personal reasons.\n\nSincerely,\nKaran",
+  "app_category": "email"
+}
+
+{
+  "input": "hi vikas just wanted to loop you in on the client feedback they loved the prototype and are ready to move to phase two cheers divya",
+  "output": "Hi Vikas,\n\nJust wanted to loop you in on the client feedback. They loved the prototype and are ready to move to phase two.\n\nCheers,\nDivya",
+  "app_category": "email"
+}
+
+{
+  "input": "hello support team I have been unable to log into my account for the past two days please assist account email is user at example dot com regards mike",
+  "output": "Hello support team,\n\nI have been unable to log into my account for the past 2 days. Please assist. Account email is user@example.com.\n\nRegards,\nMike",
+  "app_category": "email"
+}
+
+{
+  "input": "dear invitees you are cordially invited to the product launch event on november twenty first at the grand hyatt rsvp by november tenth warm regards events",
+  "output": "Dear invitees,\n\nYou are cordially invited to the product launch event on November 21st at the Grand Hyatt. RSVP by November 10th.\n\nWarm regards,\nEvents",
+  "app_category": "email"
+}
+
+{
+  "input": "hi krishna the API documentation update is done please review and merge if looks good otherwise add comments in the PR best backend team",
+  "output": "Hi Krishna,\n\nThe API documentation update is done. Please review and merge if it looks good, otherwise add comments in the PR.\n\nBest,\nbackend team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello team the company retreat is planned for the last weekend of january please block your calendars details to follow regards management",
+  "output": "Hello team,\n\nThe company retreat is planned for the last weekend of January. Please block your calendars. Details to follow.\n\nRegards,\nmanagement",
+  "app_category": "email"
+}
+
+{
+  "input": "dear priyanka I am pleased to confirm your promotion to senior engineer effective the first of next month congratulations sincerely your manager",
+  "output": "Dear Priyanka,\n\nI am pleased to confirm your promotion to Senior Engineer, effective the 1st of next month. Congratulations!\n\nSincerely,\nYour manager",
+  "app_category": "email"
+}
+
+{
+  "input": "hi ritu I wanted to check in on the status of the data migration it was due yesterday let me know if there are any blockers thanks project lead",
+  "output": "Hi Ritu,\n\nI wanted to check in on the status of the data migration. It was due yesterday. Let me know if there are any blockers.\n\nThanks,\nproject lead",
+  "app_category": "email"
+}
+
+{
+  "input": "hello team I will be on vacation from the twenty second to the twenty ninth please reach out to nisha for urgent matters best rohan",
+  "output": "Hello team,\n\nI will be on vacation from the 22nd to the 29th. Please reach out to Nisha for urgent matters.\n\nBest,\nRohan",
+  "app_category": "email"
+}
+
+{
+  "input": "hi support my order number O R D dash eight eight two one has been stuck in processing for five days please resolve this regards customer",
+  "output": "Hi support,\n\nMy order number ORD-8821 has been stuck in processing for 5 days. Please resolve this.\n\nRegards,\ncustomer",
+  "app_category": "email"
+}
+
+{
+  "input": "dear professor I would appreciate an extension on the assignment due to a family emergency I can submit by saturday if that works warm regards student",
+  "output": "Dear professor,\n\nI would appreciate an extension on the assignment due to a family emergency. I can submit by Saturday if that works.\n\nWarm regards,\nstudent",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all Q2 bonuses will be credited on the twenty eighth please contact payroll if you have questions regards finance",
+  "output": "Hi all,\n\nQ2 bonuses will be credited on the 28th. Please contact payroll if you have questions.\n\nRegards,\nfinance",
+  "app_category": "email"
+}
+
+{
+  "input": "hello there I saw your post about the open position in product management I would love to connect and learn more about the role cheers vivek",
+  "output": "Hello there,\n\nI saw your post about the open position in product management. I would love to connect and learn more about the role.\n\nCheers,\nVivek",
+  "app_category": "email"
+}
+
+{
+  "input": "hi pooja the design assets have been uploaded to figma please review and share feedback by tuesday best UX team",
+  "output": "Hi Pooja,\n\nThe design assets have been uploaded to Figma. Please review and share feedback by Tuesday.\n\nBest,\nUX team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello support ticket number T K T dash four four two two is still unresolved after seven days please escalate this regards frustrated user",
+  "output": "Hello support,\n\nTicket number TKT-4422 is still unresolved after 7 days. Please escalate this.\n\nRegards,\nfrustrated user",
+  "app_category": "email"
+}
+
+{
+  "input": "dear abhishek I am pleased to share that the board has approved the budget for the new product line we can begin planning next week sincerely ceo",
+  "output": "Dear Abhishek,\n\nI am pleased to share that the board has approved the budget for the new product line. We can begin planning next week.\n\nSincerely,\nCEO",
+  "app_category": "email"
+}
+
+{
+  "input": "hi vendor the payment for invoice I N V dash six seven eight has been initiated you should receive it within two business days regards finance team",
+  "output": "Hi Vendor,\n\nThe payment for invoice INV-678 has been initiated. You should receive it within 2 business days.\n\nRegards,\nfinance team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello subscribers we are excited to announce new features launching next week stay tuned for the detailed blog post warm regards product team",
+  "output": "Hello subscribers,\n\nWe are excited to announce new features launching next week. Stay tuned for the detailed blog post.\n\nWarm regards,\nproduct team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi anil the user research report is attached key findings suggest we need to simplify the onboarding flow let me know if you want to discuss best UX researcher",
+  "output": "Hi Anil,\n\nThe user research report is attached. Key findings suggest we need to simplify the onboarding flow. Let me know if you want to discuss.\n\nBest,\nUX Researcher",
+  "app_category": "email"
+}
+
+{
+  "input": "dear ms kapoor we would like to schedule a demo of our product at your convenience please let us know a suitable time next week kind regards sales team",
+  "output": "Dear Ms. Kapoor,\n\nWe would like to schedule a demo of our product at your convenience. Please let us know a suitable time next week.\n\nKind regards,\nsales team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello everyone this is to inform you that our CTO is leaving the company next month we wish him all the best regards leadership team",
+  "output": "Hello everyone,\n\nThis is to inform you that our CTO is leaving the company next month. We wish him all the best.\n\nRegards,\nleadership team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi nisha please send me the access credentials for the staging server before the release tomorrow I need to run final checks thanks nikhil",
+  "output": "Hi Nisha,\n\nPlease send me the access credentials for the staging server before the release tomorrow. I need to run final checks.\n\nThanks,\nNikhil",
+  "app_category": "email"
+}
+
+{
+  "input": "hello everyone just confirming that today's town hall is moved to four pm due to a scheduling conflict please update your calendars regards admin",
+  "output": "Hello everyone,\n\nJust confirming that today's town hall is moved to 4 PM due to a scheduling conflict. Please update your calendars.\n\nRegards,\nadmin",
+  "app_category": "email"
+}
+
+{
+  "input": "hi david could you pull the engagement metrics from yesterday's ad campaign and share by end of day thanks marketing",
+  "output": "Hi David,\n\nCould you pull the engagement metrics from yesterday's ad campaign and share by end of day?\n\nThanks,\nmarketing",
+  "app_category": "email"
+}
+
+{
+  "input": "hey can we push the product review meeting back by an hour I have a hard stop conflict at two pm best siddharth",
+  "output": "Hey,\n\nCan we push the product review meeting back by an hour? I have a hard stop conflict at 2 PM.\n\nBest,\nSiddharth",
+  "app_category": "email"
+}
+
+{
+  "input": "hello we recently launched our startup and we are looking for potential investors please find our pitch deck attached sincerely founding team",
+  "output": "Hello,\n\nWe recently launched our startup and we are looking for potential investors. Please find our pitch deck attached.\n\nSincerely,\nfounding team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team just a reminder that timesheets are due by end of day wednesday please submit on the portal regards finance",
+  "output": "Hi team,\n\nJust a reminder that timesheets are due by end of day Wednesday. Please submit on the portal.\n\nRegards,\nfinance",
+  "app_category": "email"
+}
+
+{
+  "input": "hey the production environment is down again can someone from devops jump on a call immediately regards on call engineer",
+  "output": "Hey,\n\nThe production environment is down again. Can someone from DevOps jump on a call immediately?\n\nRegards,\non call engineer",
+  "app_category": "email"
+}
+
+{
+  "input": "hi my invoice number I N V dash zero zero four two is showing unpaid but payment was made on the fifteenth please verify regards rahul",
+  "output": "Hi,\n\nMy invoice number INV-0042 is showing unpaid, but payment was made on the 15th. Please verify.\n\nRegards,\nRahul",
+  "app_category": "email"
+}
+
+{
+  "input": "hello just a reminder that performance reviews open on monday please complete yours and your team's reviews by end of week regards HR",
+  "output": "Hello,\n\nJust a reminder that performance reviews open on Monday. Please complete yours and your team's reviews by end of week.\n\nRegards,\nHR",
+  "app_category": "email"
+}
+
+{
+  "input": "dear sir I recently placed an order and it has been ten days with no update my order reference is O R D dash three three nine please advise sincerely user",
+  "output": "Dear Sir,\n\nI recently placed an order and it has been 10 days with no update. My order reference is ORD-339. Please advise.\n\nSincerely,\nuser",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team the frontend staging environment is now back up sorry for the disruption regards platform team",
+  "output": "Hi team,\n\nThe frontend staging environment is now back up. Sorry for the disruption.\n\nRegards,\nplatform team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello team as discussed the new expense policy is effective from the first of next month all reimbursement requests must be submitted within thirty days regards finance",
+  "output": "Hello team,\n\nAs discussed, the new expense policy is effective from the 1st of next month. All reimbursement requests must be submitted within 30 days.\n\nRegards,\nfinance",
+  "app_category": "email"
+}
+
+{
+  "input": "hey the staging environment is down can someone from devops take a quick look thanks",
+  "output": "Hey,\n\nThe staging environment is down. Can someone from DevOps take a quick look?\n\nThanks,\nOps",
+  "app_category": "email"
+}
+
+{
+  "input": "hello please find the signed NDA attached let me know if you need anything else regards maya",
+  "output": "Hello,\n\nPlease find the signed NDA attached. Let me know if you need anything else.\n\nRegards,\nMaya",
+  "app_category": "email"
+}
+
+{
+  "input": "hi vendors just a quick update we are experiencing a two week delay on all shipments from chennai we apologize regards logistics",
+  "output": "Hi vendors,\n\nJust a quick update. We are experiencing a 2 week delay on all shipments from Chennai. We apologize.\n\nRegards,\nlogistics",
+  "app_category": "email"
+}
+
+{
+  "input": "sorry for the delayed response I was traveling yes I can join the call on friday regards kashish",
+  "output": "Sorry for the delayed response, I was traveling. Yes, I can join the call on Friday.\n\nRegards,\nKashish",
+  "app_category": "email"
+}
+
+{
+  "input": "hey everybody you are invited to our team dinner this friday at seven pm at the rooftop restaurant please confirm by wednesday regards events",
+  "output": "Hey everybody,\n\nYou are invited to our team dinner this Friday at 7 PM at the rooftop restaurant. Please confirm by Wednesday.\n\nRegards,\nevents",
+  "app_category": "email"
+}
+
+{
+  "input": "hello I recently moved to the city and I am looking for a general practitioner could you please recommend one warm regards new patient",
+  "output": "Hello,\n\nI recently moved to the city and I am looking for a general practitioner. Could you please recommend one?\n\nWarm regards,\nnew patient",
+  "app_category": "email"
+}
+
+{
+  "input": "hi support checking on my case reference number C R F dash one two three four status has not changed in three days regards user",
+  "output": "Hi support,\n\nChecking on my case. Reference number CRF-1234. Status has not changed in 3 days.\n\nRegards,\nuser",
+  "app_category": "email"
+}
+
+{
+  "input": "dear amit I wanted to thank you personally for your support during the product launch it made a big difference sincerely the team",
+  "output": "Dear Amit,\n\nI wanted to thank you personally for your support during the product launch. It made a big difference.\n\nSincerely,\nThe team",
+  "app_category": "email"
+}
+
+{
+  "input": "hello team the wifi password has been updated the new one is shared in the ops channel please update your devices regards IT",
+  "output": "Hello team,\n\nThe WiFi password has been updated. The new one is shared in the ops channel. Please update your devices.\n\nRegards,\nIT",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team the deployment went smoothly this morning all checks passed we are good to go for the public launch thanks devops",
+  "output": "Hi team,\n\nThe deployment went smoothly this morning. All checks passed. We are good to go for the public launch.\n\nThanks,\nDevOps",
+  "app_category": "email"
+}
+
+{
+  "input": "dear ms singh we are pleased to offer you the position of senior analyst your start date would be the fifteenth of next month sincerely HR",
+  "output": "Dear Ms. Singh,\n\nWe are pleased to offer you the position of Senior Analyst. Your start date would be the 15th of next month.\n\nSincerely,\nHR",
+  "app_category": "email"
+}
+
+{
+  "input": "hi karan the pull request has been reviewed there are a few minor comments please address them and request another review best tech lead",
+  "output": "Hi Karan,\n\nThe pull request has been reviewed. There are a few minor comments. Please address them and request another review.\n\nBest,\ntech lead",
+  "app_category": "email"
+}
+
+{
+  "input": "hello I am writing about a double charge on my account on october third the amount of three hundred dollars was charged twice please refund regards customer",
+  "output": "Hello,\n\nI am writing about a double charge on my account on October 3rd. The amount of $300 was charged twice. Please refund.\n\nRegards,\ncustomer",
+  "app_category": "email"
+}
+
+{
+  "input": "hi partners our annual partner summit is on february tenth in mumbai please register by january thirty first warm regards partnerships team",
+  "output": "Hi partners,\n\nOur annual partner summit is on February 10th in Mumbai. Please register by January 31st.\n\nWarm regards,\npartnerships team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear divya we received your resignation and we accept it effective the twenty eighth your last day will be the twenty eighth thanks management",
+  "output": "Dear Divya,\n\nWe received your resignation and we accept it, effective the 28th. Your last day will be the 28th.\n\nThanks,\nmanagement",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team please note that from next monday all PRs require two approvals before merge this applies to all repositories regards engineering",
+  "output": "Hi team,\n\nPlease note that from next Monday all PRs require 2 approvals before merge. This applies to all repositories.\n\nRegards,\nengineering",
+  "app_category": "email"
+}
+
+{
+  "input": "dear professor I wanted to share my updated thesis draft based on your last feedback please review when convenient warm regards student",
+  "output": "Dear professor,\n\nI wanted to share my updated thesis draft based on your last feedback. Please review when convenient.\n\nWarm regards,\nstudent",
+  "app_category": "email"
+}
+
+{
+  "input": "hi ramesh the monthly analytics report is ready please find it attached let me know if you want me to present it cheers data team",
+  "output": "Hi Ramesh,\n\nThe monthly analytics report is ready. Please find it attached. Let me know if you want me to present it.\n\nCheers,\ndata team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear applicant thank you for attending the interview we will be in touch within five working days regards talent team",
+  "output": "Dear applicant,\n\nThank you for attending the interview. We will be in touch within 5 working days.\n\nRegards,\ntalent team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone the holiday calendar for this year is attached please plan your leaves accordingly best HR team",
+  "output": "Hi everyone,\n\nThe holiday calendar for this year is attached. Please plan your leaves accordingly.\n\nBest,\nHR team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi suresh I am writing to confirm the project kickoff meeting is set for tuesday at eleven am please join with your full team thanks project manager",
+  "output": "Hi Suresh,\n\nI am writing to confirm the project kickoff meeting is set for Tuesday at 11 AM. Please join with your full team.\n\nThanks,\nproject manager",
+  "app_category": "email"
+}
+
+{
+  "input": "dear customer your password reset link was requested if this was not you please contact support immediately kind regards security team",
+  "output": "Dear customer,\n\nYour password reset link was requested. If this was not you, please contact support immediately.\n\nKind regards,\nsecurity team",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team please note that the lunch area will be closed for renovation next week alternate arrangements will be shared by monday regards admin",
+  "output": "Hi team,\n\nPlease note that the lunch area will be closed for renovation next week. Alternate arrangements will be shared by Monday.\n\nRegards,\nadmin",
+  "app_category": "email"
+}
+
+{
+  "input": "hello parents the school annual day is on december fifteenth please confirm your attendance by december first warm regards principal",
+  "output": "Hello parents,\n\nThe school annual day is on December 15th. Please confirm your attendance by December 1st.\n\nWarm regards,\nprincipal",
+  "app_category": "email"
+}
+
+{
+  "input": "hi rohit the server migration is complete all your data is intact and the new environment is live best infrastructure team",
+  "output": "Hi Rohit,\n\nThe server migration is complete. All your data is intact and the new environment is live.\n\nBest,\ninfrastructure team",
+  "app_category": "email"
+}
+
+{
+  "input": "dear sir or madam I wish to formally complain about the delay in delivering my package the order reference is P K G dash seven seven two sincerely unhappy customer",
+  "output": "Dear sir or madam,\n\nI wish to formally complain about the delay in delivering my package. The order reference is PKG-772.\n\nSincerely,\nunhappy customer",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone please update your emergency contact information in the HR portal by end of week this is mandatory for all employees thanks HR",
+  "output": "Hi everyone,\n\nPlease update your emergency contact information in the HR portal by end of week. This is mandatory for all employees.\n\nThanks,\nHR",
+  "app_category": "email"
+}
+
+{
+  "input": "dear mentor I wanted to share that I received my first job offer today your guidance over the past year made this possible thank you so much warm regards mentee",
+  "output": "Dear mentor,\n\nI wanted to share that I received my first job offer today. Your guidance over the past year made this possible. Thank you so much.\n\nWarm regards,\nmentee",
+  "app_category": "email"
+}
+
+{
+  "input": "hi sneha the budget approval for Q3 has come through you can now proceed with vendor onboarding cheers finance lead",
+  "output": "Hi Sneha,\n\nThe budget approval for Q3 has come through. You can now proceed with vendor onboarding.\n\nCheers,\nfinance lead",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team happy to announce that we hit our first million users milestone today thank you all for your hard work and dedication regards CEO",
+  "output": "Hi team,\n\nHappy to announce that we hit our first million users milestone today! Thank you all for your hard work and dedication.\n\nRegards,\nCEO",
+  "app_category": "email"
+}
+
+{
+  "input": "dear rajat I am reaching out to follow up on our conversation from last week are you still interested in exploring a partnership sincerely business development",
+  "output": "Dear Rajat,\n\nI am reaching out to follow up on our conversation from last week. Are you still interested in exploring a partnership?\n\nSincerely,\nbusiness development",
+  "app_category": "email"
+}
+
+{
+  "input": "hi all the office will be open for extended hours this week from eight am to nine pm during the product launch sprint please plan accordingly best management",
+  "output": "Hi all,\n\nThe office will be open for extended hours this week, from 8 AM to 9 PM, during the product launch sprint. Please plan accordingly.\n\nBest,\nmanagement",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team reminder that the performance reviews are due by end of this friday please submit your self evaluations on the portal thanks",
+  "output": "Hi team,\n\nReminder that the performance reviews are due by end of this Friday. Please submit your self evaluations on the portal.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear supplier I am writing to confirm that we have received your invoice and it is being processed for payment thank you",
+  "output": "Dear supplier,\n\nI am writing to confirm that we have received your invoice and it is being processed for payment.\n\nThank you.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi support team we are experiencing issues with the login page can you please look into this and let us know the eta for a fix thanks",
+  "output": "Hi support team,\n\nWe are experiencing issues with the login page. Can you please look into this and let us know the ETA for a fix?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello everyone quick reminder that the monthly town hall is tomorrow at three pm please join on time regards",
+  "output": "Hello everyone,\n\nQuick reminder that the monthly town hall is tomorrow at 3 PM. Please join on time.\n\nRegards.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey john the project timeline has been updated please check the confluence page for the latest details thanks so much",
+  "output": "Hey John,\n\nThe project timeline has been updated. Please check the Confluence page for the latest details.\n\nThanks so much.",
+  "app_category": "email"
+}
+
+{
+  "input": "good morning boss just wanted to let you know that the client presentation has been rescheduled to next thursday at two pm cheers",
+  "output": "Good morning boss,\n\nJust wanted to let you know that the client presentation has been rescheduled to next Thursday at 2 PM.\n\nCheers.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi l ampersand d team please find attached the updated training calendar for q two thanks",
+  "output": "Hi L&D team,\n\nPlease find attached the updated training calendar for Q2.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear r ampersand d please can you provide an update on the new product testing timeline regards",
+  "output": "Dear R&D,\n\nPlease can you provide an update on the new product testing timeline?\n\nRegards.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey p ampersand l could you help me review the compliance document before the deadline thanks",
+  "output": "Hey P&L,\n\nCould you help me review the compliance document before the deadline?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi sales and marketing team I wanted to share the latest campaign results with you please review and share your feedback",
+  "output": "Hi sales and marketing team,\n\nI wanted to share the latest campaign results with you. Please review and share your feedback.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear operations and logistics team the new shipping policy takes effect from next monday please review the attached document regards",
+  "output": "Dear operations and logistics team,\n\nThe new shipping policy takes effect from next Monday. Please review the attached document.\n\nRegards.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi team this is a follow dash up on the deployment issue from last week has the fix been deployed yet thanks",
+  "output": "Hi team,\n\nThis is a follow-up on the deployment issue from last week. Has the fix been deployed yet?\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi everyone just a reminder that the all dash hands meeting is this thursday at four pm please block your calendars regards",
+  "output": "Hi everyone,\n\nJust a reminder that the all hands meeting is this Thursday at 4 PM. Please block your calendars.\n\nRegards.",
+  "app_category": "email"
+}
+
+{
+  "input": "hey mike just wanted to schedule a check dash in for next week to review progress on the onboarding project let me know your availability thanks",
+  "output": "Hey Mike,\n\nJust wanted to schedule a check-in for next week to review progress on the onboarding project. Let me know your availability.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "dear team the project kick dash off is scheduled for monday morning at ten am please come prepared with your initial thoughts regards",
+  "output": "Dear team,\n\nThe project kick-off is scheduled for Monday morning at 10 AM. Please come prepared with your initial thoughts.\n\nRegards.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi sarah I would like to schedule a one dash on dash one with you to discuss your quarterly goals please let me know your availability thanks",
+  "output": "Hi Sarah,\n\nI would like to schedule a one-on-one with you to discuss your quarterly goals. Please let me know your availability.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hello team please make sure all year dash end reports are submitted by december twenty eighth thanks",
+  "output": "Hello team,\n\nPlease make sure all year-end reports are submitted by December 28th.\n\nThanks.",
+  "app_category": "email"
+}
+
+{
+  "input": "hi mark I just wanted to follow up on our earlier conversation about the merger timeline do you have any updates",
+  "output": "Hi Mark,\n\nI just wanted to follow up on our earlier conversation about the merger timeline. Do you have any updates?",
+  "app_category": "email"
+}
