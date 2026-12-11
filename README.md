@@ -2,7 +2,7 @@
 
 Supervised fine-tuning of Llama 3.1 8B Instruct with LoRA so that it turns raw voice-dictation transcripts (English and Hinglish) into clean, formatted text.
 
-Built as the formatter model for MRMUR, a voice-dictation app I was building (not launched).
+Built as the formatter model for MRMUR, a voice-dictation app I was building.
 
 Example from the training data (the output is the target the model is trained to produce):
 
