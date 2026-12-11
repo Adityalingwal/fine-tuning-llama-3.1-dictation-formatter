@@ -1,0 +1,15 @@
+/private/
+/data/splits/
+.env
+.env.*
+!.env.example
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+wandb/
+checkpoints/
+*.safetensors
