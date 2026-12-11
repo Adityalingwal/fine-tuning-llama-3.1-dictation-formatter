@@ -1,0 +1,41 @@
+{
+  "log_path": "private/runs/mrmur-formatter-training-iteration-4",
+  "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+  "load_checkpoint_path": null,
+  "renderer_name": "llama3",
+  "dataset_builder": {
+    "common_config": {
+      "model_name_for_tokenizer": "meta-llama/Llama-3.1-8B-Instruct",
+      "renderer_name": "llama3",
+      "max_length": 3584,
+      "batch_size": 64,
+      "train_on_what": "last_assistant_message"
+    },
+    "file_path": "data/splits/train.jsonl",
+    "test_size": 0,
+    "shuffle_seed": 42
+  },
+  "learning_rate": 0.000286,
+  "lr_schedule": "linear",
+  "num_epochs": 4,
+  "lora_rank": 32,
+  "base_url": null,
+  "evaluator_builders": [
+    {}
+  ],
+  "infrequent_evaluator_builders": [],
+  "save_every": 20,
+  "eval_every": 6,
+  "infrequent_eval_every": 100,
+  "ttl_seconds": 2592000,
+  "rolling_save_every": 10,
+  "rolling_ttl_seconds": 86400,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.95,
+  "adam_eps": 1e-08,
+  "wandb_project": null,
+  "wandb_name": "mrmur-formatter-training-iteration-4",
+  "enable_trace": false,
+  "span_chart_every": 0,
+  "max_steps": null
+}
